@@ -1,0 +1,114 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.about {
+  @include section-padding;
+  background: $light-bg;
+  overflow: hidden;
+}
+
+.container {
+  @include container;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-2xl;
+  align-items: center;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    gap: $space-xl;
+  }
+}
+
+.imageWrap {
+  position: relative;
+  height: 520px;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow-lg;
+
+  @include tablet { height: 360px; }
+}
+
+.badge {
+  position: absolute;
+  bottom: $space-md;
+  left: $space-md;
+  background: $gold;
+  border-radius: $border-radius;
+  padding: 0.65rem 1.5rem;
+  z-index: 1;
+
+  span {
+    font-family: $font-heading;
+    font-size: 0.75rem;
+    font-weight: $fw-black;
+    letter-spacing: 0.15em;
+    color: $navy;
+    text-transform: uppercase;
+  }
+}
+
+.content {
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: $fw-medium;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $gold;
+    margin-bottom: $space-xs;
+  }
+
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    font-weight: $fw-black;
+    color: $navy;
+    margin-bottom: $space-sm;
+    line-height: 1.15;
+  }
+
+  p {
+    font-size: 0.97rem;
+    color: $muted;
+    line-height: 1.75;
+    margin-bottom: $space-sm;
+  }
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: $gold;
+  margin-bottom: $space-md;
+  border-radius: 2px;
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: $space-md 0;
+}
+
+.highlight {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: $fw-medium;
+  color: $text;
+
+  svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: $teal;
+  }
+}
+
+.cta {
+  @include btn-primary;
+  margin-top: $space-sm;
+}

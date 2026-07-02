@@ -1,0 +1,181 @@
+/* [project]/src/components/Footer/Footer.module.scss.module.css [app-client] (css) */
+.Footer-module-scss-module__wcgw9G__footer {
+  background: #0c1b2e;
+}
+
+.Footer-module-scss-module__wcgw9G__top {
+  padding: 8rem 0 6rem;
+}
+
+.Footer-module-scss-module__wcgw9G__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .Footer-module-scss-module__wcgw9G__container {
+    padding: 0 1rem;
+  }
+}
+
+.Footer-module-scss-module__wcgw9G__top .Footer-module-scss-module__wcgw9G__container {
+  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  gap: 4rem;
+  display: grid;
+}
+
+@media (max-width: 1024px) {
+  .Footer-module-scss-module__wcgw9G__top .Footer-module-scss-module__wcgw9G__container {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .Footer-module-scss-module__wcgw9G__top .Footer-module-scss-module__wcgw9G__container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.Footer-module-scss-module__wcgw9G__brand .Footer-module-scss-module__wcgw9G__logo {
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+}
+
+.Footer-module-scss-module__wcgw9G__brand .Footer-module-scss-module__wcgw9G__logo strong {
+  color: #c9a040;
+  letter-spacing: .05em;
+  font-family: Montserrat, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  display: block;
+}
+
+.Footer-module-scss-module__wcgw9G__brand .Footer-module-scss-module__wcgw9G__logo small {
+  color: #ffffff8c;
+  font-size: .7rem;
+  line-height: 1.4;
+}
+
+.Footer-module-scss-module__wcgw9G__brand p {
+  color: #fff9;
+  max-width: 280px;
+  margin-bottom: 1.5rem;
+  font-size: .88rem;
+  line-height: 1.75;
+}
+
+.Footer-module-scss-module__wcgw9G__brand address {
+  color: #ffffff8c;
+  font-size: .85rem;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.Footer-module-scss-module__wcgw9G__brand address a {
+  color: #00b4cc;
+}
+
+.Footer-module-scss-module__wcgw9G__brand address a:hover {
+  text-decoration: underline;
+}
+
+.Footer-module-scss-module__wcgw9G__links h4 {
+  color: #c9a040;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  font-family: Montserrat, sans-serif;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.Footer-module-scss-module__wcgw9G__links ul {
+  flex-direction: column;
+  gap: .6rem;
+  display: flex;
+}
+
+.Footer-module-scss-module__wcgw9G__links a {
+  color: #ffffffa6;
+  font-size: .87rem;
+  transition: color .3s;
+}
+
+.Footer-module-scss-module__wcgw9G__links a:hover {
+  color: #c9a040;
+}
+
+.Footer-module-scss-module__wcgw9G__contact h4 {
+  color: #c9a040;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  font-family: Montserrat, sans-serif;
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.Footer-module-scss-module__wcgw9G__contactItem {
+  margin-bottom: 1rem;
+}
+
+.Footer-module-scss-module__wcgw9G__contactItem strong {
+  color: #fffc;
+  margin-bottom: .2rem;
+  font-size: .82rem;
+  display: block;
+}
+
+.Footer-module-scss-module__wcgw9G__contactItem a {
+  color: #00b4cc;
+  font-size: .88rem;
+  transition: color .3s;
+}
+
+.Footer-module-scss-module__wcgw9G__contactItem a:hover {
+  color: #c9a040;
+}
+
+.Footer-module-scss-module__wcgw9G__website {
+  color: #ffffff80;
+  margin-top: 1rem;
+  font-size: .85rem;
+  transition: color .3s;
+  display: inline-block;
+}
+
+.Footer-module-scss-module__wcgw9G__website:hover {
+  color: #c9a040;
+}
+
+.Footer-module-scss-module__wcgw9G__bottom {
+  border-top: 1px solid #ffffff1a;
+  padding: 1.5rem 0;
+}
+
+.Footer-module-scss-module__wcgw9G__bottom .Footer-module-scss-module__wcgw9G__container {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  display: flex;
+}
+
+@media (max-width: 768px) {
+  .Footer-module-scss-module__wcgw9G__bottom .Footer-module-scss-module__wcgw9G__container {
+    text-align: center;
+    flex-direction: column;
+  }
+}
+
+.Footer-module-scss-module__wcgw9G__bottom p {
+  color: #fff6;
+  font-size: .78rem;
+}
+
+/*# sourceMappingURL=src_components_Footer_Footer_module_scss_module_css_1igg3k2._.single.css.map*/

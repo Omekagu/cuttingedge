@@ -1,0 +1,152 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.footer {
+  background: $navy;
+}
+
+.top {
+  padding: $space-3xl 0 $space-2xl;
+}
+
+.container {
+  @include container;
+}
+
+.top .container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  gap: $space-xl;
+
+  @include tablet { grid-template-columns: 1fr 1fr; gap: $space-lg; }
+  @include mobile { grid-template-columns: 1fr; }
+}
+
+.brand {
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    margin-bottom: $space-md;
+
+    strong {
+      display: block;
+      font-family: $font-heading;
+      font-size: 1.2rem;
+      font-weight: $fw-black;
+      color: $gold;
+      letter-spacing: 0.05em;
+    }
+
+    small {
+      font-size: 0.7rem;
+      color: rgba($white, 0.55);
+      line-height: 1.4;
+    }
+  }
+
+  p {
+    font-size: 0.88rem;
+    color: rgba($white, 0.6);
+    line-height: 1.75;
+    margin-bottom: $space-md;
+    max-width: 280px;
+  }
+
+  address {
+    font-style: normal;
+    font-size: 0.85rem;
+    color: rgba($white, 0.55);
+    line-height: 1.7;
+
+    a {
+      color: $teal;
+      &:hover { text-decoration: underline; }
+    }
+  }
+}
+
+.links {
+  h4 {
+    font-family: $font-heading;
+    font-size: 0.82rem;
+    font-weight: $fw-bold;
+    color: $gold;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: $space-md;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  a {
+    font-size: 0.87rem;
+    color: rgba($white, 0.65);
+    transition: color $transition;
+
+    &:hover { color: $gold; }
+  }
+}
+
+.contact {
+  h4 {
+    font-family: $font-heading;
+    font-size: 0.82rem;
+    font-weight: $fw-bold;
+    color: $gold;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: $space-md;
+  }
+}
+
+.contactItem {
+  margin-bottom: $space-sm;
+
+  strong {
+    display: block;
+    font-size: 0.82rem;
+    color: rgba($white, 0.8);
+    margin-bottom: 0.2rem;
+  }
+
+  a {
+    font-size: 0.88rem;
+    color: $teal;
+    transition: color $transition;
+
+    &:hover { color: $gold; }
+  }
+}
+
+.website {
+  display: inline-block;
+  margin-top: $space-sm;
+  font-size: 0.85rem;
+  color: rgba($white, 0.5);
+  transition: color $transition;
+
+  &:hover { color: $gold; }
+}
+
+.bottom {
+  border-top: 1px solid rgba($white, 0.1);
+  padding: $space-md 0;
+
+  .container {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: $space-xs;
+
+    @include mobile { flex-direction: column; text-align: center; }
+  }
+
+  p {
+    font-size: 0.78rem;
+    color: rgba($white, 0.4);
+  }
+}

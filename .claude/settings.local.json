@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\Public\\\\GitHub\\\\CEPSL\\\\client\\\\public\\\\images\" 2>&1 | Select-Object Name, @{N='KB';E={[int]\\($_.Length/1KB\\)}})",
+      "Bash(curl -s http://localhost:3000)"
+    ]
+  }
+}

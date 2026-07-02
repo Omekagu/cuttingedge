@@ -1,0 +1,189 @@
+/* [project]/src/components/Navbar/Navbar.module.scss.module.css [app-client] (css) */
+.Navbar-module-scss-module__N8yoJa__navbar {
+  z-index: 100;
+  background: none;
+  height: 80px;
+  transition: background .3s, box-shadow .3s;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.Navbar-module-scss-module__N8yoJa__navbar.Navbar-module-scss-module__N8yoJa__scrolled {
+  background: #0c1b2e;
+  box-shadow: 0 4px 20px #0000001f;
+}
+
+.Navbar-module-scss-module__N8yoJa__inner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .Navbar-module-scss-module__N8yoJa__inner {
+    padding: 0 1rem;
+  }
+}
+
+.Navbar-module-scss-module__N8yoJa__inner {
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__logo {
+  align-items: center;
+  gap: .75rem;
+  text-decoration: none;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__logoText {
+  flex-direction: column;
+  line-height: 1.2;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__logoText strong {
+  color: #c9a040;
+  letter-spacing: .05em;
+  font-family: Montserrat, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.Navbar-module-scss-module__N8yoJa__logoText small {
+  color: #ffffffb3;
+  letter-spacing: .02em;
+  font-family: Open Sans, sans-serif;
+  font-size: .65rem;
+}
+
+.Navbar-module-scss-module__N8yoJa__nav {
+  align-items: center;
+  gap: 1.5rem;
+  display: flex;
+}
+
+@media (max-width: 768px) {
+  .Navbar-module-scss-module__N8yoJa__nav {
+    background: #0c1b2e;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2.5rem;
+    transition: transform .3s;
+    position: fixed;
+    inset: 80px 0 0;
+    transform: translateX(100%);
+  }
+
+  .Navbar-module-scss-module__N8yoJa__nav.Navbar-module-scss-module__N8yoJa__open {
+    transform: translateX(0);
+  }
+}
+
+.Navbar-module-scss-module__N8yoJa__navLink {
+  color: #ffffffd9;
+  letter-spacing: .03em;
+  font-family: Open Sans, sans-serif;
+  font-size: .9rem;
+  font-weight: 600;
+  transition: color .3s;
+  position: relative;
+}
+
+.Navbar-module-scss-module__N8yoJa__navLink:after {
+  content: "";
+  background: #c9a040;
+  width: 0;
+  height: 2px;
+  transition: width .3s;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.Navbar-module-scss-module__N8yoJa__navLink:hover {
+  color: #c9a040;
+}
+
+.Navbar-module-scss-module__N8yoJa__navLink:hover:after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .Navbar-module-scss-module__N8yoJa__navLink {
+    font-size: 1.2rem;
+  }
+}
+
+.Navbar-module-scss-module__N8yoJa__cta {
+  cursor: pointer;
+  white-space: nowrap;
+  color: #0c1b2e;
+  background: #c9a040;
+  border: 2px solid #c9a040;
+  border-radius: 8px;
+  align-items: center;
+  gap: .5rem;
+  padding: .85rem 2rem;
+  font-family: Open Sans, sans-serif;
+  font-size: .9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all .3s;
+  display: inline-flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__cta:hover {
+  background: #e2c068;
+  border-color: #e2c068;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px #0000001f;
+}
+
+.Navbar-module-scss-module__N8yoJa__cta {
+  padding: .65rem 1.5rem;
+  font-size: .85rem;
+}
+
+.Navbar-module-scss-module__N8yoJa__burger {
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .Navbar-module-scss-module__N8yoJa__burger {
+    display: flex;
+  }
+}
+
+.Navbar-module-scss-module__N8yoJa__burger span {
+  background: #fff;
+  border-radius: 2px;
+  width: 24px;
+  height: 2px;
+  transition: all .3s;
+  display: block;
+}
+
+.Navbar-module-scss-module__N8yoJa__burger.Navbar-module-scss-module__N8yoJa__active span:first-child {
+  transform: translateY(7px)rotate(45deg);
+}
+
+.Navbar-module-scss-module__N8yoJa__burger.Navbar-module-scss-module__N8yoJa__active span:nth-child(2) {
+  opacity: 0;
+}
+
+.Navbar-module-scss-module__N8yoJa__burger.Navbar-module-scss-module__N8yoJa__active span:nth-child(3) {
+  transform: translateY(-7px)rotate(-45deg);
+}
+
+/*# sourceMappingURL=src_components_Navbar_Navbar_module_scss_module_css_1igg3k2._.single.css.map*/

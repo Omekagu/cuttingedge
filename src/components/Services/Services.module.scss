@@ -1,0 +1,135 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  @include section-padding;
+  background: $light-bg;
+}
+
+.container {
+  @include container;
+}
+
+.heading {
+  @include section-heading;
+
+  p {
+    max-width: 580px;
+    margin: 0 auto;
+  }
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: $gold;
+  margin: $space-sm auto $space-md;
+  border-radius: 2px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-xs;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-md;
+
+  @include tablet { grid-template-columns: repeat(2, 1fr); }
+  @include mobile { grid-template-columns: 1fr; }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: $white;
+  border-radius: $border-radius-lg;
+  padding: $space-lg;
+  border: 1px solid $border;
+  border-top: 4px solid transparent;
+  text-decoration: none;
+  transition: transform $transition, box-shadow $transition;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-md;
+  }
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1rem;
+    font-weight: $fw-bold;
+    color: $navy;
+    margin: $space-sm 0 0.5rem;
+    line-height: 1.3;
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: $muted;
+    line-height: 1.7;
+    flex: 1;
+    margin-bottom: $space-sm;
+  }
+
+  &.teal  { border-top-color: $teal; }
+  &.green { border-top-color: $green; }
+  &.gold  { border-top-color: $gold; }
+  &.navy  { border-top-color: $navy-mid; }
+}
+
+.cardIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  @include flex-center;
+
+  svg { width: 26px; height: 26px; }
+
+  .teal  & { background: rgba($teal, 0.1);  svg { color: $teal; } }
+  .green & { background: rgba($green, 0.1); svg { color: $green; } }
+  .gold  & { background: rgba($gold, 0.1);  svg { color: $gold; } }
+  .navy  & { background: rgba($navy-mid, 0.1); svg { color: $navy-mid; } }
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: $space-sm;
+
+  li {
+    font-size: 0.8rem;
+    color: $muted;
+    padding-left: 1rem;
+    position: relative;
+
+    &::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: $gold;
+      font-weight: $fw-bold;
+    }
+  }
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: $fw-medium;
+  color: $gold;
+  margin-top: auto;
+  transition: gap $transition;
+
+  .card:hover & { gap: 0.7rem; }
+}

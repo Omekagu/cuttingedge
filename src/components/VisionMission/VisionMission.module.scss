@@ -1,0 +1,127 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  @include section-padding;
+  background: $navy;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('/images/hexagon-pattern.jpeg') center/cover no-repeat;
+    opacity: 0.04;
+  }
+}
+
+.container {
+  @include container;
+  position: relative;
+  z-index: 1;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: $space-2xl;
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: $fw-medium;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $gold;
+    margin-bottom: $space-xs;
+  }
+
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: $fw-black;
+    color: $white;
+  }
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: $gold;
+  margin: $space-sm auto 0;
+  border-radius: 2px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-lg;
+
+  @include tablet { grid-template-columns: 1fr; }
+}
+
+.card {
+  border-radius: $border-radius-lg;
+  padding: $space-2xl $space-lg;
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+  }
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1.4rem;
+    font-weight: $fw-bold;
+    color: $white;
+    margin: $space-md 0 $space-sm;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: rgba($white, 0.78);
+  }
+}
+
+.vision {
+  background: $navy-mid;
+  border: 1px solid rgba($gold, 0.3);
+
+  &::after { background: $gold; }
+}
+
+.mission {
+  background: rgba($teal, 0.15);
+  border: 1px solid rgba($teal, 0.3);
+
+  &::after { background: $teal; }
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  @include flex-center;
+
+  svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .vision & {
+    background: rgba($gold, 0.15);
+    svg { color: $gold; }
+  }
+
+  .mission & {
+    background: rgba($teal, 0.2);
+    svg { color: $teal; }
+  }
+}

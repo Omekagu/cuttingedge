@@ -1,0 +1,338 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+// ─── Hero ─────────────────────────────────────────────────────────
+.hero {
+  padding: calc($nav-height + $space-3xl) 0 $space-3xl;
+  position: relative;
+
+  &.teal  { background: linear-gradient(135deg, $navy 0%, $navy-mid 60%, rgba($teal, 0.25) 100%); }
+  &.green { background: linear-gradient(135deg, $navy 0%, $navy-mid 60%, rgba($green, 0.2) 100%); }
+  &.gold  { background: linear-gradient(135deg, $navy 0%, $navy-mid 60%, rgba($gold, 0.2) 100%); }
+  &.navy  { background: linear-gradient(135deg, $navy 0%, $navy-light 100%); }
+}
+
+.heroInner {
+  @include container;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: rgba($white, 0.6);
+  margin-bottom: $space-md;
+  transition: color $transition;
+
+  svg { flex-shrink: 0; }
+  &:hover { color: $gold; }
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-xs;
+}
+
+.hero h1 {
+  font-family: $font-heading;
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  font-weight: $fw-black;
+  color: $white;
+  margin-bottom: $space-sm;
+  max-width: 700px;
+  line-height: 1.1;
+}
+
+.tagline {
+  font-size: 1.15rem;
+  color: rgba($white, 0.78);
+  max-width: 560px;
+  line-height: 1.65;
+}
+
+// ─── Overview ─────────────────────────────────────────────────────
+.overview {
+  @include section-padding;
+  background: $white;
+}
+
+.container {
+  @include container;
+}
+
+.overviewGrid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: $space-xl;
+  align-items: start;
+
+  @include tablet { grid-template-columns: 1fr; }
+}
+
+.overviewText {
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: $fw-black;
+    color: $navy;
+    margin-bottom: $space-md;
+  }
+
+  p {
+    font-size: 1rem;
+    color: $muted;
+    line-height: 1.8;
+    margin-bottom: $space-lg;
+  }
+}
+
+.fee {
+  display: flex;
+  gap: $space-sm;
+  align-items: flex-start;
+  background: $light-bg;
+  border-radius: $border-radius;
+  border-left: 4px solid $gold;
+  padding: $space-md;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    color: $gold;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  strong {
+    display: block;
+    font-family: $font-heading;
+    font-size: 0.8rem;
+    font-weight: $fw-bold;
+    color: $navy;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.25rem;
+  }
+
+  p {
+    font-size: 0.88rem;
+    color: $muted;
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
+.whyCard {
+  background: $navy;
+  border-radius: $border-radius-lg;
+  padding: $space-xl;
+  position: sticky;
+  top: calc($nav-height + $space-md);
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1.1rem;
+    font-weight: $fw-bold;
+    color: $gold;
+    margin-bottom: $space-sm;
+  }
+
+  p {
+    font-size: 0.92rem;
+    color: rgba($white, 0.78);
+    line-height: 1.8;
+    margin-bottom: $space-lg;
+  }
+}
+
+.ctaBtn {
+  @include btn-primary;
+  width: 100%;
+  justify-content: center;
+}
+
+// ─── Breakdown ────────────────────────────────────────────────────
+.breakdown {
+  @include section-padding;
+  background: $light-bg;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: $fw-black;
+    color: $navy;
+    margin-bottom: $space-xl;
+  }
+}
+
+.breakdownGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $space-md;
+
+  @include mobile { grid-template-columns: 1fr; }
+}
+
+.breakdownCard {
+  background: $white;
+  border-radius: $border-radius-lg;
+  padding: $space-lg;
+  border: 1px solid $border;
+  border-top: 4px solid transparent;
+
+  &.teal  { border-top-color: $teal; }
+  &.green { border-top-color: $green; }
+  &.gold  { border-top-color: $gold; }
+  &.navy  { border-top-color: $navy-mid; }
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1rem;
+    font-weight: $fw-bold;
+    color: $navy;
+    margin-bottom: $space-sm;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  li {
+    font-size: 0.88rem;
+    color: $muted;
+    padding-left: 1.2rem;
+    position: relative;
+    line-height: 1.5;
+
+    &::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: $teal;
+      font-weight: $fw-bold;
+      font-size: 0.8rem;
+    }
+  }
+
+  &.gold li::before { color: $gold; }
+  &.green li::before { color: $green; }
+  &.navy li::before { color: $navy-mid; }
+}
+
+// ─── CTA Band ─────────────────────────────────────────────────────
+.ctaBand {
+  background: $navy-mid;
+  padding: $space-2xl 0;
+}
+
+.ctaContent {
+  @include container;
+  text-align: center;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: $fw-black;
+    color: $white;
+    margin-bottom: $space-sm;
+  }
+
+  p {
+    font-size: 1rem;
+    color: rgba($white, 0.72);
+    max-width: 520px;
+    margin: 0 auto $space-lg;
+    line-height: 1.7;
+  }
+}
+
+.ctaActions {
+  display: flex;
+  gap: $space-sm;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  @include btn-primary;
+  font-size: 0.95rem;
+}
+
+.btnOutline {
+  @include btn-outline;
+  font-size: 0.95rem;
+}
+
+// ─── Other Services ───────────────────────────────────────────────
+.others {
+  @include section-padding;
+  background: $white;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+    font-weight: $fw-black;
+    color: $navy;
+    margin-bottom: $space-xl;
+  }
+}
+
+.othersGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-md;
+
+  @include tablet { grid-template-columns: 1fr; }
+}
+
+.otherCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: $light-bg;
+  border-radius: $border-radius-lg;
+  padding: $space-lg;
+  border: 1px solid $border;
+  border-top: 4px solid transparent;
+  text-decoration: none;
+  transition: transform $transition, box-shadow $transition;
+
+  &:hover { transform: translateY(-4px); box-shadow: $shadow-md; }
+
+  &.teal  { border-top-color: $teal; }
+  &.green { border-top-color: $green; }
+  &.gold  { border-top-color: $gold; }
+  &.navy  { border-top-color: $navy-mid; }
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1rem;
+    font-weight: $fw-bold;
+    color: $navy;
+  }
+
+  p {
+    font-size: 0.85rem;
+    color: $muted;
+    line-height: 1.6;
+    flex: 1;
+  }
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: $fw-medium;
+    color: $gold;
+    margin-top: auto;
+  }
+}

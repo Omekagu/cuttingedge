@@ -1,0 +1,153 @@
+@use 'variables' as *;
+
+// ─── Container ────────────────────────────────────────────────────
+@mixin container {
+  width: 100%;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 $space-lg;
+
+  @media (max-width: 768px) {
+    padding: 0 $space-sm;
+  }
+}
+
+// ─── Section padding ──────────────────────────────────────────────
+@mixin section-padding {
+  padding: $space-3xl 0;
+
+  @media (max-width: 768px) {
+    padding: $space-2xl 0;
+  }
+}
+
+// ─── Section heading ──────────────────────────────────────────────
+@mixin section-heading {
+  text-align: center;
+  margin-bottom: $space-2xl;
+
+  .eyebrow {
+    display: inline-block;
+    font-family: $font-body;
+    font-size: 0.8rem;
+    font-weight: $fw-medium;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $gold;
+    margin-bottom: $space-xs;
+  }
+
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: $fw-black;
+    color: $navy;
+    margin: 0 0 $space-sm;
+    line-height: 1.15;
+  }
+
+  p {
+    font-family: $font-body;
+    font-size: 1.05rem;
+    color: $muted;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  &.light {
+    h2 { color: $white; }
+    p  { color: $dark-muted; }
+  }
+}
+
+// ─── Gold divider ─────────────────────────────────────────────────
+@mixin gold-divider($width: 60px) {
+  content: '';
+  display: block;
+  width: $width;
+  height: 3px;
+  background: $gold;
+  margin: $space-sm auto 0;
+}
+
+// ─── Button base ──────────────────────────────────────────────────
+@mixin btn-base {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: $font-body;
+  font-size: 0.9rem;
+  font-weight: $fw-medium;
+  padding: 0.85rem 2rem;
+  border-radius: $border-radius;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all $transition;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+@mixin btn-primary {
+  @include btn-base;
+  background: $gold;
+  color: $navy;
+  border-color: $gold;
+
+  &:hover {
+    background: $gold-light;
+    border-color: $gold-light;
+    transform: translateY(-2px);
+    box-shadow: $shadow-md;
+  }
+}
+
+@mixin btn-outline {
+  @include btn-base;
+  background: transparent;
+  color: $white;
+  border-color: $white;
+
+  &:hover {
+    background: $white;
+    color: $navy;
+    transform: translateY(-2px);
+  }
+}
+
+// ─── Card ─────────────────────────────────────────────────────────
+@mixin card {
+  background: $white;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-sm;
+  border: 1px solid $border;
+  padding: $space-lg;
+  transition: transform $transition, box-shadow $transition;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-md;
+  }
+}
+
+// ─── Flex helpers ─────────────────────────────────────────────────
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// ─── Responsive ───────────────────────────────────────────────────
+@mixin mobile {
+  @media (max-width: 768px) { @content; }
+}
+
+@mixin tablet {
+  @media (max-width: 1024px) { @content; }
+}

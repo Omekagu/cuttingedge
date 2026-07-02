@@ -1,0 +1,124 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  @include section-padding;
+  background: $white;
+}
+
+.container {
+  @include container;
+}
+
+.heading {
+  @include section-heading;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: $gold;
+  margin: $space-sm auto $space-md;
+  border-radius: 2px;
+
+  &.light { background: rgba($white, 0.4); }
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-xs;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-md;
+
+  @include tablet { grid-template-columns: 1fr; }
+}
+
+.card {
+  @include card;
+  text-align: center;
+  padding: $space-xl $space-md;
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1.1rem;
+    font-weight: $fw-bold;
+    color: $navy;
+    margin: $space-sm 0 0.5rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: $muted;
+    line-height: 1.75;
+  }
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: rgba($gold, 0.1);
+  @include flex-center;
+  margin: 0 auto;
+
+  svg { width: 30px; height: 30px; color: $gold; }
+}
+
+// ─── Stakeholder Commitment ───────────────────────────────────────
+.commitment {
+  @include section-padding;
+  background: $navy;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-md;
+
+  @include tablet { grid-template-columns: 1fr; }
+}
+
+.pillar {
+  border-radius: $border-radius-lg;
+  padding: $space-xl $space-md;
+  text-align: center;
+  border: 1px solid transparent;
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1.15rem;
+    font-weight: $fw-bold;
+    color: $white;
+    margin-bottom: 0.6rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: rgba($white, 0.72);
+    line-height: 1.7;
+  }
+
+  &.gold {
+    background: rgba($gold, 0.1);
+    border-color: rgba($gold, 0.3);
+  }
+
+  &.teal {
+    background: rgba($teal, 0.1);
+    border-color: rgba($teal, 0.3);
+  }
+
+  &.green {
+    background: rgba($green, 0.1);
+    border-color: rgba($green, 0.3);
+  }
+}

@@ -1,0 +1,281 @@
+/* [project]/src/components/Contact/Contact.module.scss.module.css [app-client] (css) */
+.Contact-module-scss-module__EijsOG__section {
+  padding: 8rem 0;
+}
+
+@media (max-width: 768px) {
+  .Contact-module-scss-module__EijsOG__section {
+    padding: 6rem 0;
+  }
+}
+
+.Contact-module-scss-module__EijsOG__section {
+  background: #f8f9fa;
+}
+
+.Contact-module-scss-module__EijsOG__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .Contact-module-scss-module__EijsOG__container {
+    padding: 0 1rem;
+  }
+}
+
+.Contact-module-scss-module__EijsOG__heading {
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.Contact-module-scss-module__EijsOG__heading .Contact-module-scss-module__EijsOG__eyebrow {
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #c9a040;
+  margin-bottom: .5rem;
+  font-family: Open Sans, sans-serif;
+  font-size: .8rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.Contact-module-scss-module__EijsOG__heading h2 {
+  color: #0c1b2e;
+  margin: 0 0 1rem;
+  font-family: Montserrat, sans-serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.Contact-module-scss-module__EijsOG__heading p {
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: Open Sans, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.Contact-module-scss-module__EijsOG__heading.Contact-module-scss-module__EijsOG__light h2 {
+  color: #fff;
+}
+
+.Contact-module-scss-module__EijsOG__heading.Contact-module-scss-module__EijsOG__light p {
+  color: #94a3b8;
+}
+
+.Contact-module-scss-module__EijsOG__heading p {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.Contact-module-scss-module__EijsOG__divider {
+  background: #c9a040;
+  border-radius: 2px;
+  width: 60px;
+  height: 3px;
+  margin: 1rem auto 1.5rem;
+}
+
+.Contact-module-scss-module__EijsOG__eyebrow {
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #c9a040;
+  margin-bottom: .5rem;
+  font-size: .78rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.Contact-module-scss-module__EijsOG__layout {
+  grid-template-columns: 1fr 1.4fr;
+  align-items: start;
+  gap: 4rem;
+  display: grid;
+}
+
+@media (max-width: 1024px) {
+  .Contact-module-scss-module__EijsOG__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.Contact-module-scss-module__EijsOG__info {
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+}
+
+.Contact-module-scss-module__EijsOG__infoCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  box-shadow: 0 2px 8px #00000014;
+}
+
+.Contact-module-scss-module__EijsOG__infoCard strong {
+  color: #0c1b2e;
+  margin-bottom: .25rem;
+  font-family: Montserrat, sans-serif;
+  font-size: .85rem;
+  font-weight: 700;
+  display: block;
+}
+
+.Contact-module-scss-module__EijsOG__infoCard p {
+  color: #6b7280;
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+.Contact-module-scss-module__EijsOG__infoCard a {
+  color: #00b4cc;
+}
+
+.Contact-module-scss-module__EijsOG__infoCard a:hover {
+  text-decoration: underline;
+}
+
+.Contact-module-scss-module__EijsOG__infoIcon {
+  background: #c9a0401a;
+  border-radius: 8px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+}
+
+.Contact-module-scss-module__EijsOG__infoIcon svg {
+  color: #c9a040;
+  width: 20px;
+  height: 20px;
+}
+
+.Contact-module-scss-module__EijsOG__team {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 4rem;
+  box-shadow: 0 2px 8px #00000014;
+}
+
+.Contact-module-scss-module__EijsOG__team h3 {
+  color: #0c1b2e;
+  margin-bottom: 1.5rem;
+  font-family: Montserrat, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.Contact-module-scss-module__EijsOG__directors {
+  border-bottom: 1px solid #e5e7eb;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  display: flex;
+}
+
+.Contact-module-scss-module__EijsOG__director {
+  align-items: center;
+  gap: 1rem;
+  display: flex;
+}
+
+.Contact-module-scss-module__EijsOG__director > div {
+  flex-direction: column;
+  gap: .2rem;
+  display: flex;
+}
+
+.Contact-module-scss-module__EijsOG__director strong {
+  color: #0c1b2e;
+  font-family: Montserrat, sans-serif;
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+.Contact-module-scss-module__EijsOG__director span {
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-size: .78rem;
+}
+
+.Contact-module-scss-module__EijsOG__avatar {
+  color: #0c1b2e;
+  background: linear-gradient(135deg, #c9a040, #e2c068);
+  border-radius: 50%;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  font-family: Montserrat, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  display: flex;
+}
+
+.Contact-module-scss-module__EijsOG__phone {
+  color: #00b4cc;
+  align-items: center;
+  gap: .35rem;
+  font-size: .88rem;
+  font-weight: 600;
+  transition: color .3s;
+  display: inline-flex;
+}
+
+.Contact-module-scss-module__EijsOG__phone svg {
+  width: 14px;
+  height: 14px;
+}
+
+.Contact-module-scss-module__EijsOG__phone:hover {
+  color: #c9a040;
+}
+
+.Contact-module-scss-module__EijsOG__cta p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+  font-size: .92rem;
+  line-height: 1.7;
+}
+
+.Contact-module-scss-module__EijsOG__btn {
+  cursor: pointer;
+  white-space: nowrap;
+  color: #0c1b2e;
+  background: #c9a040;
+  border: 2px solid #c9a040;
+  border-radius: 8px;
+  align-items: center;
+  gap: .5rem;
+  padding: .85rem 2rem;
+  font-family: Open Sans, sans-serif;
+  font-size: .9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all .3s;
+  display: inline-flex;
+}
+
+.Contact-module-scss-module__EijsOG__btn:hover {
+  background: #e2c068;
+  border-color: #e2c068;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px #0000001f;
+}
+
+/*# sourceMappingURL=src_components_Contact_Contact_module_scss_module_css_1igg3k2._.single.css.map*/

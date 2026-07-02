@@ -1,0 +1,146 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  @include section-padding;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba($navy, 0.96) 0%, rgba($navy-mid, 0.92) 100%);
+}
+
+.container {
+  @include container;
+  position: relative;
+  z-index: 1;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: $space-2xl;
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: $fw-medium;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $gold;
+    margin-bottom: $space-xs;
+  }
+
+  h2 {
+    font-family: $font-heading;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: $fw-black;
+    color: $white;
+    margin-bottom: $space-sm;
+  }
+
+  p {
+    font-size: 1rem;
+    color: rgba($white, 0.72);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.75;
+  }
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: $gold;
+  margin: $space-sm auto $space-md;
+  border-radius: 2px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $space-md;
+  margin-bottom: $space-xl;
+
+  @include tablet { grid-template-columns: repeat(2, 1fr); }
+  @include mobile { grid-template-columns: 1fr; }
+}
+
+.statCard {
+  text-align: center;
+  background: rgba($white, 0.05);
+  border: 1px solid rgba($gold, 0.25);
+  border-radius: $border-radius-lg;
+  padding: $space-lg $space-sm;
+  transition: border-color $transition, background $transition;
+
+  &:hover {
+    background: rgba($gold, 0.08);
+    border-color: rgba($gold, 0.5);
+  }
+
+  strong {
+    display: block;
+    font-family: $font-heading;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: $fw-black;
+    color: $gold;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 0.78rem;
+    color: rgba($white, 0.55);
+    margin-top: 0.35rem;
+    line-height: 1.4;
+  }
+}
+
+.label {
+  display: block;
+  font-family: $font-body;
+  font-size: 0.8rem;
+  font-weight: $fw-medium;
+  color: rgba($white, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.insight {
+  display: flex;
+  gap: $space-md;
+  align-items: flex-start;
+  background: rgba($teal, 0.12);
+  border: 1px solid rgba($teal, 0.3);
+  border-radius: $border-radius-lg;
+  padding: $space-lg;
+
+  @include mobile { flex-direction: column; }
+
+  p {
+    font-size: 0.93rem;
+    color: rgba($white, 0.82);
+    line-height: 1.75;
+
+    strong { color: $teal; }
+  }
+}
+
+.insightIcon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba($teal, 0.2);
+  @include flex-center;
+
+  svg { width: 22px; height: 22px; color: $teal; }
+}

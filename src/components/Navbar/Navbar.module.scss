@@ -1,0 +1,135 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: $nav-height;
+  background: transparent;
+  transition: background $transition, box-shadow $transition;
+
+  &.scrolled {
+    background: $navy;
+    box-shadow: $shadow-md;
+  }
+}
+
+.inner {
+  @include container;
+  @include flex-between;
+  height: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+
+  strong {
+    font-family: $font-heading;
+    font-size: 1.1rem;
+    font-weight: $fw-black;
+    color: $gold;
+    letter-spacing: 0.05em;
+  }
+
+  small {
+    font-family: $font-body;
+    font-size: 0.65rem;
+    color: rgba($white, 0.7);
+    letter-spacing: 0.02em;
+  }
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: $space-md;
+
+  @include mobile {
+    position: fixed;
+    inset: $nav-height 0 0 0;
+    background: $navy;
+    flex-direction: column;
+    justify-content: center;
+    gap: $space-lg;
+    transform: translateX(100%);
+    transition: transform $transition;
+
+    &.open {
+      transform: translateX(0);
+    }
+  }
+}
+
+.navLink {
+  font-family: $font-body;
+  font-size: 0.9rem;
+  font-weight: $fw-medium;
+  color: rgba($white, 0.85);
+  letter-spacing: 0.03em;
+  transition: color $transition;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: $gold;
+    transition: width $transition;
+  }
+
+  &:hover {
+    color: $gold;
+
+    &::after { width: 100%; }
+  }
+
+  @include mobile {
+    font-size: 1.2rem;
+  }
+}
+
+.cta {
+  @include btn-primary;
+  font-size: 0.85rem;
+  padding: 0.65rem 1.5rem;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+
+  @include mobile { display: flex; }
+
+  span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: $white;
+    border-radius: 2px;
+    transition: all $transition;
+  }
+
+  &.active {
+    span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    span:nth-child(2) { opacity: 0; }
+    span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  }
+}

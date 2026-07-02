@@ -1,0 +1,88 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  @include section-padding;
+  background: $white;
+}
+
+.container {
+  @include container;
+}
+
+.heading {
+  @include section-heading;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: $gold;
+  margin: $space-sm auto $space-md;
+  border-radius: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-md;
+
+  // With 5 items: centre the 4th card so 4th+5th sit in cols 2–3
+  & > :nth-last-child(2):nth-child(3n+1) {
+    grid-column-start: 2;
+  }
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  @include card;
+  padding: $space-lg;
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1.05rem;
+    font-weight: $fw-bold;
+    color: $navy;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: $muted;
+    line-height: 1.7;
+  }
+}
+
+.cardTop {
+  @include flex-between;
+  margin-bottom: $space-sm;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: rgba($gold, 0.1);
+  @include flex-center;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    color: $gold;
+  }
+}
+
+.number {
+  font-family: $font-heading;
+  font-size: 2rem;
+  font-weight: $fw-black;
+  color: rgba($navy, 0.08);
+  line-height: 1;
+}

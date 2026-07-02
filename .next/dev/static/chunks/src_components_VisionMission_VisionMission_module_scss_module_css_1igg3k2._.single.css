@@ -1,0 +1,164 @@
+/* [project]/src/components/VisionMission/VisionMission.module.scss.module.css [app-client] (css) */
+.VisionMission-module-scss-module__x4nyEq__section {
+  padding: 8rem 0;
+}
+
+@media (max-width: 768px) {
+  .VisionMission-module-scss-module__x4nyEq__section {
+    padding: 6rem 0;
+  }
+}
+
+.VisionMission-module-scss-module__x4nyEq__section {
+  background: #0c1b2e;
+  position: relative;
+  overflow: hidden;
+}
+
+.VisionMission-module-scss-module__x4nyEq__section:before {
+  content: "";
+  opacity: .04;
+  background: url("/images/hexagon-pattern.jpeg") center / cover no-repeat;
+  position: absolute;
+  inset: 0;
+}
+
+.VisionMission-module-scss-module__x4nyEq__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .VisionMission-module-scss-module__x4nyEq__container {
+    padding: 0 1rem;
+  }
+}
+
+.VisionMission-module-scss-module__x4nyEq__container {
+  z-index: 1;
+  position: relative;
+}
+
+.VisionMission-module-scss-module__x4nyEq__heading {
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.VisionMission-module-scss-module__x4nyEq__heading .VisionMission-module-scss-module__x4nyEq__eyebrow {
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #c9a040;
+  margin-bottom: .5rem;
+  font-size: .78rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.VisionMission-module-scss-module__x4nyEq__heading h2 {
+  color: #fff;
+  font-family: Montserrat, sans-serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+}
+
+.VisionMission-module-scss-module__x4nyEq__divider {
+  background: #c9a040;
+  border-radius: 2px;
+  width: 60px;
+  height: 3px;
+  margin: 1rem auto 0;
+}
+
+.VisionMission-module-scss-module__x4nyEq__cards {
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  display: grid;
+}
+
+@media (max-width: 1024px) {
+  .VisionMission-module-scss-module__x4nyEq__cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.VisionMission-module-scss-module__x4nyEq__card {
+  border-radius: 16px;
+  padding: 6rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.VisionMission-module-scss-module__x4nyEq__card:after {
+  content: "";
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.VisionMission-module-scss-module__x4nyEq__card h3 {
+  color: #fff;
+  margin: 1.5rem 0 1rem;
+  font-family: Montserrat, sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.VisionMission-module-scss-module__x4nyEq__card p {
+  color: #ffffffc7;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.VisionMission-module-scss-module__x4nyEq__vision {
+  background: #1a2f47;
+  border: 1px solid #c9a0404d;
+}
+
+.VisionMission-module-scss-module__x4nyEq__vision:after {
+  background: #c9a040;
+}
+
+.VisionMission-module-scss-module__x4nyEq__mission {
+  background: #00b4cc26;
+  border: 1px solid #00b4cc4d;
+}
+
+.VisionMission-module-scss-module__x4nyEq__mission:after {
+  background: #00b4cc;
+}
+
+.VisionMission-module-scss-module__x4nyEq__icon {
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  display: flex;
+}
+
+.VisionMission-module-scss-module__x4nyEq__icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.VisionMission-module-scss-module__x4nyEq__vision .VisionMission-module-scss-module__x4nyEq__icon {
+  background: #c9a04026;
+}
+
+.VisionMission-module-scss-module__x4nyEq__vision .VisionMission-module-scss-module__x4nyEq__icon svg {
+  color: #c9a040;
+}
+
+.VisionMission-module-scss-module__x4nyEq__mission .VisionMission-module-scss-module__x4nyEq__icon {
+  background: #00b4cc33;
+}
+
+.VisionMission-module-scss-module__x4nyEq__mission .VisionMission-module-scss-module__x4nyEq__icon svg {
+  color: #00b4cc;
+}
+
+/*# sourceMappingURL=src_components_VisionMission_VisionMission_module_scss_module_css_1igg3k2._.single.css.map*/

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "sources": [
+    "../../../../src/app/layout.tsx"
+  ],
+  "sourcesContent": [
+    "import type { Metadata } from 'next'\nimport './globals.scss'\n\nexport const metadata: Metadata = {\n  title: 'CEPSL – Cutting-Edge Presentation and Solutions Ltd',\n  description:\n    'A strategic catalyst for hospitality growth and excellence across Nigeria and West Africa. Asset management, procurement, financial advisory, and project recovery.',\n  keywords: 'hospitality, Nigeria, hotel investment, asset management, CEPSL',\n}\n\nexport default function RootLayout({ children }: { children: React.ReactNode }) {\n  return (\n    <html lang=\"en\">\n      <body>{children}</body>\n    </html>\n  )\n}\n"
+  ],
+  "names": [
+    "metadata",
+    "title",
+    "description",
+    "keywords",
+    "RootLayout",
+    "children",
+    "lang"
+  ],
+  "mappings": "wEAUe,SAASI,AAAW,CAAEC,UAAQ,CAAiC,EAC5E,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAKC,KAAK,cACT,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,UAAMD,KAGb,eAbkC,CAChCJ,MAAO,sDACPC,YACE,sKACFC,SAAU,iEACZ"
+}
