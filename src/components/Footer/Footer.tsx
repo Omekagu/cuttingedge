@@ -9,12 +9,13 @@ const serviceLinks = [
   { label: 'Funding & Advisory',             href: '/services/corporate-funding-advisory' },
   { label: 'Design & Technical',             href: '/services/design-technical-support' },
   { label: 'Hospitality 360°',               href: '/services/hospitality-360' },
+  { label: 'Asset Management',               href: '/services/asset-management' },
 ]
 
 const navLinks = [
   { label: 'About Us',          href: '#about' },
   { label: 'Vision & Mission',  href: '#vision' },
-  { label: 'Core Values',       href: '#' },
+  { label: 'Core Values',       href: '#values' },
   { label: 'Market Opportunity',href: '#market' },
   { label: 'Contact',           href: '#contact' },
 ]
@@ -140,7 +141,13 @@ export default function Footer () {
               <polyline points='18 15 12 9 6 15'/>
             </svg>
           </a>
-          <p className={styles.tagline}>Nigeria&apos;s Strategic Hospitality Growth Catalyst</p>
+          <div className={styles.legalLinks}>
+            <Link href='/terms'>Terms &amp; Conditions</Link>
+            <span>·</span>
+            <Link href='/cookie-policy'>Cookie Policy</Link>
+            <span>·</span>
+            <Link href='/quote'>Get a Quote</Link>
+          </div>
         </div>
       </div>
 

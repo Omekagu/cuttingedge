@@ -291,3 +291,20 @@
   color: rgba($white, 0.28) !important;
   font-style: italic;
 }
+
+.legalLinks {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.75rem;
+
+  a {
+    color: rgba($white, 0.4);
+    text-decoration: none;
+    transition: color $transition;
+
+    &:hover { color: $gold; }
+  }
+
+  span { color: rgba($white, 0.2); }
+}

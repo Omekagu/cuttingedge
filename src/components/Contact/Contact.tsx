@@ -2,14 +2,14 @@ import styles from './Contact.module.scss'
 
 const contacts = [
   {
-    name: 'Paul Umoh',
-    phone: '+234 803 307 5414',
-    role: 'Director',
-  },
-  {
     name: 'Rudi Janse Van Rensburg',
     phone: '+234 906 223 0075',
-    role: 'Director',
+    role: 'Executive Director — Operations',
+  },
+  {
+    name: 'Paul Umoh',
+    phone: '+234 803 307 5414',
+    role: 'Chairman',
   },
 ]
 
@@ -77,7 +77,7 @@ export default function Contact() {
           </div>
 
           <div className={styles.team}>
-            <h3>Our Directors</h3>
+            <h3>Executive Leadership</h3>
             <div className={styles.directors}>
               {contacts.map((c) => (
                 <div key={c.name} className={styles.director}>

@@ -38,9 +38,11 @@
   grid-template-columns: repeat(3, 1fr);
   gap: $space-md;
 
-  // Centre the last 2 cards in a 3-col grid when there are 5 items
-  & > :nth-last-child(2):nth-child(3n+1) {
-    grid-column-start: 2;
+  // Centre the last 2 cards in a 3-col grid when there are 5 items — desktop only
+  @media (min-width: 1025px) {
+    & > :nth-last-child(2):nth-child(3n+1) {
+      grid-column-start: 2;
+    }
   }
 
   @include tablet { grid-template-columns: repeat(2, 1fr); }

@@ -70,6 +70,18 @@ const services = [
     description: 'Our integrated advisory approach supports clients throughout the entire hospitality lifecycle — from project advisory and end-to-end turnaround to sale-and-leaseback solutions and strategic project recovery.',
     items: ['Hospitality Project Advisory', 'End-to-End Turnaround', 'Sale & Leaseback Recovery'],
   },
+  {
+    slug: 'asset-management',
+    label: 'Asset Management',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <polyline points="9 12 11 14 15 10"/>
+      </svg>
+    ),
+    description: 'Our hospitality asset management services are built to protect and grow the long-term value of your hotel investment — from lifecycle planning and capital oversight to physical asset reviews and renovation guidance.',
+    items: ['Capital Expenditure Oversight', 'Asset Monitoring & Maintenance', 'Design & Development'],
+  },
 ]
 
 export default function Services () {
@@ -78,7 +90,7 @@ export default function Services () {
       <div className={styles.container}>
         <div className={styles.heading}>
           <span className={styles.eyebrow}>What We Do</span>
-          <h2>Six Pillars of Excellence</h2>
+          <h2>Seven Pillars of Excellence</h2>
           <div className={styles.divider} />
           <p>
             Integrated service pillars designed to take your hospitality asset

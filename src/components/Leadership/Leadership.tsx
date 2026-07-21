@@ -8,12 +8,6 @@ const team = [
     initials: 'PU',
   },
   {
-    name: 'Tola Osunkiyesi',
-    title: 'Managing Director',
-    bio: null,
-    initials: 'TO',
-  },
-  {
     name: 'Rudi Janse van Rensburg',
     title: 'Executive Director — Operations',
     bio: 'Rudi leads operational excellence and quality assurance across the portfolio, bringing extensive experience in hotel operations and performance optimisation. His structured approach ensures every property achieves its full operational potential.',

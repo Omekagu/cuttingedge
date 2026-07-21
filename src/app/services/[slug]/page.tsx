@@ -116,8 +116,8 @@ export default async function ServicePage({
                 <a href="mailto:info@cuttingedgeltd.com" className={styles.btnPrimary}>
                   Email Us
                 </a>
-                <a href="tel:+2348033075414" className={styles.btnOutline}>
-                  Call Paul Umoh
+                <a href="tel:+2349062230075" className={styles.btnOutline}>
+                  Call Rudi Janse Van Rensburg
                 </a>
               </div>
             </div>

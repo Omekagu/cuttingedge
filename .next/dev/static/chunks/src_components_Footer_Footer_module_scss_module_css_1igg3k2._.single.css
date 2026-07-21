@@ -331,4 +331,25 @@
   color: #ffffff47 !important;
 }
 
+.Footer-module-scss-module__wcgw9G__legalLinks {
+  align-items: center;
+  gap: .6rem;
+  font-size: .75rem;
+  display: flex;
+}
+
+.Footer-module-scss-module__wcgw9G__legalLinks a {
+  color: #fff6;
+  text-decoration: none;
+  transition: color .3s;
+}
+
+.Footer-module-scss-module__wcgw9G__legalLinks a:hover {
+  color: #c9a040;
+}
+
+.Footer-module-scss-module__wcgw9G__legalLinks span {
+  color: #fff3;
+}
+
 /*# sourceMappingURL=src_components_Footer_Footer_module_scss_module_css_1igg3k2._.single.css.map*/

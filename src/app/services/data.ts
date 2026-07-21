@@ -242,6 +242,44 @@ export const services: ServiceData[] = [
     ],
     why: 'When a hospitality project faces multiple simultaneous challenges — funding, design, management, and market positioning — piecemeal solutions are not enough. Hospitality 360° is the single point of accountability that ensures your asset reaches its full potential.',
   },
+  {
+    slug: 'asset-management',
+    label: 'Asset Management',
+    tagline: 'Protect and grow the long-term value of your hotel investment.',
+    color: 'navy',
+    description:
+      'Our hospitality asset management services are built to protect and grow the long-term value of your hotel investment. From lifecycle planning and capital oversight to physical asset reviews and renovation guidance, CEPSL ensures your property remains competitive, compliant, and financially sound in today\'s evolving hotel industry.',
+    engagementFee: 'Flat management fee calculated as a percentage of total Assets Under Management (AUM), or a performance-based fee earning a percentage of profits generated.',
+    breakdown: [
+      {
+        title: 'Capital Expenditure Oversight',
+        items: [
+          'Develop long-term capital expenditure strategies tailored to your hotel business',
+          'Review annual budgets for alignment with asset goals and impact on profitability',
+          'Access to our supplier database and pricing',
+        ],
+      },
+      {
+        title: 'Asset Monitoring and Maintenance',
+        items: [
+          'Assess physical condition and future capital needs including SLAs for all critical equipment',
+          'Evaluate IT and operational systems for competitiveness',
+          'Insurance policy review',
+          'Identify and mitigate operational and structural risks tied to your hotel asset',
+        ],
+      },
+      {
+        title: 'Design and Development',
+        items: [
+          'Tailored advice on design and development for renovations, repositioning, or new builds',
+          'Access to our preferred partner network of designers, project managers, and engineers',
+          'Guide execution of Property Improvement Plans (PIPs) in line with brand or market positioning',
+          'Expert technical services that support every stage of hotel development',
+        ],
+      },
+    ],
+    why: 'Hospitality assets decline in value without proactive capital planning and operational oversight. CEPSL\'s asset management service ensures your hotel remains competitive, compliant, and financially sound through every stage of its lifecycle.',
+  },
 ]
 
 export function getService(slug: string) {

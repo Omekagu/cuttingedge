@@ -33,11 +33,11 @@ export default function Navbar () {
             RC&nbsp;8358277 &nbsp;·&nbsp; Abuja &amp; Lagos, Nigeria
           </span>
           <div className={styles.topRight}>
-            <a href='tel:+2348033075414' className={styles.topLink}>
+            <a href='tel:+2349062230075' className={styles.topLink}>
               <svg width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2'>
                 <path d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.92-.92a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/>
               </svg>
-              +234 803 307 5414
+              +234 906 223 0075
             </a>
             <div className={styles.topDivider} />
             <a href='mailto:info@cuttingedgeltd.com' className={styles.topLink}>
@@ -97,11 +97,11 @@ export default function Navbar () {
               </a>
             ))}
             <a
-              href='#contact'
+              href='/quote'
               className={styles.cta}
               onClick={() => setMenuOpen(false)}
             >
-              Get In Touch
+              Get a Quote
             </a>
           </div>
 

@@ -1,0 +1,93 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.hero {
+  background: $navy;
+  padding: 7rem 0 3rem;
+  text-align: center;
+  border-bottom: 3px solid $gold;
+}
+
+.heroInner { @include container; }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-xs;
+}
+
+.hero h1 {
+  font-family: $font-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  color: $white;
+  margin: 0 0 0.5rem;
+}
+
+.hero p {
+  font-size: 0.88rem;
+  color: $dark-muted;
+}
+
+.content {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 4rem 2rem 6rem;
+
+  @include mobile { padding: 2.5rem 1.25rem 4rem; }
+
+  h2 {
+    font-family: $font-heading;
+    font-size: 1.1rem;
+    font-weight: $fw-bold;
+    color: $navy;
+    margin: 2.5rem 0 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid $gold-pale;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: $muted;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+
+    li {
+      font-size: 0.95rem;
+      color: $muted;
+      line-height: 1.8;
+      margin-bottom: 0.4rem;
+
+      strong { color: $navy; }
+    }
+  }
+
+  a {
+    color: $teal;
+    text-decoration: none;
+    font-weight: $fw-medium;
+
+    &:hover { text-decoration: underline; }
+  }
+
+  address {
+    font-style: normal;
+    font-size: 0.9rem;
+    color: $muted;
+    line-height: 1.8;
+    margin-top: 0.75rem;
+    background: $off-white;
+    padding: $space-md;
+    border-radius: $border-radius;
+    border-left: 3px solid $gold;
+  }
+}

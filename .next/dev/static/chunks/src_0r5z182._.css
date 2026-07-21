@@ -633,6 +633,27 @@
   color: #ffffff47 !important;
 }
 
+.Footer-module-scss-module__wcgw9G__legalLinks {
+  align-items: center;
+  gap: .6rem;
+  font-size: .75rem;
+  display: flex;
+}
+
+.Footer-module-scss-module__wcgw9G__legalLinks a {
+  color: #fff6;
+  text-decoration: none;
+  transition: color .3s;
+}
+
+.Footer-module-scss-module__wcgw9G__legalLinks a:hover {
+  color: #c9a040;
+}
+
+.Footer-module-scss-module__wcgw9G__legalLinks span {
+  color: #fff3;
+}
+
 /* [project]/src/app/services/[slug]/page.module.scss.module.css [app-client] (css) */
 .page-module-scss-module__-526qa__hero {
   padding: calc(80px + 8rem) 0 8rem;

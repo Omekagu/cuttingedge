@@ -93,8 +93,10 @@
   display: grid;
 }
 
-.CoreValues-module-scss-module__5Fq_ba__grid > :nth-last-child(2):nth-child(3n+1) {
-  grid-column-start: 2;
+@media (min-width: 1025px) {
+  .CoreValues-module-scss-module__5Fq_ba__grid > :nth-last-child(2):nth-child(3n+1) {
+    grid-column-start: 2;
+  }
 }
 
 @media (max-width: 1024px) {

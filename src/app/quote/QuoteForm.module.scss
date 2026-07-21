@@ -1,0 +1,487 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+// ── Hero ────────────────────────────────────────────────────────────
+.hero {
+  background: $navy;
+  padding: 7rem 0 3.5rem;
+  text-align: center;
+  border-bottom: 3px solid $gold;
+}
+
+.heroInner { @include container; }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-xs;
+}
+
+.heroTitle {
+  font-family: $font-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: $white;
+  margin: 0 0 $space-sm;
+  line-height: 1.1;
+}
+
+.heroSub {
+  font-size: 1rem;
+  color: $dark-muted;
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+// ── Promo Banner ────────────────────────────────────────────────────
+.promoBanner {
+  background: $gold;
+  padding: $space-sm $space-lg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-sm;
+  text-align: left;
+
+  svg { color: $navy; flex-shrink: 0; }
+
+  strong {
+    color: $navy;
+    font-size: 0.95rem;
+    font-weight: $fw-bold;
+    display: block;
+  }
+
+  span {
+    color: $navy;
+    font-size: 0.8rem;
+    opacity: 0.75;
+  }
+
+  @include mobile {
+    flex-direction: column;
+    text-align: center;
+    padding: $space-md;
+    gap: 0.5rem;
+  }
+}
+
+// ── Main layout ─────────────────────────────────────────────────────
+.main {
+  background: $light-bg;
+  @include section-padding;
+}
+
+.inner {
+  @include container;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: $space-lg;
+  align-items: start;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// ── Left: package list ───────────────────────────────────────────────
+.packages {}
+
+.engagementFee {
+  background: $navy;
+  border-radius: $border-radius-lg;
+  padding: $space-md $space-lg;
+  display: flex;
+  align-items: center;
+  gap: $space-md;
+  margin-bottom: $space-md;
+  border-left: 4px solid $gold;
+
+  svg {
+    color: $gold;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+  }
+
+  strong {
+    color: $gold;
+    font-size: 0.72rem;
+    font-weight: $fw-medium;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+
+  span {
+    color: $white;
+    font-size: 1.6rem;
+    font-weight: $fw-bold;
+    display: block;
+    line-height: 1.1;
+  }
+
+  small {
+    color: $dark-muted;
+    font-size: 0.78rem;
+    display: block;
+    margin-top: 0.3rem;
+    line-height: 1.4;
+  }
+
+  @include mobile { flex-direction: column; align-items: flex-start; gap: $space-sm; }
+}
+
+.sectionLabel {
+  font-family: $font-heading;
+  font-size: 0.75rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $muted;
+  margin-bottom: $space-md;
+}
+
+// ── Package grid ─────────────────────────────────────────────────────
+.packageGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-sm;
+
+  @include mobile { grid-template-columns: 1fr; }
+}
+
+.packageCard {
+  background: $white;
+  border-radius: $border-radius-lg;
+  padding: $space-md;
+  border: 2px solid $border;
+  cursor: pointer;
+  transition: border-color $transition, box-shadow $transition, transform $transition;
+  position: relative;
+  user-select: none;
+
+  &:hover {
+    border-color: rgba($teal, 0.5);
+    box-shadow: $shadow-sm;
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $gold;
+    outline-offset: 2px;
+  }
+
+  &.selected {
+    border-color: $teal;
+    background: rgba($teal, 0.04);
+    box-shadow: $shadow-md;
+    transform: translateY(-2px);
+  }
+}
+
+.pkgCheck {
+  position: absolute;
+  top: $space-md;
+  right: $space-md;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid $border;
+  background: $white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all $transition;
+  flex-shrink: 0;
+
+  svg { width: 11px; height: 11px; }
+
+  .selected & {
+    border-color: $teal;
+    background: $teal;
+    color: $white;
+  }
+}
+
+.pkgNum {
+  font-family: $font-heading;
+  font-size: 0.68rem;
+  font-weight: $fw-bold;
+  color: $gold;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.3rem;
+}
+
+.pkgName {
+  font-family: $font-heading;
+  font-size: 0.95rem;
+  font-weight: $fw-bold;
+  color: $navy;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+  padding-right: 28px;
+}
+
+.pkgPrice {
+  font-family: $font-heading;
+  font-size: 1.1rem;
+  font-weight: $fw-bold;
+  color: $teal;
+  margin-bottom: 0.2rem;
+}
+
+.pkgPriceNote {
+  font-size: 0.72rem;
+  color: $muted;
+  margin-bottom: 0.3rem;
+  font-style: italic;
+}
+
+.pkgDiscount {
+  display: inline-block;
+  background: rgba($green, 0.12);
+  color: darken($green, 8%);
+  font-size: 0.72rem;
+  font-weight: $fw-medium;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  margin-bottom: 0.6rem;
+}
+
+.pkgItems {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  border-top: 1px solid $border;
+  padding-top: 0.5rem;
+
+  li {
+    font-size: 0.78rem;
+    color: $muted;
+    padding: 0.18rem 0 0.18rem 1rem;
+    position: relative;
+    line-height: 1.4;
+
+    &::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: $gold;
+    }
+  }
+}
+
+// ── Right panel ──────────────────────────────────────────────────────
+.panel {
+  position: sticky;
+  top: calc(#{$top-bar-height} + #{$nav-height} + 1.5rem);
+  background: $navy;
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow-lg;
+
+  @media (max-width: 1024px) {
+    position: static;
+  }
+}
+
+// ── Summary ──────────────────────────────────────────────────────────
+.summary {
+  padding: $space-md $space-lg;
+  border-bottom: 1px solid rgba($white, 0.1);
+}
+
+.summaryTitle {
+  font-family: $font-heading;
+  font-size: 0.72rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-sm;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.35rem 0;
+
+  span {
+    font-size: 0.82rem;
+    color: $dark-muted;
+    flex: 1;
+    padding-right: 0.5rem;
+  }
+
+  strong {
+    font-size: 0.85rem;
+    color: $white;
+    white-space: nowrap;
+  }
+}
+
+.noSelection {
+  font-size: 0.82rem;
+  color: rgba($white, 0.3);
+  font-style: italic;
+  padding: 0.4rem 0;
+}
+
+.summaryDivider {
+  height: 1px;
+  background: rgba($white, 0.1);
+  margin: $space-sm 0;
+}
+
+.discountRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.3rem 0;
+
+  span, strong {
+    font-size: 0.82rem;
+    color: $green-light;
+  }
+}
+
+.summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: $space-sm;
+  margin-top: 0.25rem;
+
+  span {
+    font-size: 0.82rem;
+    color: $gold;
+    font-weight: $fw-medium;
+  }
+
+  strong {
+    font-family: $font-heading;
+    font-size: 1.3rem;
+    font-weight: $fw-bold;
+    color: $white;
+  }
+}
+
+.summaryNote {
+  font-size: 0.72rem;
+  color: rgba($white, 0.3);
+  margin-top: $space-sm;
+  line-height: 1.4;
+}
+
+// ── Contact form ─────────────────────────────────────────────────────
+.contactForm {
+  padding: $space-md $space-lg;
+}
+
+.formTitle {
+  font-family: $font-heading;
+  font-size: 0.72rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-sm;
+}
+
+.field {
+  margin-bottom: 0.9rem;
+  flex: 1;
+
+  label {
+    display: block;
+    font-size: 0.72rem;
+    color: $dark-muted;
+    margin-bottom: 0.35rem;
+    font-weight: $fw-medium;
+    letter-spacing: 0.06em;
+
+    span { color: $gold; margin-left: 2px; }
+  }
+
+  input, textarea {
+    width: 100%;
+    background: rgba($white, 0.06);
+    border: 1px solid rgba($white, 0.14);
+    border-radius: $border-radius;
+    color: $white;
+    font-family: $font-body;
+    font-size: 0.875rem;
+    padding: 0.6rem 0.85rem;
+    transition: border-color $transition, background $transition;
+    box-sizing: border-box;
+
+    &::placeholder { color: rgba($white, 0.28); }
+    &:focus { outline: none; border-color: $gold; background: rgba($white, 0.09); }
+  }
+
+  textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.errorMsg {
+  font-size: 0.8rem;
+  color: #F87171;
+  background: rgba(#F87171, 0.1);
+  border-radius: $border-radius;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.submitBtn {
+  width: 100%;
+  background: $gold;
+  color: $navy;
+  border: none;
+  border-radius: $border-radius;
+  font-family: $font-heading;
+  font-size: 0.9rem;
+  font-weight: $fw-bold;
+  padding: 0.85rem $space-md;
+  cursor: pointer;
+  transition: background $transition, transform $transition, opacity $transition;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  letter-spacing: 0.04em;
+
+  &:hover:not(:disabled) {
+    background: $gold-light;
+    transform: translateY(-1px);
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+.requiredNote {
+  font-size: 0.72rem;
+  color: rgba($white, 0.3);
+  text-align: center;
+  margin-top: $space-sm;
+  line-height: 1.5;
+}

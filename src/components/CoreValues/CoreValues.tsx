@@ -58,7 +58,7 @@ const values = [
 
 export default function CoreValues () {
   return (
-    <section className={styles.section}>
+    <section id="values" className={styles.section}>
       <div className={styles.container}>
         <div className={styles.heading}>
           <span className={styles.eyebrow}>What Drives Us</span>
