@@ -7,7 +7,7 @@ export default function Hero () {
       <div className={styles.bg}>
         <Image
           src='/images/hero-bg.jpeg'
-          alt='Modern glass buildings'
+          alt='Modern hospitality building'
           fill
           priority
           quality={90}
@@ -17,66 +17,61 @@ export default function Hero () {
       <div className={styles.overlay} />
 
       <div className={styles.content}>
-        <span className={styles.badge}>RC: 8358277 &nbsp;|&nbsp; Nigeria</span>
+        <div className={styles.main}>
+          <span className={styles.badge}>
+            Nigeria&apos;s Hospitality Catalyst &nbsp;·&nbsp; RC: 8358277
+          </span>
 
-        <h1 className={styles.title}>
-          <span className={styles.accent}>CEPSL</span>
-          <br />
-          Cutting Edge Presentation
-          <br />& Solutions Ltd
-        </h1>
+          <h1 className={styles.title}>
+            Redefining Hospitality
+            <span className={styles.titleGold}>Across Nigeria</span>
+          </h1>
 
-        <p className={styles.tagline}>
-          A Strategic Catalyst for Hospitality Growth &amp; Excellence
-        </p>
+          <p className={styles.tagline}>
+            Strategic advisory, asset management, and end-to-end project solutions —
+            transforming dormant properties into high-performance landmarks.
+          </p>
 
-        <div className={styles.actions}>
-          <a href='#services' className={styles.btnPrimary}>
-            Explore Our Services
-            <svg
-              width='16'
-              height='16'
-              viewBox='0 0 24 24'
-              fill='none'
-              stroke='currentColor'
-              strokeWidth='2.5'
-              strokeLinecap='round'
-              strokeLinejoin='round'
-            >
-              <path d='M5 12h14M12 5l7 7-7 7' />
-            </svg>
-          </a>
-          <a href='#contact' className={styles.btnOutline}>
-            Contact Us
-          </a>
-        </div>
-
-        <div className={styles.stats}>
-          <div className={styles.stat}>
-            <strong>100+</strong>
-            <span>
-              Years Combined
-              <br />
-              Experience
-            </span>
+          <div className={styles.actions}>
+            <a href='#services' className={styles.btnPrimary}>
+              Our Services
+              <svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2.5' strokeLinecap='round' strokeLinejoin='round'>
+                <path d='M5 12h14M12 5l7 7-7 7' />
+              </svg>
+            </a>
+            <a href='#contact' className={styles.btnOutline}>Get In Touch</a>
           </div>
         </div>
+
+        <a href='#about' className={styles.scroll} aria-label='Scroll to about'>
+          <span>Scroll</span>
+          <svg width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='1.5' strokeLinecap='round' strokeLinejoin='round'>
+            <polyline points='6 9 12 15 18 9' />
+          </svg>
+        </a>
       </div>
 
-      <a href='#about' className={styles.scroll} aria-label='Scroll down'>
-        <svg
-          width='20'
-          height='20'
-          viewBox='0 0 24 24'
-          fill='none'
-          stroke='currentColor'
-          strokeWidth='2'
-          strokeLinecap='round'
-          strokeLinejoin='round'
-        >
-          <path d='M12 5v14M5 12l7 7 7-7' />
-        </svg>
-      </a>
+      <div className={styles.statsBar}>
+        <div className={styles.statItem}>
+          <strong>100+</strong>
+          <span>Years Combined Experience</span>
+        </div>
+        <div className={styles.statDivider} />
+        <div className={styles.statItem}>
+          <strong>6</strong>
+          <span>Integrated Service Pillars</span>
+        </div>
+        <div className={styles.statDivider} />
+        <div className={styles.statItem}>
+          <strong>1,338+</strong>
+          <span>Hotel Projects in Pipeline</span>
+        </div>
+        <div className={styles.statDivider} />
+        <div className={styles.statItem}>
+          <strong>Abuja &amp; Lagos</strong>
+          <span>Active Offices in Nigeria</span>
+        </div>
+      </div>
     </section>
   )
 }

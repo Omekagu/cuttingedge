@@ -23,58 +23,44 @@ export default function About () {
           <div className={styles.divider} />
 
           <p>
-            Cutting-Edge Presentation and Solutions Limited (CEPSL) was
-            established with a clear strategic vision to address critical gaps
-            within the hospitality value chain and to serve as a growth catalyst
-            for Hospitality.
+            At CEPSL, we are a hospitality solutions company dedicated to helping
+            investors, developers, hotel owners, and hospitality brands transform
+            ideas into commercially successful and operationally efficient
+            hospitality assets.
           </p>
           <p>
-            The company is positioned as a support investment and execution
-            vehicle, providing structured solutions that enhance operational
-            efficiency and drive sustainable growth across the industry.
+            From concept development to grand opening, we provide end-to-end
+            advisory, development, technical, and project delivery solutions that
+            maximise investment returns, reduce project risks, and create
+            exceptional guest experiences.
           </p>
           <p>
-            Founded on the principle of long-term value creation, we move beyond
-            traditional management into strategic asset management, hospitality
-            investment support, project recovery, procurement and logistics.
+            Our collaborative approach ensures that every project is delivered
+            with precision, accountability, and a clear focus on long-term
+            performance — from blueprint to grand opening.
           </p>
 
           <div className={styles.highlights}>
             <div className={styles.highlight}>
-              <svg
-                viewBox='0 0 24 24'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth='2'
-              >
+              <svg viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2'>
                 <path d='M22 11.08V12a10 10 0 1 1-5.93-9.14' />
                 <polyline points='22 4 12 14.01 9 11.01' />
               </svg>
-              <span>Strategic Asset Management</span>
+              <span>End-to-End Project Delivery</span>
             </div>
             <div className={styles.highlight}>
-              <svg
-                viewBox='0 0 24 24'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth='2'
-              >
+              <svg viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2'>
                 <path d='M22 11.08V12a10 10 0 1 1-5.93-9.14' />
                 <polyline points='22 4 12 14.01 9 11.01' />
               </svg>
-              <span>Hospitality Investment Support</span>
+              <span>Investment Return Optimisation</span>
             </div>
             <div className={styles.highlight}>
-              <svg
-                viewBox='0 0 24 24'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth='2'
-              >
+              <svg viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2'>
                 <path d='M22 11.08V12a10 10 0 1 1-5.93-9.14' />
                 <polyline points='22 4 12 14.01 9 11.01' />
               </svg>
-              <span>Project Recovery &amp; Procurement</span>
+              <span>International Hospitality Standards</span>
             </div>
           </div>
 

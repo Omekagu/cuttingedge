@@ -1,0 +1,257 @@
+/* [project]/src/components/ProjectFramework/ProjectFramework.module.scss.module.css [app-client] (css) */
+.ProjectFramework-module-scss-module__FG9-PG__section {
+  padding: 8rem 0;
+}
+
+@media (max-width: 768px) {
+  .ProjectFramework-module-scss-module__FG9-PG__section {
+    padding: 6rem 0;
+  }
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__section {
+  background: #0c1b2e;
+  position: relative;
+  overflow: hidden;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__section:before {
+  content: "";
+  opacity: .03;
+  background: url("/images/hexagon-pattern.jpeg") center / cover no-repeat;
+  position: absolute;
+  inset: 0;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .ProjectFramework-module-scss-module__FG9-PG__container {
+    padding: 0 1rem;
+  }
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__container {
+  z-index: 1;
+  position: relative;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading {
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading .ProjectFramework-module-scss-module__FG9-PG__eyebrow {
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #c9a040;
+  margin-bottom: .5rem;
+  font-family: Open Sans, sans-serif;
+  font-size: .8rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading h2 {
+  color: #0c1b2e;
+  letter-spacing: -.02em;
+  margin: 0 0 1rem;
+  font-family: Playfair Display, Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading p {
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: Open Sans, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading.ProjectFramework-module-scss-module__FG9-PG__light h2 {
+  color: #fff;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading.ProjectFramework-module-scss-module__FG9-PG__light p {
+  color: #94a3b8;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading h2 {
+  color: #fff;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__heading p {
+  color: #ffffff9e;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__eyebrow {
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #c9a040;
+  margin-bottom: .5rem;
+  font-size: .78rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__divider {
+  background: #c9a040;
+  border-radius: 2px;
+  width: 60px;
+  height: 2px;
+  margin: 1rem auto 1.5rem;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phases {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5rem;
+  margin-top: 6rem;
+  display: grid;
+}
+
+@media (max-width: 1024px) {
+  .ProjectFramework-module-scss-module__FG9-PG__phases {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .ProjectFramework-module-scss-module__FG9-PG__phases {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phase {
+  position: relative;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phaseTop {
+  align-items: center;
+  margin-bottom: 1.5rem;
+  display: flex;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__iconWrap {
+  background: #c9a0401f;
+  border: 1px solid #c9a0404d;
+  border-radius: 50%;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  transition: background .3s, border-color .3s;
+  display: flex;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__iconWrap svg {
+  color: #c9a040;
+  width: 26px;
+  height: 26px;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phase:hover .ProjectFramework-module-scss-module__FG9-PG__iconWrap {
+  background: #c9a04038;
+  border-color: #c9a04099;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__connector {
+  background: linear-gradient(to right, #c9a04059, #c9a04014);
+  flex: 1;
+  height: 1px;
+  margin-left: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .ProjectFramework-module-scss-module__FG9-PG__connector {
+    display: none;
+  }
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phaseNumber {
+  color: #c9a0402e;
+  margin-bottom: .4rem;
+  font-family: Playfair Display, Georgia, serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1;
+  transition: color .3s;
+  display: block;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phase:hover .ProjectFramework-module-scss-module__FG9-PG__phaseNumber {
+  color: #c9a04052;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phaseTitle {
+  color: #fff;
+  margin-bottom: .75rem;
+  font-family: Montserrat, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phaseDesc {
+  color: #ffffff94;
+  margin-bottom: 1.5rem;
+  font-size: .865rem;
+  line-height: 1.8;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phaseItems {
+  flex-direction: column;
+  gap: .35rem;
+  display: flex;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phaseItems li {
+  color: #ffffff73;
+  padding-left: 1rem;
+  font-size: .79rem;
+  position: relative;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__phaseItems li:before {
+  content: "›";
+  color: #c9a040;
+  opacity: .7;
+  font-weight: 700;
+  position: absolute;
+  left: 0;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__note {
+  background: #ffffff0a;
+  border: 1px solid #c9a0402e;
+  border-radius: 16px;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 6rem;
+  padding: 1.5rem 2.5rem;
+  display: flex;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__note svg {
+  color: #c9a040;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: .15rem;
+}
+
+.ProjectFramework-module-scss-module__FG9-PG__note p {
+  color: #ffffff8c;
+  font-size: .875rem;
+  line-height: 1.75;
+}
+
+/*# sourceMappingURL=src_components_ProjectFramework_ProjectFramework_module_scss_module_css_1igg3k2._.single.css.map*/

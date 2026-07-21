@@ -2,29 +2,30 @@ import styles from './CompetitiveAdvantage.module.scss'
 
 const advantages = [
   {
-    title: 'Hybrid Business Model',
+    title: 'Integrated Service Offering',
     description:
-      'Experienced partners delivering seamless remote and in-person meeting coordination at every stage of the project lifecycle.',
+      'Our strength lies in integrating strategic advisory, technical expertise, and operational excellence into a single, seamless service — rather than delivering isolated solutions.',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+        <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
       </svg>
     ),
   },
   {
-    title: 'Local Execution',
+    title: 'Trusted Partnership Model',
     description:
-      'Strong presence in Abuja and Lagos ensures we understand the nuances of the Nigerian market and are fully on the ground.',
+      'We work alongside our clients as trusted partners — not just service providers — managing every stage of the journey with professionalism, transparency, and accountability.',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+        <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
       </svg>
     ),
   },
   {
-    title: 'Data-Driven Experience',
+    title: 'Structured Methodology',
     description:
-      'Leveraging market intelligence and 100+ years of combined experience to ensure every project is "bankable" and execution-ready.',
+      'Our six pillars of expertise, combined with a four-phase project delivery framework, help clients reduce risks, optimise investments, and develop assets built for sustainable success.',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
@@ -35,18 +36,18 @@ const advantages = [
 
 const commitments = [
   {
-    title: 'Economic Impact',
-    text: 'Creating employment and empowerment in host communities.',
+    title: 'Quality & Innovation',
+    text: 'Every project reflects our dedication to quality, innovation, and delivering hospitality destinations built for performance.',
     color: 'gold',
   },
   {
-    title: 'Local Content',
-    text: 'Prioritizing local artisans and suppliers within our procurement strategy.',
+    title: 'Collaboration & Excellence',
+    text: 'We approach every engagement as a collaborative partner — focused on precision, accountability, and long-term client success.',
     color: 'teal',
   },
   {
-    title: 'Sustainability',
-    text: 'Ensuring project execution leads to long-term socio-economic impact.',
+    title: 'Positioned for Growth',
+    text: 'Whether a new development or complete hospitality solution, we create assets designed for growth and positioned for lasting success.',
     color: 'green',
   },
 ]

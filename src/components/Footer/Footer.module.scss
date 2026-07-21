@@ -5,8 +5,10 @@
   background: $navy;
 }
 
+// ─── Main Columns ─────────────────────────────────────────────────
 .top {
   padding: $space-3xl 0 $space-2xl;
+  border-bottom: 1px solid rgba($white, 0.07);
 }
 
 .container {
@@ -15,13 +17,15 @@
 
 .top .container {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  grid-template-columns: 2fr 1fr 1fr 1.6fr;
   gap: $space-xl;
+  align-items: start;
 
   @include tablet { grid-template-columns: 1fr 1fr; gap: $space-lg; }
   @include mobile { grid-template-columns: 1fr; }
 }
 
+// ─── Brand Column ─────────────────────────────────────────────────
 .brand {
   .logo {
     display: flex;
@@ -32,47 +36,60 @@
     strong {
       display: block;
       font-family: $font-heading;
-      font-size: 1.2rem;
+      font-size: 1.25rem;
       font-weight: $fw-black;
       color: $gold;
       letter-spacing: 0.05em;
     }
 
     small {
-      font-size: 0.7rem;
-      color: rgba($white, 0.55);
+      font-size: 0.68rem;
+      color: rgba($white, 0.45);
       line-height: 1.4;
     }
   }
 
   p {
-    font-size: 0.88rem;
-    color: rgba($white, 0.6);
-    line-height: 1.75;
-    margin-bottom: $space-md;
-    max-width: 280px;
-  }
-
-  address {
-    font-style: normal;
-    font-size: 0.85rem;
+    font-size: 0.875rem;
     color: rgba($white, 0.55);
-    line-height: 1.7;
+    line-height: 1.8;
+    margin-bottom: $space-lg;
+    max-width: 290px;
+  }
+}
 
-    a {
-      color: $teal;
-      &:hover { text-decoration: underline; }
+// ─── Social Icons ─────────────────────────────────────────────────
+.social {
+  display: flex;
+  gap: $space-sm;
+
+  a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba($white, 0.14);
+    @include flex-center;
+    color: rgba($white, 0.55);
+    transition: border-color $transition, color $transition, background $transition;
+
+    svg { width: 16px; height: 16px; }
+
+    &:hover {
+      border-color: $gold;
+      color: $gold;
+      background: rgba($gold, 0.08);
     }
   }
 }
 
+// ─── Link Columns ─────────────────────────────────────────────────
 .links {
   h4 {
     font-family: $font-heading;
-    font-size: 0.82rem;
+    font-size: 0.75rem;
     font-weight: $fw-bold;
     color: $gold;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     margin-bottom: $space-md;
   }
@@ -80,73 +97,197 @@
   ul {
     display: flex;
     flex-direction: column;
-    gap: 0.6rem;
+    gap: 0.65rem;
   }
 
   a {
-    font-size: 0.87rem;
-    color: rgba($white, 0.65);
+    font-size: 0.875rem;
+    color: rgba($white, 0.58);
     transition: color $transition;
 
     &:hover { color: $gold; }
   }
 }
 
+// ─── Contact Column ───────────────────────────────────────────────
 .contact {
   h4 {
     font-family: $font-heading;
-    font-size: 0.82rem;
+    font-size: 0.75rem;
     font-weight: $fw-bold;
     color: $gold;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     margin-bottom: $space-md;
   }
 }
 
-.contactItem {
+.contactRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
   margin-bottom: $space-sm;
 
-  strong {
-    display: block;
-    font-size: 0.82rem;
-    color: rgba($white, 0.8);
-    margin-bottom: 0.2rem;
+  svg {
+    width: 15px;
+    height: 15px;
+    color: $gold;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+  }
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
   }
 
   a {
-    font-size: 0.88rem;
-    color: $teal;
+    font-size: 0.85rem;
+    color: rgba($white, 0.72);
     transition: color $transition;
 
     &:hover { color: $gold; }
   }
+
+  span {
+    font-size: 0.78rem;
+    color: rgba($white, 0.42);
+  }
 }
 
-.website {
+.getInTouch {
   display: inline-block;
-  margin-top: $space-sm;
-  font-size: 0.85rem;
-  color: rgba($white, 0.5);
-  transition: color $transition;
+  margin-top: $space-md;
+  font-family: $font-body;
+  font-size: 0.82rem;
+  font-weight: $fw-medium;
+  color: $navy;
+  background: $gold;
+  border: 1px solid $gold;
+  border-radius: $border-radius;
+  padding: 0.6rem 1.4rem;
+  transition: background $transition, color $transition;
 
-  &:hover { color: $gold; }
+  &:hover {
+    background: transparent;
+    color: $gold;
+  }
 }
 
+// ─── Newsletter Strip ─────────────────────────────────────────────
+.newsletter {
+  padding: $space-xl 0;
+  border-bottom: 1px solid rgba($white, 0.07);
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-lg;
+
+    @include tablet { flex-direction: column; align-items: flex-start; }
+  }
+}
+
+.newsletterText {
+  h3 {
+    font-family: $font-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $white;
+    margin-bottom: 0.3rem;
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: rgba($white, 0.5);
+    line-height: 1.6;
+  }
+}
+
+.newsletterForm {
+  display: flex;
+  gap: 0;
+  flex-shrink: 0;
+
+  @include mobile { width: 100%; }
+
+  input {
+    background: rgba($white, 0.06);
+    border: 1px solid rgba($white, 0.14);
+    border-right: none;
+    border-radius: $border-radius 0 0 $border-radius;
+    padding: 0.75rem 1.2rem;
+    font-size: 0.875rem;
+    color: $white;
+    width: 240px;
+    outline: none;
+    transition: border-color $transition;
+
+    &::placeholder { color: rgba($white, 0.35); }
+    &:focus { border-color: rgba($gold, 0.5); }
+
+    @include mobile { flex: 1; width: auto; }
+  }
+
+  button {
+    background: $gold;
+    color: $navy;
+    font-family: $font-body;
+    font-size: 0.85rem;
+    font-weight: $fw-bold;
+    padding: 0.75rem 1.4rem;
+    border: none;
+    border-radius: 0 $border-radius $border-radius 0;
+    cursor: pointer;
+    letter-spacing: 0.04em;
+    transition: background $transition;
+    white-space: nowrap;
+
+    &:hover { background: $gold-light; }
+  }
+}
+
+// ─── Copyright Bar ────────────────────────────────────────────────
 .bottom {
-  border-top: 1px solid rgba($white, 0.1);
   padding: $space-md 0;
 
   .container {
-    @include flex-between;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-sm;
     flex-wrap: wrap;
-    gap: $space-xs;
 
     @include mobile { flex-direction: column; text-align: center; }
   }
 
   p {
-    font-size: 0.78rem;
-    color: rgba($white, 0.4);
+    font-size: 0.75rem;
+    color: rgba($white, 0.35);
   }
+}
+
+.scrollTop {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba($white, 0.14);
+  @include flex-center;
+  color: rgba($white, 0.45);
+  flex-shrink: 0;
+  transition: border-color $transition, color $transition, background $transition;
+
+  &:hover {
+    border-color: $gold;
+    color: $gold;
+    background: rgba($gold, 0.08);
+  }
+}
+
+.tagline {
+  font-size: 0.75rem;
+  color: rgba($white, 0.28) !important;
+  font-style: italic;
 }

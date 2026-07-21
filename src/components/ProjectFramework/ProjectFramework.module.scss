@@ -1,0 +1,179 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  @include section-padding;
+  background: $navy;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('/images/hexagon-pattern.jpeg') center/cover no-repeat;
+    opacity: 0.03;
+  }
+}
+
+.container {
+  @include container;
+  position: relative;
+  z-index: 1;
+}
+
+.heading {
+  @include section-heading;
+
+  h2 { color: $white; }
+  p  { color: rgba($white, 0.62); }
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: $fw-medium;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-xs;
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background: $gold;
+  margin: $space-sm auto $space-md;
+  border-radius: 2px;
+}
+
+// ─── Phases Grid ──────────────────────────────────────────────────
+.phases {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $space-lg;
+  margin-top: $space-2xl;
+
+  @include tablet { grid-template-columns: repeat(2, 1fr); }
+  @include mobile { grid-template-columns: 1fr; }
+}
+
+.phase {
+  position: relative;
+}
+
+// ─── Phase Top (icon + connector line) ───────────────────────────
+.phaseTop {
+  display: flex;
+  align-items: center;
+  margin-bottom: $space-md;
+}
+
+.iconWrap {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba($gold, 0.12);
+  border: 1px solid rgba($gold, 0.3);
+  @include flex-center;
+  flex-shrink: 0;
+  transition: background $transition, border-color $transition;
+
+  svg {
+    width: 26px;
+    height: 26px;
+    color: $gold;
+  }
+
+  .phase:hover & {
+    background: rgba($gold, 0.22);
+    border-color: rgba($gold, 0.6);
+  }
+}
+
+.connector {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, rgba($gold, 0.35), rgba($gold, 0.08));
+  margin-left: $space-sm;
+
+  @include tablet { display: none; }
+}
+
+// ─── Phase Content ────────────────────────────────────────────────
+.phaseNumber {
+  display: block;
+  font-family: $font-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: rgba($gold, 0.18);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+  transition: color $transition;
+
+  .phase:hover & { color: rgba($gold, 0.32); }
+}
+
+.phaseTitle {
+  font-family: $font-heading;
+  font-size: 1rem;
+  font-weight: $fw-bold;
+  color: $white;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.phaseDesc {
+  font-size: 0.865rem;
+  color: rgba($white, 0.58);
+  line-height: 1.8;
+  margin-bottom: $space-md;
+}
+
+.phaseItems {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+
+  li {
+    font-size: 0.79rem;
+    color: rgba($white, 0.45);
+    padding-left: 1rem;
+    position: relative;
+
+    &::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: $gold;
+      font-weight: $fw-bold;
+      opacity: 0.7;
+    }
+  }
+}
+
+// ─── Note Bar ─────────────────────────────────────────────────────
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-sm;
+  background: rgba($white, 0.04);
+  border: 1px solid rgba($gold, 0.18);
+  border-radius: $border-radius-lg;
+  padding: $space-md $space-lg;
+  margin-top: $space-2xl;
+
+  svg {
+    width: 20px;
+    height: 20px;
+    color: $gold;
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: rgba($white, 0.55);
+    line-height: 1.75;
+  }
+}

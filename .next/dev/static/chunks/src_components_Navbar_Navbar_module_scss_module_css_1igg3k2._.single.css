@@ -1,18 +1,124 @@
 /* [project]/src/components/Navbar/Navbar.module.scss.module.css [app-client] (css) */
-.Navbar-module-scss-module__N8yoJa__navbar {
-  z-index: 100;
-  background: none;
-  height: 80px;
-  transition: background .3s, box-shadow .3s;
+.Navbar-module-scss-module__N8yoJa__header {
+  z-index: 1000;
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
 }
 
-.Navbar-module-scss-module__N8yoJa__navbar.Navbar-module-scss-module__N8yoJa__scrolled {
-  background: #0c1b2e;
-  box-shadow: 0 4px 20px #0000001f;
+.Navbar-module-scss-module__N8yoJa__topBar {
+  background: #07111f;
+  border-bottom: 1px solid #c9a0401f;
+  height: 36px;
+  transition: height .3s, opacity .3s, border-color .3s;
+  overflow: hidden;
+}
+
+.Navbar-module-scss-module__N8yoJa__scrolled .Navbar-module-scss-module__N8yoJa__topBar {
+  opacity: 0;
+  pointer-events: none;
+  height: 0;
+}
+
+@media (max-width: 768px) {
+  .Navbar-module-scss-module__N8yoJa__topBar {
+    display: none;
+  }
+}
+
+.Navbar-module-scss-module__N8yoJa__topInner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .Navbar-module-scss-module__N8yoJa__topInner {
+    padding: 0 1rem;
+  }
+}
+
+.Navbar-module-scss-module__N8yoJa__topInner {
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__topLeft {
+  color: #ffffff80;
+  letter-spacing: .04em;
+  font-family: Open Sans, sans-serif;
+  font-size: .71rem;
+}
+
+.Navbar-module-scss-module__N8yoJa__topRight {
+  align-items: center;
+  gap: .9rem;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__topLink {
+  color: #fff9;
+  align-items: center;
+  gap: .35rem;
+  font-family: Open Sans, sans-serif;
+  font-size: .71rem;
+  text-decoration: none;
+  transition: color .3s;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__topLink svg {
+  opacity: .65;
+  flex-shrink: 0;
+  transition: opacity .3s;
+}
+
+.Navbar-module-scss-module__N8yoJa__topLink:hover {
+  color: #c9a040;
+}
+
+.Navbar-module-scss-module__N8yoJa__topLink:hover svg {
+  opacity: 1;
+}
+
+.Navbar-module-scss-module__N8yoJa__topDivider {
+  background: #ffffff26;
+  flex-shrink: 0;
+  width: 1px;
+  height: 13px;
+}
+
+.Navbar-module-scss-module__N8yoJa__topSocial {
+  align-items: center;
+  gap: .6rem;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__topSocial a {
+  color: #ffffff80;
+  transition: color .3s;
+  display: flex;
+}
+
+.Navbar-module-scss-module__N8yoJa__topSocial a:hover {
+  color: #c9a040;
+}
+
+.Navbar-module-scss-module__N8yoJa__navbar {
+  -webkit-backdrop-filter: blur(4px);
+  background: #0c1b2e26;
+  height: 80px;
+  transition: background .3s, box-shadow .3s, -webkit-backdrop-filter .3s, backdrop-filter .3s;
+}
+
+.Navbar-module-scss-module__N8yoJa__scrolled .Navbar-module-scss-module__N8yoJa__navbar {
+  -webkit-backdrop-filter: blur(24px);
+  background: #0c1b2ef5;
+  box-shadow: 0 2px 28px #00000059;
 }
 
 .Navbar-module-scss-module__N8yoJa__inner {
@@ -36,6 +142,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__logo {
+  flex-shrink: 0;
   align-items: center;
   gap: .75rem;
   text-decoration: none;
@@ -50,17 +157,17 @@
 
 .Navbar-module-scss-module__N8yoJa__logoText strong {
   color: #c9a040;
-  letter-spacing: .05em;
+  letter-spacing: .06em;
   font-family: Montserrat, sans-serif;
   font-size: 1.1rem;
   font-weight: 800;
 }
 
 .Navbar-module-scss-module__N8yoJa__logoText small {
-  color: #ffffffb3;
-  letter-spacing: .02em;
+  color: #fff9;
+  letter-spacing: .03em;
   font-family: Open Sans, sans-serif;
-  font-size: .65rem;
+  font-size: .6rem;
 }
 
 .Navbar-module-scss-module__N8yoJa__nav {
@@ -71,6 +178,7 @@
 
 @media (max-width: 768px) {
   .Navbar-module-scss-module__N8yoJa__nav {
+    z-index: 999;
     background: #0c1b2e;
     flex-direction: column;
     justify-content: center;
@@ -87,11 +195,13 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__navLink {
-  color: #ffffffd9;
-  letter-spacing: .03em;
+  color: #ffffffd1;
+  letter-spacing: .1em;
+  text-transform: uppercase;
   font-family: Open Sans, sans-serif;
-  font-size: .9rem;
+  font-size: .78rem;
   font-weight: 600;
+  text-decoration: none;
   transition: color .3s;
   position: relative;
 }
@@ -100,7 +210,7 @@
   content: "";
   background: #c9a040;
   width: 0;
-  height: 2px;
+  height: 1.5px;
   transition: width .3s;
   position: absolute;
   bottom: -4px;
@@ -117,7 +227,8 @@
 
 @media (max-width: 768px) {
   .Navbar-module-scss-module__N8yoJa__navLink {
-    font-size: 1.2rem;
+    letter-spacing: .1em;
+    font-size: 1.15rem;
   }
 }
 
@@ -147,15 +258,18 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__cta {
-  padding: .65rem 1.5rem;
-  font-size: .85rem;
+  letter-spacing: .06em;
+  padding: .6rem 1.5rem;
+  font-size: .78rem;
 }
 
 .Navbar-module-scss-module__N8yoJa__burger {
   cursor: pointer;
+  background: none;
+  border: none;
   flex-direction: column;
   gap: 5px;
-  padding: 4px;
+  padding: 6px;
   display: none;
 }
 

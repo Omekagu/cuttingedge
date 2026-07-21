@@ -58,8 +58,9 @@
 
 .VisionMission-module-scss-module__x4nyEq__heading h2 {
   color: #fff;
-  font-family: Montserrat, sans-serif;
-  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  letter-spacing: -.02em;
+  font-family: Playfair Display, Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 800;
 }
 

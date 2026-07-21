@@ -3,7 +3,7 @@
 
 .section {
   @include section-padding;
-  background: $light-bg;
+  background: $off-white;
 }
 
 .container {
@@ -12,19 +12,6 @@
 
 .heading {
   @include section-heading;
-
-  p {
-    max-width: 580px;
-    margin: 0 auto;
-  }
-}
-
-.divider {
-  width: 60px;
-  height: 3px;
-  background: $gold;
-  margin: $space-sm auto $space-md;
-  border-radius: 2px;
 }
 
 .eyebrow {
@@ -37,6 +24,15 @@
   margin-bottom: $space-xs;
 }
 
+.divider {
+  width: 60px;
+  height: 2px;
+  background: $gold;
+  margin: $space-sm auto $space-md;
+  border-radius: 2px;
+}
+
+// ─── Card Grid ────────────────────────────────────────────────────
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -46,70 +42,133 @@
   @include mobile { grid-template-columns: 1fr; }
 }
 
+// ─── Card ─────────────────────────────────────────────────────────
 .card {
   display: flex;
   flex-direction: column;
   background: $white;
   border-radius: $border-radius-lg;
-  padding: $space-lg;
-  border: 1px solid $border;
-  border-top: 4px solid transparent;
+  padding: $space-xl $space-lg;
   text-decoration: none;
-  transition: transform $transition, box-shadow $transition;
+  border: 1px solid rgba($navy, 0.06);
+  transition: background 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.35s ease,
+              border-color 0.45s ease;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: $gold;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
 
   &:hover {
-    transform: translateY(-5px);
-    box-shadow: $shadow-md;
-  }
+    background: $navy;
+    transform: translateY(-6px);
+    box-shadow: 0 24px 64px rgba($navy, 0.28);
+    border-color: transparent;
 
-  h3 {
-    font-family: $font-heading;
-    font-size: 1rem;
-    font-weight: $fw-bold;
-    color: $navy;
-    margin: $space-sm 0 0.5rem;
-    line-height: 1.3;
-  }
+    &::before { transform: scaleX(1); }
 
-  p {
-    font-size: 0.875rem;
-    color: $muted;
-    line-height: 1.7;
-    flex: 1;
-    margin-bottom: $space-sm;
-  }
+    .cardIcon {
+      background: rgba($gold, 0.18);
+      svg { color: $gold; }
+    }
 
-  &.teal  { border-top-color: $teal; }
-  &.green { border-top-color: $green; }
-  &.gold  { border-top-color: $gold; }
-  &.navy  { border-top-color: $navy-mid; }
+    .cardTitle  { color: $white; }
+    .cardDesc   { color: rgba($white, 0.68); }
+    .items li   { color: rgba($white, 0.6); }
+    .items li::before { color: $gold; }
+    .footerLine { background: rgba($gold, 0.3); }
+    .more       { color: $gold; gap: 0.7rem; }
+  }
 }
 
+// ─── Featured card (permanently dark) ────────────────────────────
+.featured {
+  background: $navy;
+  border-color: transparent;
+  box-shadow: 0 12px 40px rgba($navy, 0.22);
+
+  &::before { transform: scaleX(1); }
+
+  .cardIcon {
+    background: rgba($gold, 0.18);
+    svg { color: $gold; }
+  }
+
+  .cardTitle  { color: $white; }
+  .cardDesc   { color: rgba($white, 0.68); }
+  .items li   { color: rgba($white, 0.6); }
+  .items li::before { color: $gold; }
+  .footerLine { background: rgba($gold, 0.3); }
+  .more       { color: $gold; }
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 64px rgba($navy, 0.4);
+  }
+}
+
+// ─── Card Internals ───────────────────────────────────────────────
 .cardIcon {
-  width: 52px;
-  height: 52px;
-  border-radius: 12px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba($gold, 0.1);
   @include flex-center;
+  margin-bottom: $space-md;
+  flex-shrink: 0;
+  transition: background 0.45s ease;
 
-  svg { width: 26px; height: 26px; }
+  svg {
+    width: 24px;
+    height: 24px;
+    color: $gold;
+    transition: color 0.45s ease;
+  }
+}
 
-  .teal  & { background: rgba($teal, 0.1);  svg { color: $teal; } }
-  .green & { background: rgba($green, 0.1); svg { color: $green; } }
-  .gold  & { background: rgba($gold, 0.1);  svg { color: $gold; } }
-  .navy  & { background: rgba($navy-mid, 0.1); svg { color: $navy-mid; } }
+.cardTitle {
+  font-family: $font-heading;
+  font-size: 1.05rem;
+  font-weight: $fw-bold;
+  color: $navy;
+  margin-bottom: 0.65rem;
+  line-height: 1.3;
+  transition: color 0.45s ease;
+}
+
+.cardDesc {
+  font-size: 0.875rem;
+  color: $muted;
+  line-height: 1.8;
+  flex: 1;
+  margin-bottom: $space-md;
+  transition: color 0.45s ease;
 }
 
 .items {
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
-  margin-bottom: $space-sm;
+  gap: 0.35rem;
+  margin-bottom: $space-md;
 
   li {
-    font-size: 0.8rem;
+    font-size: 0.79rem;
     color: $muted;
-    padding-left: 1rem;
+    padding-left: 1.1rem;
     position: relative;
+    transition: color 0.45s ease;
 
     &::before {
       content: '›';
@@ -117,19 +176,56 @@
       left: 0;
       color: $gold;
       font-weight: $fw-bold;
+      transition: color 0.45s ease;
     }
   }
+}
+
+.cardFooter {
+  margin-top: auto;
+}
+
+.footerLine {
+  height: 1px;
+  background: rgba($navy, 0.08);
+  margin-bottom: $space-sm;
+  transition: background 0.45s ease;
 }
 
 .more {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
   font-size: 0.82rem;
   font-weight: $fw-medium;
   color: $gold;
-  margin-top: auto;
-  transition: gap $transition;
+  letter-spacing: 0.02em;
+  transition: gap 0.3s ease, color 0.45s ease;
+}
 
-  .card:hover & { gap: 0.7rem; }
+// ─── Bottom CTA ───────────────────────────────────────────────────
+.cta {
+  text-align: center;
+  margin-top: $space-2xl;
+}
+
+.ctaLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: $font-body;
+  font-size: 0.92rem;
+  font-weight: $fw-medium;
+  color: $navy;
+  letter-spacing: 0.02em;
+  transition: color $transition, gap $transition;
+
+  &::after {
+    display: none;
+  }
+
+  &:hover {
+    color: $gold;
+    gap: 0.9rem;
+  }
 }

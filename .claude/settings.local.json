@@ -3,7 +3,16 @@
     "allow": [
       "Bash(python -c ' *)",
       "PowerShell(Get-ChildItem \"c:\\\\Users\\\\Public\\\\GitHub\\\\CEPSL\\\\client\\\\public\\\\images\" 2>&1 | Select-Object Name, @{N='KB';E={[int]\\($_.Length/1KB\\)}})",
-      "Bash(curl -s http://localhost:3000)"
+      "Bash(curl -s http://localhost:3000)",
+      "WebFetch(domain:hospitalityeq.com)",
+      "WebFetch(domain:www.hospitalityeq.com)",
+      "Bash(curl -s http://localhost:3002 -o /dev/null -w \"%{http_code}\")",
+      "Bash(Invoke-WebRequest -Uri http://localhost:3002 -UseBasicParsing -TimeoutSec 5)",
+      "Bash(Select-Object -ExpandProperty StatusCode)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri http://localhost:3002 -UseBasicParsing -TimeoutSec 8; Write-Host \"OK $\\($r.StatusCode\\)\" } catch { Write-Host \"Error: $_\" })",
+      "PowerShell(netstat -ano)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri http://localhost:3000 -UseBasicParsing -TimeoutSec 8; Write-Host \"OK $\\($r.StatusCode\\)\" } catch { Write-Host \"Error: $_\" })",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri http://localhost:3000 -UseBasicParsing -TimeoutSec 8; if \\($r.Content -match \"error|Error|Cannot\"\\) { Write-Host \"ERRORS FOUND\"; $r.Content | Select-String -Pattern \"error|Error\" -AllMatches | Select-Object -First 5 } else { Write-Host \"Page loaded OK, length: $\\($r.Content.Length\\)\" } } catch { Write-Host \"Request failed: $_\" })"
     ]
   }
 }
