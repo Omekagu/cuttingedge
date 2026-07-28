@@ -139,25 +139,13 @@
   }
 }
 
-// ─── Nav Links ────────────────────────────────────────────────────
+// ─── Desktop Nav Links ────────────────────────────────────────────
 .nav {
   display: flex;
   align-items: center;
   gap: $space-md;
 
-  @include mobile {
-    position: fixed;
-    inset: $nav-height 0 0 0;
-    background: $navy;
-    flex-direction: column;
-    justify-content: center;
-    gap: $space-lg;
-    transform: translateX(100%);
-    transition: transform $transition;
-    z-index: 999;
-
-    &.open { transform: translateX(0); }
-  }
+  @include mobile { display: none; }
 }
 
 .navLink {
@@ -185,11 +173,6 @@
   &:hover {
     color: $gold;
     &::after { width: 100%; }
-  }
-
-  @include mobile {
-    font-size: 1.15rem;
-    letter-spacing: 0.1em;
   }
 }
 
@@ -226,4 +209,67 @@
     span:nth-child(2) { opacity: 0; }
     span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   }
+}
+
+// ─── Mobile Drawer ────────────────────────────────────────────────
+// Placed as a direct child of <header> — outside the backdrop-filter
+// element — so position:fixed resolves to the viewport correctly.
+.mobileDrawer {
+  display: none;
+
+  @include mobile {
+    display: flex;
+    position: fixed;
+    top: $nav-height;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: $navy;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: $space-lg;
+    transform: translateX(100%);
+    transition: transform $transition-slow;
+    z-index: 998;
+    padding: $space-xl $space-md;
+
+    &.drawerOpen { transform: translateX(0); }
+  }
+}
+
+.drawerLink {
+  font-family: $font-body;
+  font-size: 1.2rem;
+  font-weight: $fw-medium;
+  color: rgba($white, 0.82);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color $transition;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: $gold;
+    transition: width $transition;
+  }
+
+  &:hover {
+    color: $gold;
+    &::after { width: 100%; }
+  }
+}
+
+.drawerCta {
+  @include btn-primary;
+  font-size: 0.95rem;
+  padding: 0.85rem 2.5rem;
+  margin-top: $space-sm;
+  letter-spacing: 0.06em;
 }

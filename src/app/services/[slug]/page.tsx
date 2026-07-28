@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
+
 import type { Metadata } from 'next'
 import Navbar from '@/components/Navbar/Navbar'
 import Footer from '@/components/Footer/Footer'
@@ -113,11 +114,14 @@ export default async function ServicePage({
               <h2>Ready to Get Started?</h2>
               <p>Contact our team to discuss how this service applies to your specific hospitality project.</p>
               <div className={styles.ctaActions}>
-                <a href="mailto:info@cuttingedgeltd.com" className={styles.btnPrimary}>
+                <Link href="/quote" className={styles.btnPrimary}>
+                  Request a Proposal
+                </Link>
+                <a href="mailto:info@cuttingedgeltd.com" className={styles.btnOutline}>
                   Email Us
                 </a>
                 <a href="tel:+2349062230075" className={styles.btnOutline}>
-                  Call Rudi Janse Van Rensburg
+                  Call Us
                 </a>
               </div>
             </div>

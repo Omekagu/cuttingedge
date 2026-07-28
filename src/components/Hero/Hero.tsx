@@ -19,7 +19,7 @@ export default function Hero () {
       <div className={styles.content}>
         <div className={styles.main}>
           <span className={styles.badge}>
-            Nigeria&apos;s Hospitality Catalyst &nbsp;·&nbsp; RC: 8358277
+            Nigeria&apos;s Hospitality Catalyst &nbsp;·&nbsp;
           </span>
 
           <h1 className={styles.title}>
@@ -28,24 +28,45 @@ export default function Hero () {
           </h1>
 
           <p className={styles.tagline}>
-            Strategic advisory, asset management, and end-to-end project solutions —
-            transforming dormant properties into high-performance landmarks.
+            Strategic advisory, asset management, and end-to-end project
+            solutions — transforming dormant properties into high-performance
+            landmarks.
           </p>
 
           <div className={styles.actions}>
             <a href='#services' className={styles.btnPrimary}>
               Our Services
-              <svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2.5' strokeLinecap='round' strokeLinejoin='round'>
+              <svg
+                width='16'
+                height='16'
+                viewBox='0 0 24 24'
+                fill='none'
+                stroke='currentColor'
+                strokeWidth='2.5'
+                strokeLinecap='round'
+                strokeLinejoin='round'
+              >
                 <path d='M5 12h14M12 5l7 7-7 7' />
               </svg>
             </a>
-            <a href='#contact' className={styles.btnOutline}>Get In Touch</a>
+            <a href='#contact' className={styles.btnOutline}>
+              Get In Touch
+            </a>
           </div>
         </div>
 
         <a href='#about' className={styles.scroll} aria-label='Scroll to about'>
           <span>Scroll</span>
-          <svg width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='1.5' strokeLinecap='round' strokeLinejoin='round'>
+          <svg
+            width='20'
+            height='20'
+            viewBox='0 0 24 24'
+            fill='none'
+            stroke='currentColor'
+            strokeWidth='1.5'
+            strokeLinecap='round'
+            strokeLinejoin='round'
+          >
             <polyline points='6 9 12 15 18 9' />
           </svg>
         </a>
