@@ -34,7 +34,7 @@
 .Leadership-module-scss-module__OOlg6a__heading .Leadership-module-scss-module__OOlg6a__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-family: Open Sans, sans-serif;
   font-size: .8rem;
@@ -53,7 +53,7 @@
 }
 
 .Leadership-module-scss-module__OOlg6a__heading p {
-  color: #6b7280;
+  color: #2b2e34;
   max-width: 600px;
   margin: 0 auto;
   font-family: Open Sans, sans-serif;
@@ -72,7 +72,7 @@
 .Leadership-module-scss-module__OOlg6a__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .78rem;
   font-weight: 600;
@@ -80,7 +80,7 @@
 }
 
 .Leadership-module-scss-module__OOlg6a__divider {
-  background: #c9a040;
+  background: #a68955;
   border-radius: 2px;
   width: 60px;
   height: 2px;
@@ -114,14 +114,14 @@
 }
 
 .Leadership-module-scss-module__OOlg6a__card:hover {
-  border-color: #c9a04040;
+  border-color: #a6895540;
   transform: translateY(-4px);
   box-shadow: 0 4px 20px #0000001f;
 }
 
 .Leadership-module-scss-module__OOlg6a__avatar {
-  background: linear-gradient(135deg, #1a2f47 0%, #0c1b2e 100%);
-  border: 2px solid #c9a04059;
+  background: linear-gradient(135deg, #2b2e34 0%, #0c1b2e 100%);
+  border: 2px solid #a6895559;
   border-radius: 50%;
   justify-content: center;
   align-items: center;
@@ -132,7 +132,7 @@
 }
 
 .Leadership-module-scss-module__OOlg6a__avatar span {
-  color: #c9a040;
+  color: #a68955;
   letter-spacing: .05em;
   font-family: Playfair Display, Georgia, serif;
   font-size: 1.5rem;
@@ -149,7 +149,7 @@
 }
 
 .Leadership-module-scss-module__OOlg6a__role {
-  color: #c9a040;
+  color: #a68955;
   text-transform: uppercase;
   letter-spacing: .1em;
   margin-bottom: .8rem;
@@ -159,7 +159,7 @@
 }
 
 .Leadership-module-scss-module__OOlg6a__info p {
-  color: #6b7280;
+  color: #2b2e34;
   margin-top: .6rem;
   font-size: .865rem;
   line-height: 1.8;

@@ -34,7 +34,7 @@
 .CoreValues-module-scss-module__5Fq_ba__heading .CoreValues-module-scss-module__5Fq_ba__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-family: Open Sans, sans-serif;
   font-size: .8rem;
@@ -53,7 +53,7 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__heading p {
-  color: #6b7280;
+  color: #2b2e34;
   max-width: 600px;
   margin: 0 auto;
   font-family: Open Sans, sans-serif;
@@ -72,7 +72,7 @@
 .CoreValues-module-scss-module__5Fq_ba__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .78rem;
   font-weight: 600;
@@ -80,7 +80,7 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__divider {
-  background: #c9a040;
+  background: #a68955;
   border-radius: 2px;
   width: 60px;
   height: 2px;
@@ -88,9 +88,10 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__grid {
+  flex-flow: wrap;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
-  display: grid;
+  display: flex;
 }
 
 @media (min-width: 1025px) {
@@ -122,7 +123,7 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__card:hover {
-  border-color: #c9a04059;
+  border-color: #a6895559;
   transform: translateY(-4px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -143,7 +144,7 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__card:hover .CoreValues-module-scss-module__5Fq_ba__ghostNumber {
-  color: #c9a0401f;
+  color: #a689551f;
 }
 
 .CoreValues-module-scss-module__5Fq_ba__cardTop {
@@ -154,7 +155,7 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__icon {
-  background: #c9a0401a;
+  background: #a689551a;
   border-radius: 12px;
   flex-shrink: 0;
   justify-content: center;
@@ -166,13 +167,13 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__icon svg {
-  color: #c9a040;
+  color: #a68955;
   width: 22px;
   height: 22px;
 }
 
 .CoreValues-module-scss-module__5Fq_ba__card:hover .CoreValues-module-scss-module__5Fq_ba__icon {
-  background: #c9a0402e;
+  background: #a689552e;
 }
 
 .CoreValues-module-scss-module__5Fq_ba__number {
@@ -195,7 +196,7 @@
 }
 
 .CoreValues-module-scss-module__5Fq_ba__cardDesc {
-  color: #6b7280;
+  color: #2b2e34;
   font-size: .875rem;
   line-height: 1.8;
 }

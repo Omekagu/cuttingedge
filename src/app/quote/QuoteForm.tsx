@@ -21,7 +21,12 @@ const PACKAGES: Pkg[] = [
     number: '01',
     label: 'Operational Efficiency',
     price: 10_000_000,
-    items: ['Operational Efficiency Assessment', 'Green Energy Integration', 'Resource Workflow Efficiency', 'Smart Utility Management'],
+    items: [
+      'Operational Efficiency Assessment',
+      'Green Energy Integration',
+      'Resource Workflow Efficiency',
+      'Smart Utility Management'
+    ]
   },
   {
     slug: 'hospitality-development',
@@ -29,21 +34,33 @@ const PACKAGES: Pkg[] = [
     label: 'Hospitality Development',
     price: 4_000_000,
     priceNote: '+ 10% of procurement cost',
-    items: ['Infrastructure Restoration', 'FF&E Procurement & Revamp', 'Facility Upgrade & Expansion'],
+    items: [
+      'Infrastructure Restoration',
+      'FF&E Procurement & Revamp',
+      'Facility Upgrade & Expansion'
+    ]
   },
   {
     slug: 'setup-equipping-management',
     number: '03',
     label: 'Set Up, Equipping & Management',
     price: 20_000_000,
-    items: ['Branding & Workforce Capacity Building', 'Sensor & Guest Experience Design', 'Revenue & PR / Marketing Execution'],
+    items: [
+      'Branding & Workforce Capacity Building',
+      'Sensor & Guest Experience Design',
+      'Revenue & PR / Marketing Execution'
+    ]
   },
   {
     slug: 'corporate-funding-advisory',
     number: '04',
     label: 'Corporate Funding & Advisory',
     price: 90_000_000,
-    items: ['Institutional Funding Package / Brokerage', 'Debt & / or Equity Funding Provision', 'Sweat Equity Funding Provision'],
+    items: [
+      'Institutional Funding Package / Brokerage',
+      'Debt & / or Equity Funding Provision',
+      'Sweat Equity Funding Provision'
+    ]
   },
   {
     slug: 'design-technical-support',
@@ -51,15 +68,24 @@ const PACKAGES: Pkg[] = [
     label: 'Design & Technical Support',
     price: 21_000_000,
     priceNote: '+ % depending on scope',
-    items: ['Architectural Design', 'MEP – FLS Engineering', 'Interior Spatial Planning', 'ELV & Smart Network Designs'],
+    items: [
+      'Architectural Design',
+      'MEP – FLS Engineering',
+      'Interior Spatial Planning',
+      'ELV & Smart Network Designs'
+    ]
   },
   {
     slug: 'hospitality-360',
     number: '06',
-    label: 'Hospitality 360°',
+    label: 'Hospitality 360° Suite',
     price: 29_000_000,
     priceNote: '+ % depending on scope',
-    items: ['Hospitality Project Advisory', 'End-to-End Project Turnaround', 'Sale & Leaseback Project Recovery'],
+    items: [
+      'Hospitality Project Advisory',
+      'End-to-End Project Turnaround',
+      'Sale & Leaseback Project Recovery'
+    ]
   },
   {
     slug: 'asset-management',
@@ -67,24 +93,33 @@ const PACKAGES: Pkg[] = [
     label: 'Asset Management',
     price: 90_000_000,
     priceNote: 'Fee based on AUM % or performance',
-    items: ['Capital Expenditure Oversight', 'Asset Monitoring & Maintenance', 'Design & Development'],
-  },
+    items: [
+      'Capital Expenditure Oversight',
+      'Asset Monitoring & Maintenance',
+      'Design & Development'
+    ]
+  }
 ]
 
-function fmt(n: number) {
+function fmt (n: number) {
   return '₦' + n.toLocaleString('en-NG')
 }
 
-export default function QuoteForm() {
+export default function QuoteForm () {
   const discountActive = new Date() <= DISCOUNT_END
 
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [form, setForm] = useState({
-    name: '', company: '', email: '', phone: '', location: '', message: '',
+    name: '',
+    company: '',
+    email: '',
+    phone: '',
+    location: '',
+    message: ''
   })
   const [error, setError] = useState('')
 
-  function toggle(slug: string) {
+  function toggle (slug: string) {
     setSelected(prev => {
       const next = new Set(prev)
       if (next.has(slug)) next.delete(slug)
@@ -94,9 +129,10 @@ export default function QuoteForm() {
   }
 
   const { serviceTotal, discount, total } = useMemo(() => {
-    const serviceTotal = PACKAGES
-      .filter(p => selected.has(p.slug))
-      .reduce((s, p) => s + p.price, 0)
+    const serviceTotal = PACKAGES.filter(p => selected.has(p.slug)).reduce(
+      (s, p) => s + p.price,
+      0
+    )
     const discount = discountActive ? Math.round(serviceTotal * 0.5) : 0
     const total = ENGAGEMENT_FEE + serviceTotal - discount
     return { serviceTotal, discount, total }
@@ -104,7 +140,7 @@ export default function QuoteForm() {
 
   const selectedPkgs = PACKAGES.filter(p => selected.has(p.slug))
 
-  function buildMailto(): string {
+  function buildMailto (): string {
     let body = 'CEPSL SERVICE ENQUIRY\n'
     body += '='.repeat(44) + '\n\n'
     body += 'CONTACT DETAILS\n'
@@ -119,7 +155,9 @@ export default function QuoteForm() {
     body += `Engagement Fee (mandatory): N${ENGAGEMENT_FEE.toLocaleString()}\n\n`
     selectedPkgs.forEach(p => {
       body += `${p.number}) ${p.label}\n`
-      body += `    Indicative Fee: N${p.price.toLocaleString()}${p.priceNote ? ` (${p.priceNote})` : ''}\n`
+      body += `    Indicative Fee: N${p.price.toLocaleString()}${
+        p.priceNote ? ` (${p.priceNote})` : ''
+      }\n`
     })
     body += '\n' + '='.repeat(44) + '\n'
     if (serviceTotal > 0) {
@@ -139,10 +177,12 @@ export default function QuoteForm() {
     const subject = encodeURIComponent(
       `CEPSL Enquiry – ${form.name}${form.company ? ` / ${form.company}` : ''}`
     )
-    return `mailto:info@cuttingedgeltd.com?subject=${subject}&body=${encodeURIComponent(body)}`
+    return `mailto:info@cuttingedgeltd.com?subject=${subject}&body=${encodeURIComponent(
+      body
+    )}`
   }
 
-  function handleSubmit(e: React.FormEvent) {
+  function handleSubmit (e: React.FormEvent) {
     e.preventDefault()
     if (selected.size === 0) {
       setError('Please select at least one service package above.')
@@ -165,8 +205,8 @@ export default function QuoteForm() {
           <span className={styles.eyebrow}>Tailored Solutions</span>
           <h1 className={styles.heroTitle}>Request a Proposal</h1>
           <p className={styles.heroSub}>
-            Select the service packages that match your needs, review indicative fees,
-            and send your enquiry directly to our team.
+            Select the service packages that match your needs, review indicative
+            fees, and send your enquiry directly to our team.
           </p>
         </div>
       </section>
@@ -174,14 +214,26 @@ export default function QuoteForm() {
       {/* ── Promo banner ── */}
       {discountActive && (
         <div className={styles.promoBanner}>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <circle cx="12" cy="12" r="10"/>
-            <line x1="12" y1="8" x2="12" y2="12"/>
-            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          <svg
+            width='18'
+            height='18'
+            viewBox='0 0 24 24'
+            fill='none'
+            stroke='currentColor'
+            strokeWidth='2.5'
+            strokeLinecap='round'
+            strokeLinejoin='round'
+          >
+            <circle cx='12' cy='12' r='10' />
+            <line x1='12' y1='8' x2='12' y2='12' />
+            <line x1='12' y1='16' x2='12.01' y2='16' />
           </svg>
           <div>
             <strong>90-Day Promotional Offer — 50% off all service fees</strong>
-            <span>Active now &middot; Expires 30 September 2026 &middot; Engagement fee applies as standard</span>
+            <span>
+              Active now &middot; Expires 30 September 2026 &middot; Engagement
+              fee applies as standard
+            </span>
           </div>
         </div>
       )}
@@ -189,24 +241,32 @@ export default function QuoteForm() {
       {/* ── Main content ── */}
       <section className={styles.main}>
         <div className={styles.inner}>
-
           {/* ── Left: package selection ── */}
           <div className={styles.packages}>
-
             {/* Engagement fee callout */}
             <div className={styles.engagementFee}>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                <line x1="12" y1="1" x2="12" y2="23"/>
-                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              <svg
+                viewBox='0 0 24 24'
+                fill='none'
+                stroke='currentColor'
+                strokeWidth='1.5'
+              >
+                <line x1='12' y1='1' x2='12' y2='23' />
+                <path d='M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6' />
               </svg>
               <div>
                 <strong>Engagement Fee — Always Included</strong>
                 <span>₦5,000,000</span>
-                <small>Mandatory base fee payable prior to commencement, irrespective of services selected</small>
+                <small>
+                  Mandatory base fee payable prior to commencement, irrespective
+                  of services selected
+                </small>
               </div>
             </div>
 
-            <p className={styles.sectionLabel}>Choose your service packages — click to select</p>
+            <p className={styles.sectionLabel}>
+              Choose your service packages — click to select
+            </p>
 
             <div className={styles.packageGrid}>
               {PACKAGES.map(pkg => {
@@ -214,17 +274,28 @@ export default function QuoteForm() {
                 return (
                   <div
                     key={pkg.slug}
-                    className={`${styles.packageCard} ${isSelected ? styles.selected : ''}`}
+                    className={`${styles.packageCard} ${
+                      isSelected ? styles.selected : ''
+                    }`}
                     onClick={() => toggle(pkg.slug)}
-                    role="checkbox"
+                    role='checkbox'
                     aria-checked={isSelected}
                     tabIndex={0}
-                    onKeyDown={e => (e.key === ' ' || e.key === 'Enter') && toggle(pkg.slug)}
+                    onKeyDown={e =>
+                      (e.key === ' ' || e.key === 'Enter') && toggle(pkg.slug)
+                    }
                   >
                     <div className={styles.pkgCheck}>
                       {isSelected && (
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                          <polyline points="20 6 9 17 4 12"/>
+                        <svg
+                          viewBox='0 0 24 24'
+                          fill='none'
+                          stroke='currentColor'
+                          strokeWidth='3.5'
+                          strokeLinecap='round'
+                          strokeLinejoin='round'
+                        >
+                          <polyline points='20 6 9 17 4 12' />
                         </svg>
                       )}
                     </div>
@@ -240,7 +311,9 @@ export default function QuoteForm() {
                       </div>
                     )}
                     <ul className={styles.pkgItems}>
-                      {pkg.items.map(item => <li key={item}>{item}</li>)}
+                      {pkg.items.map(item => (
+                        <li key={item}>{item}</li>
+                      ))}
                     </ul>
                   </div>
                 )
@@ -250,7 +323,6 @@ export default function QuoteForm() {
 
           {/* ── Right: summary + contact form ── */}
           <aside className={styles.panel}>
-
             {/* Order summary */}
             <div className={styles.summary}>
               <div className={styles.summaryTitle}>Order Summary</div>
@@ -261,7 +333,9 @@ export default function QuoteForm() {
               </div>
 
               {selectedPkgs.length === 0 ? (
-                <p className={styles.noSelection}>No service packages selected yet</p>
+                <p className={styles.noSelection}>
+                  No service packages selected yet
+                </p>
               ) : (
                 selectedPkgs.map(p => (
                   <div key={p.slug} className={styles.summaryRow}>
@@ -293,100 +367,130 @@ export default function QuoteForm() {
               </div>
 
               <p className={styles.summaryNote}>
-                Fees shown are indicative. Final fees are confirmed in the Letter of Engagement.
+                Fees shown are indicative. Final fees are confirmed in the
+                Letter of Engagement.
               </p>
             </div>
 
             {/* Contact form */}
-            <form className={styles.contactForm} onSubmit={handleSubmit} noValidate>
+            <form
+              className={styles.contactForm}
+              onSubmit={handleSubmit}
+              noValidate
+            >
               <div className={styles.formTitle}>Your Details</div>
 
               <div className={styles.field}>
-                <label htmlFor="q-name">Full Name <span>*</span></label>
+                <label htmlFor='q-name'>
+                  Full Name <span>*</span>
+                </label>
                 <input
-                  id="q-name"
-                  type="text"
-                  placeholder="Your full name"
+                  id='q-name'
+                  type='text'
+                  placeholder='Your full name'
                   value={form.name}
                   onChange={e => setForm(f => ({ ...f, name: e.target.value }))}
                 />
               </div>
 
               <div className={styles.field}>
-                <label htmlFor="q-company">Company / Property</label>
+                <label htmlFor='q-company'>Company / Property</label>
                 <input
-                  id="q-company"
-                  type="text"
-                  placeholder="Your company or hotel name"
+                  id='q-company'
+                  type='text'
+                  placeholder='Your company or hotel name'
                   value={form.company}
-                  onChange={e => setForm(f => ({ ...f, company: e.target.value }))}
+                  onChange={e =>
+                    setForm(f => ({ ...f, company: e.target.value }))
+                  }
                 />
               </div>
 
               <div className={styles.fieldRow}>
                 <div className={styles.field}>
-                  <label htmlFor="q-email">Email <span>*</span></label>
+                  <label htmlFor='q-email'>
+                    Email <span>*</span>
+                  </label>
                   <input
-                    id="q-email"
-                    type="email"
-                    placeholder="your@email.com"
+                    id='q-email'
+                    type='email'
+                    placeholder='your@email.com'
                     value={form.email}
-                    onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
+                    onChange={e =>
+                      setForm(f => ({ ...f, email: e.target.value }))
+                    }
                   />
                 </div>
                 <div className={styles.field}>
-                  <label htmlFor="q-phone">Phone <span>*</span></label>
+                  <label htmlFor='q-phone'>
+                    Phone <span>*</span>
+                  </label>
                   <input
-                    id="q-phone"
-                    type="tel"
-                    placeholder="+234 ..."
+                    id='q-phone'
+                    type='tel'
+                    placeholder='+234 ...'
                     value={form.phone}
-                    onChange={e => setForm(f => ({ ...f, phone: e.target.value }))}
+                    onChange={e =>
+                      setForm(f => ({ ...f, phone: e.target.value }))
+                    }
                   />
                 </div>
               </div>
 
               <div className={styles.field}>
-                <label htmlFor="q-location">Location</label>
+                <label htmlFor='q-location'>Location</label>
                 <input
-                  id="q-location"
-                  type="text"
-                  placeholder="City, State / Country"
+                  id='q-location'
+                  type='text'
+                  placeholder='City, State / Country'
                   value={form.location}
-                  onChange={e => setForm(f => ({ ...f, location: e.target.value }))}
+                  onChange={e =>
+                    setForm(f => ({ ...f, location: e.target.value }))
+                  }
                 />
               </div>
 
               <div className={styles.field}>
-                <label htmlFor="q-message">Additional Notes</label>
+                <label htmlFor='q-message'>Additional Notes</label>
                 <textarea
-                  id="q-message"
-                  placeholder="Tell us about your project, timeline, or any specific requirements..."
+                  id='q-message'
+                  placeholder='Tell us about your project, timeline, or any specific requirements...'
                   value={form.message}
-                  onChange={e => setForm(f => ({ ...f, message: e.target.value }))}
+                  onChange={e =>
+                    setForm(f => ({ ...f, message: e.target.value }))
+                  }
                 />
               </div>
 
               {error && <p className={styles.errorMsg}>{error}</p>}
 
               <button
-                type="submit"
+                type='submit'
                 className={styles.submitBtn}
                 disabled={selected.size === 0}
               >
                 Send Enquiry
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <line x1="22" y1="2" x2="11" y2="13"/>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                <svg
+                  width='14'
+                  height='14'
+                  viewBox='0 0 24 24'
+                  fill='none'
+                  stroke='currentColor'
+                  strokeWidth='2.5'
+                  strokeLinecap='round'
+                  strokeLinejoin='round'
+                >
+                  <line x1='22' y1='2' x2='11' y2='13' />
+                  <polygon points='22 2 15 22 11 13 2 9 22 2' />
                 </svg>
               </button>
 
               <p className={styles.requiredNote}>
-                * Required &nbsp;&middot;&nbsp; Opens your email client pre-filled with your selection
+                * Required &nbsp;&middot;&nbsp; Opens your email client
+                pre-filled with your selection
               </p>
             </form>
           </aside>
-
         </div>
       </section>
     </>

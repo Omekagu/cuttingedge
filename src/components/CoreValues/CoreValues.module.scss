@@ -34,19 +34,25 @@
 
 // ─── Grid ─────────────────────────────────────────────────────────
 .grid {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
   grid-template-columns: repeat(3, 1fr);
   gap: $space-md;
 
   // Centre the last 2 cards in a 3-col grid when there are 5 items — desktop only
   @media (min-width: 1025px) {
-    & > :nth-last-child(2):nth-child(3n+1) {
+    & > :nth-last-child(2):nth-child(3n + 1) {
       grid-column-start: 2;
     }
   }
 
-  @include tablet { grid-template-columns: repeat(2, 1fr); }
-  @include mobile { grid-template-columns: 1fr; }
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
 }
 
 // ─── Card ─────────────────────────────────────────────────────────
@@ -57,7 +63,8 @@
   position: relative;
   overflow: hidden;
   border: 1px solid transparent;
-  transition: border-color $transition, transform $transition, box-shadow $transition;
+  transition: border-color $transition, transform $transition,
+    box-shadow $transition;
 
   &:hover {
     border-color: rgba($gold, 0.35);
@@ -79,7 +86,9 @@
   user-select: none;
   transition: color $transition;
 
-  .card:hover & { color: rgba($gold, 0.12); }
+  .card:hover & {
+    color: rgba($gold, 0.12);
+  }
 }
 
 .cardTop {
@@ -103,7 +112,9 @@
     color: $gold;
   }
 
-  .card:hover & { background: rgba($gold, 0.18); }
+  .card:hover & {
+    background: rgba($gold, 0.18);
+  }
 }
 
 .number {

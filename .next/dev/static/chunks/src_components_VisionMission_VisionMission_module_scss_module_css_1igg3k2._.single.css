@@ -49,7 +49,7 @@
 .VisionMission-module-scss-module__x4nyEq__heading .VisionMission-module-scss-module__x4nyEq__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .78rem;
   font-weight: 600;
@@ -65,7 +65,7 @@
 }
 
 .VisionMission-module-scss-module__x4nyEq__divider {
-  background: #c9a040;
+  background: #a68955;
   border-radius: 2px;
   width: 60px;
   height: 3px;
@@ -115,21 +115,21 @@
 }
 
 .VisionMission-module-scss-module__x4nyEq__vision {
-  background: #1a2f47;
-  border: 1px solid #c9a0404d;
+  background: #2b2e34;
+  border: 1px solid #a689554d;
 }
 
 .VisionMission-module-scss-module__x4nyEq__vision:after {
-  background: #c9a040;
+  background: #a68955;
 }
 
 .VisionMission-module-scss-module__x4nyEq__mission {
-  background: #00b4cc26;
-  border: 1px solid #00b4cc4d;
+  background: #c6cccd26;
+  border: 1px solid #c6cccd4d;
 }
 
 .VisionMission-module-scss-module__x4nyEq__mission:after {
-  background: #00b4cc;
+  background: #c6cccd;
 }
 
 .VisionMission-module-scss-module__x4nyEq__icon {
@@ -147,19 +147,19 @@
 }
 
 .VisionMission-module-scss-module__x4nyEq__vision .VisionMission-module-scss-module__x4nyEq__icon {
-  background: #c9a04026;
+  background: #a6895526;
 }
 
 .VisionMission-module-scss-module__x4nyEq__vision .VisionMission-module-scss-module__x4nyEq__icon svg {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .VisionMission-module-scss-module__x4nyEq__mission .VisionMission-module-scss-module__x4nyEq__icon {
-  background: #00b4cc33;
+  background: #c6cccd33;
 }
 
 .VisionMission-module-scss-module__x4nyEq__mission .VisionMission-module-scss-module__x4nyEq__icon svg {
-  color: #00b4cc;
+  color: #c6cccd;
 }
 
 /*# sourceMappingURL=src_components_VisionMission_VisionMission_module_scss_module_css_1igg3k2._.single.css.map*/

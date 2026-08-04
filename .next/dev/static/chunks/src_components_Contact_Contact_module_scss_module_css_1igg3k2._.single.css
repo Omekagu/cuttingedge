@@ -5,7 +5,7 @@
 
 .Contact-module-scss-module__EijsOG__infoStrip {
   background: #07111f;
-  border-bottom: 1px solid #c9a04026;
+  border-bottom: 1px solid #a6895526;
   padding: 1.5rem 0;
 }
 
@@ -52,7 +52,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__stripItem strong {
-  color: #c9a040;
+  color: #a68955;
   text-transform: uppercase;
   letter-spacing: .08em;
   margin-bottom: .15rem;
@@ -72,12 +72,12 @@
 }
 
 .Contact-module-scss-module__EijsOG__stripItem a:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Contact-module-scss-module__EijsOG__stripIcon {
-  background: #c9a04014;
-  border: 1px solid #c9a0402e;
+  background: #a6895514;
+  border: 1px solid #a689552e;
   border-radius: 8px;
   flex-shrink: 0;
   justify-content: center;
@@ -88,7 +88,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__stripIcon svg {
-  color: #c9a040;
+  color: #a68955;
   width: 16px;
   height: 16px;
 }
@@ -156,7 +156,7 @@
 .Contact-module-scss-module__EijsOG__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .78rem;
   font-weight: 600;
@@ -164,7 +164,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__divider {
-  background: #c9a040;
+  background: #a68955;
   border-radius: 2px;
   width: 60px;
   height: 3px;
@@ -198,7 +198,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__execCard h3 {
-  color: #c9a040;
+  color: #a68955;
   text-transform: uppercase;
   letter-spacing: .1em;
   border-bottom: 1px solid #ffffff14;
@@ -232,7 +232,7 @@
 .Contact-module-scss-module__EijsOG__avatar {
   color: #0c1b2e;
   letter-spacing: .02em;
-  background: linear-gradient(135deg, #c9a040, #e2c068);
+  background: linear-gradient(135deg, #a68955, #a68955);
   border-radius: 50%;
   flex-shrink: 0;
   justify-content: center;
@@ -266,7 +266,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__execPhone {
-  color: #00b4cc;
+  color: #c6cccd;
   align-items: center;
   gap: .35rem;
   margin-top: .25rem;
@@ -284,12 +284,12 @@
 }
 
 .Contact-module-scss-module__EijsOG__execPhone:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Contact-module-scss-module__EijsOG__regCard {
-  background: #c9a0400f;
-  border: 1px solid #c9a04033;
+  background: #a689550f;
+  border: 1px solid #a6895533;
   border-radius: 8px;
   align-items: center;
   gap: 1rem;
@@ -298,7 +298,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__regCard strong {
-  color: #c9a040;
+  color: #a68955;
   text-transform: uppercase;
   letter-spacing: .08em;
   margin-bottom: .3rem;
@@ -318,7 +318,7 @@
 .Contact-module-scss-module__EijsOG__regBadge {
   color: #0c1b2e;
   letter-spacing: .04em;
-  background: #c9a040;
+  background: #a68955;
   border-radius: 8px;
   flex-shrink: 0;
   justify-content: center;
@@ -334,8 +334,8 @@
 .Contact-module-scss-module__EijsOG__quoteBtn {
   color: #0c1b2e;
   letter-spacing: .04em;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .6rem;
@@ -359,10 +359,10 @@
 }
 
 .Contact-module-scss-module__EijsOG__quoteBtn:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
-  box-shadow: 0 6px 24px #c9a0404d;
+  box-shadow: 0 6px 24px #a689554d;
 }
 
 .Contact-module-scss-module__EijsOG__formWrap {
@@ -378,8 +378,8 @@
 }
 
 .Contact-module-scss-module__EijsOG__formHeader {
-  background: #1a2f47;
-  border-bottom: 3px solid #c9a040;
+  background: #2b2e34;
+  border-bottom: 3px solid #a68955;
   padding: 2.5rem 4rem;
 }
 
@@ -437,11 +437,11 @@
 }
 
 .Contact-module-scss-module__EijsOG__field label span {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Contact-module-scss-module__EijsOG__field input, .Contact-module-scss-module__EijsOG__field textarea {
-  color: #1a1a2e;
+  color: #2b2e34;
   box-sizing: border-box;
   background: #f8f9fa;
   border: 1.5px solid #e5e7eb;
@@ -455,13 +455,13 @@
 }
 
 .Contact-module-scss-module__EijsOG__field input::placeholder, .Contact-module-scss-module__EijsOG__field textarea::placeholder {
-  color: #6b728099;
+  color: #2b2e3499;
 }
 
 .Contact-module-scss-module__EijsOG__field input:focus, .Contact-module-scss-module__EijsOG__field textarea:focus {
   background: #fff;
-  border-color: #c9a040;
-  box-shadow: 0 0 0 3px #c9a0401f;
+  border-color: #a68955;
+  box-shadow: 0 0 0 3px #a689551f;
 }
 
 .Contact-module-scss-module__EijsOG__field textarea {
@@ -474,7 +474,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__selectWrap select {
-  color: #1a1a2e;
+  color: #2b2e34;
   box-sizing: border-box;
   appearance: none;
   cursor: pointer;
@@ -491,12 +491,12 @@
 
 .Contact-module-scss-module__EijsOG__selectWrap select:focus {
   background: #fff;
-  border-color: #c9a040;
-  box-shadow: 0 0 0 3px #c9a0401f;
+  border-color: #a68955;
+  box-shadow: 0 0 0 3px #a689551f;
 }
 
 .Contact-module-scss-module__EijsOG__selectWrap svg {
-  color: #6b7280;
+  color: #2b2e34;
   pointer-events: none;
   width: 16px;
   height: 16px;
@@ -510,8 +510,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -525,8 +525,8 @@
 }
 
 .Contact-module-scss-module__EijsOG__submitBtn:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }

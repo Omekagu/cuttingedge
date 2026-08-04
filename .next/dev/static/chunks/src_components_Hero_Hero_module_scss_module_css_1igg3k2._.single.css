@@ -14,7 +14,7 @@
 }
 
 .Hero-module-scss-module__twV7AW__overlay {
-  background: linear-gradient(160deg, #0c1b2ef0 0%, #1a2f47c7 55%, #0c1b2ee6 100%);
+  background: linear-gradient(160deg, #0c1b2ef0 0%, #2b2e34c7 55%, #0c1b2ee6 100%);
   position: absolute;
   inset: 0;
 }
@@ -54,11 +54,11 @@
 .Hero-module-scss-module__twV7AW__badge {
   letter-spacing: .22em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
-  background: #c9a0400f;
-  border: 1px solid #c9a04066;
+  background: #a689550f;
+  border: 1px solid #a6895566;
   border-radius: 40px;
   margin-bottom: 2.5rem;
   padding: .45rem 1.5rem;
@@ -79,7 +79,7 @@
 }
 
 .Hero-module-scss-module__twV7AW__titleGold {
-  color: #c9a040;
+  color: #a68955;
   font-style: italic;
   font-weight: 700;
   display: block;
@@ -105,8 +105,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -120,8 +120,8 @@
 }
 
 .Hero-module-scss-module__twV7AW__btnPrimary:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -184,7 +184,7 @@
 }
 
 .Hero-module-scss-module__twV7AW__scroll:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 @keyframes Hero-module-scss-module__twV7AW__scrollBounce {
@@ -203,7 +203,7 @@
   z-index: 1;
   -webkit-backdrop-filter: blur(20px);
   background: #0c1b2eb8;
-  border-top: 1px solid #c9a04033;
+  border-top: 1px solid #a6895533;
   justify-content: center;
   align-items: center;
   padding: 2.5rem 0;
@@ -226,7 +226,7 @@
 }
 
 .Hero-module-scss-module__twV7AW__statItem strong {
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .4rem;
   font-family: Playfair Display, Georgia, serif;
   font-size: clamp(1.5rem, 2.5vw, 2.2rem);

@@ -14,7 +14,7 @@ const serviceLinks = [
   },
   { label: 'Funding & Advisory', href: '/services/corporate-funding-advisory' },
   { label: 'Design & Technical', href: '/services/design-technical-support' },
-  { label: 'Hospitality 360°', href: '/services/hospitality-360' },
+  { label: 'Hospitality 360° Suite', href: '/services/hospitality-360' },
   { label: 'Asset Management', href: '/services/asset-management' }
 ]
 
@@ -138,8 +138,10 @@ export default function Footer () {
                 <path d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z' />
               </svg>
               <div>
-                <a href='tel:+2348033075414'>+234 803 307 5414</a>
-                <span>Paul Umoh</span>
+                <a href='mailto:tola@cuttingedgeltd.com'>
+                  tola@cuttingedgeltd.com
+                </a>
+                <span>Tola Osunkiyesi</span>
               </div>
             </div>
 
@@ -153,8 +155,11 @@ export default function Footer () {
                 <path d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z' />
               </svg>
               <div>
-                <a href='tel:+2349062230075'>+234 906 223 0075</a>
-                <span>Rudi Janse Van Rensburg</span>
+                <a href='tel:+2348169213188'>+234 816 921 3188</a>
+                <a href='mailto:belinda@cuttingedgeltd.com'>
+                  belinda@cuttingedgeltd.com
+                </a>
+                <span>Belinda Okorigbo</span>
               </div>
             </div>
 

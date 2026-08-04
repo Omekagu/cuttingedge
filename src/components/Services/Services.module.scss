@@ -32,22 +32,51 @@
   border-radius: 2px;
 }
 
-// ─── Card Grid ────────────────────────────────────────────────────
+// ─── Horizontal Scroll Track ──────────────────────────────────────
 .grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
   gap: $space-md;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: $space-sm;
+  // Bleed past container padding so cards reach the viewport edges
+  margin-left: calc(-1 * $space-lg);
+  margin-right: calc(-1 * $space-lg);
+  padding-left: $space-lg;
+  padding-right: $space-lg;
 
-  @include tablet { grid-template-columns: repeat(2, 1fr); }
-  @include mobile { grid-template-columns: 1fr; }
+  @media (max-width: 768px) {
+    margin-left: calc(-1 * $space-sm);
+    margin-right: calc(-1 * $space-sm);
+    padding-left: $space-sm;
+    padding-right: $space-sm;
+    gap: $space-sm;
+  }
+
+  // Thin gold scrollbar on supporting browsers
+  scrollbar-width: thin;
+  scrollbar-color: rgba($gold, 0.4) transparent;
+
+  &::-webkit-scrollbar { height: 4px; }
+  &::-webkit-scrollbar-track { background: transparent; }
+  &::-webkit-scrollbar-thumb {
+    background: rgba($gold, 0.35);
+    border-radius: 2px;
+  }
 }
 
 // ─── Card ─────────────────────────────────────────────────────────
 .card {
   display: flex;
   flex-direction: column;
+  flex-shrink: 0;
+  width: 320px;
+  scroll-snap-align: start;
   background: $white;
   border-radius: $border-radius-lg;
+
+  @media (max-width: 480px) { width: 280px; }
   padding: $space-xl $space-lg;
   text-decoration: none;
   border: 1px solid rgba($navy, 0.06);

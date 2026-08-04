@@ -57,7 +57,7 @@
 
 .About-module-scss-module__lpLw2a__badge {
   z-index: 1;
-  background: #c9a040;
+  background: #a68955;
   border-radius: 8px;
   padding: .65rem 1.5rem;
   position: absolute;
@@ -77,7 +77,7 @@
 .About-module-scss-module__lpLw2a__content .About-module-scss-module__lpLw2a__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .78rem;
   font-weight: 600;
@@ -94,14 +94,14 @@
 }
 
 .About-module-scss-module__lpLw2a__content p {
-  color: #6b7280;
+  color: #2b2e34;
   margin-bottom: 1rem;
   font-size: .97rem;
   line-height: 1.75;
 }
 
 .About-module-scss-module__lpLw2a__divider {
-  background: #c9a040;
+  background: #a68955;
   border-radius: 2px;
   width: 60px;
   height: 3px;
@@ -116,7 +116,7 @@
 }
 
 .About-module-scss-module__lpLw2a__highlight {
-  color: #1a1a2e;
+  color: #2b2e34;
   align-items: center;
   gap: .75rem;
   font-size: .9rem;
@@ -125,7 +125,7 @@
 }
 
 .About-module-scss-module__lpLw2a__highlight svg {
-  color: #00b4cc;
+  color: #c6cccd;
   flex-shrink: 0;
   width: 18px;
   height: 18px;
@@ -135,8 +135,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -150,8 +150,8 @@
 }
 
 .About-module-scss-module__lpLw2a__cta:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }

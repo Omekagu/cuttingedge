@@ -20,7 +20,7 @@
 }
 
 .MarketStats-module-scss-module__YCqJiG__overlay {
-  background: linear-gradient(135deg, #0c1b2ef5 0%, #1a2f47eb 100%);
+  background: linear-gradient(135deg, #0c1b2ef5 0%, #2b2e34eb 100%);
   position: absolute;
   inset: 0;
 }
@@ -51,7 +51,7 @@
 .MarketStats-module-scss-module__YCqJiG__heading .MarketStats-module-scss-module__YCqJiG__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .78rem;
   font-weight: 600;
@@ -75,7 +75,7 @@
 }
 
 .MarketStats-module-scss-module__YCqJiG__divider {
-  background: #c9a040;
+  background: #a68955;
   border-radius: 2px;
   width: 60px;
   height: 3px;
@@ -104,19 +104,19 @@
 .MarketStats-module-scss-module__YCqJiG__statCard {
   text-align: center;
   background: #ffffff0d;
-  border: 1px solid #c9a04040;
+  border: 1px solid #a6895540;
   border-radius: 16px;
   padding: 2.5rem 1rem;
   transition: border-color .3s, background .3s;
 }
 
 .MarketStats-module-scss-module__YCqJiG__statCard:hover {
-  background: #c9a04014;
-  border-color: #c9a04080;
+  background: #a6895514;
+  border-color: #a6895580;
 }
 
 .MarketStats-module-scss-module__YCqJiG__statCard strong {
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-family: Montserrat, sans-serif;
   font-size: clamp(2rem, 4vw, 3rem);
@@ -143,8 +143,8 @@
 }
 
 .MarketStats-module-scss-module__YCqJiG__insight {
-  background: #00b4cc1f;
-  border: 1px solid #00b4cc4d;
+  background: #c6cccd1f;
+  border: 1px solid #c6cccd4d;
   border-radius: 16px;
   align-items: flex-start;
   gap: 1.5rem;
@@ -165,11 +165,11 @@
 }
 
 .MarketStats-module-scss-module__YCqJiG__insight p strong {
-  color: #00b4cc;
+  color: #c6cccd;
 }
 
 .MarketStats-module-scss-module__YCqJiG__insightIcon {
-  background: #00b4cc33;
+  background: #c6cccd33;
   border-radius: 10px;
   flex-shrink: 0;
   justify-content: center;
@@ -180,7 +180,7 @@
 }
 
 .MarketStats-module-scss-module__YCqJiG__insightIcon svg {
-  color: #00b4cc;
+  color: #c6cccd;
   width: 22px;
   height: 22px;
 }

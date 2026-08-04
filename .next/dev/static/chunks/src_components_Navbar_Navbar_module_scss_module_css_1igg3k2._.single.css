@@ -9,7 +9,7 @@
 
 .Navbar-module-scss-module__N8yoJa__topBar {
   background: #07111f;
-  border-bottom: 1px solid #c9a0401f;
+  border-bottom: 1px solid #a689551f;
   height: 36px;
   transition: height .3s, opacity .3s, border-color .3s;
   overflow: hidden;
@@ -78,7 +78,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__topLink:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__topLink:hover svg {
@@ -105,7 +105,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__topSocial a:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__navbar {
@@ -156,7 +156,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__logoText strong {
-  color: #c9a040;
+  color: #a68955;
   letter-spacing: .06em;
   font-family: Montserrat, sans-serif;
   font-size: 1.1rem;
@@ -196,7 +196,7 @@
 
 .Navbar-module-scss-module__N8yoJa__navLink:after {
   content: "";
-  background: #c9a040;
+  background: #a68955;
   width: 0;
   height: 1.5px;
   transition: width .3s;
@@ -206,7 +206,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__navLink:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__navLink:hover:after {
@@ -217,8 +217,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -232,8 +232,8 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__cta:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -320,7 +320,7 @@
 
 .Navbar-module-scss-module__N8yoJa__drawerLink:after {
   content: "";
-  background: #c9a040;
+  background: #a68955;
   width: 0;
   height: 2px;
   transition: width .3s;
@@ -330,7 +330,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__drawerLink:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__drawerLink:hover:after {
@@ -341,8 +341,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -356,8 +356,8 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__drawerCta:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }

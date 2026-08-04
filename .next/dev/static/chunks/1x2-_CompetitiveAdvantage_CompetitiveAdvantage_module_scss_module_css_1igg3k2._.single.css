@@ -34,7 +34,7 @@
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__heading .CompetitiveAdvantage-module-scss-module__kSE9Hq__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-family: Open Sans, sans-serif;
   font-size: .8rem;
@@ -53,7 +53,7 @@
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__heading p {
-  color: #6b7280;
+  color: #2b2e34;
   max-width: 600px;
   margin: 0 auto;
   font-family: Open Sans, sans-serif;
@@ -70,7 +70,7 @@
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__divider {
-  background: #c9a040;
+  background: #a68955;
   border-radius: 2px;
   width: 60px;
   height: 3px;
@@ -84,7 +84,7 @@
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__eyebrow {
   letter-spacing: .15em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .78rem;
   font-weight: 600;
@@ -131,13 +131,13 @@
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__card p {
-  color: #6b7280;
+  color: #2b2e34;
   font-size: .9rem;
   line-height: 1.75;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__icon {
-  background: #c9a0401a;
+  background: #a689551a;
   border-radius: 16px;
   justify-content: center;
   align-items: center;
@@ -148,7 +148,7 @@
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__icon svg {
-  color: #c9a040;
+  color: #a68955;
   width: 30px;
   height: 30px;
 }
@@ -201,13 +201,13 @@
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar.CompetitiveAdvantage-module-scss-module__kSE9Hq__gold {
-  background: #c9a0401a;
-  border-color: #c9a0404d;
+  background: #a689551a;
+  border-color: #a689554d;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar.CompetitiveAdvantage-module-scss-module__kSE9Hq__teal {
-  background: #00b4cc1a;
-  border-color: #00b4cc4d;
+  background: #c6cccd1a;
+  border-color: #c6cccd4d;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar.CompetitiveAdvantage-module-scss-module__kSE9Hq__green {

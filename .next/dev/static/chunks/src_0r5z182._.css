@@ -9,7 +9,7 @@
 
 .Navbar-module-scss-module__N8yoJa__topBar {
   background: #07111f;
-  border-bottom: 1px solid #c9a0401f;
+  border-bottom: 1px solid #a689551f;
   height: 36px;
   transition: height .3s, opacity .3s, border-color .3s;
   overflow: hidden;
@@ -78,7 +78,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__topLink:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__topLink:hover svg {
@@ -105,7 +105,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__topSocial a:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__navbar {
@@ -156,7 +156,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__logoText strong {
-  color: #c9a040;
+  color: #a68955;
   letter-spacing: .06em;
   font-family: Montserrat, sans-serif;
   font-size: 1.1rem;
@@ -196,7 +196,7 @@
 
 .Navbar-module-scss-module__N8yoJa__navLink:after {
   content: "";
-  background: #c9a040;
+  background: #a68955;
   width: 0;
   height: 1.5px;
   transition: width .3s;
@@ -206,7 +206,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__navLink:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__navLink:hover:after {
@@ -217,8 +217,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -232,8 +232,8 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__cta:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -320,7 +320,7 @@
 
 .Navbar-module-scss-module__N8yoJa__drawerLink:after {
   content: "";
-  background: #c9a040;
+  background: #a68955;
   width: 0;
   height: 2px;
   transition: width .3s;
@@ -330,7 +330,7 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__drawerLink:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Navbar-module-scss-module__N8yoJa__drawerLink:hover:after {
@@ -341,8 +341,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -356,8 +356,8 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__drawerCta:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -420,7 +420,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__brand .Footer-module-scss-module__wcgw9G__logo strong {
-  color: #c9a040;
+  color: #a68955;
   letter-spacing: .05em;
   font-family: Montserrat, sans-serif;
   font-size: 1.25rem;
@@ -465,13 +465,13 @@
 }
 
 .Footer-module-scss-module__wcgw9G__social a:hover {
-  color: #c9a040;
-  background: #c9a04014;
-  border-color: #c9a040;
+  color: #a68955;
+  background: #a6895514;
+  border-color: #a68955;
 }
 
 .Footer-module-scss-module__wcgw9G__links h4 {
-  color: #c9a040;
+  color: #a68955;
   letter-spacing: .12em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
@@ -493,11 +493,11 @@
 }
 
 .Footer-module-scss-module__wcgw9G__links a:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Footer-module-scss-module__wcgw9G__contact h4 {
-  color: #c9a040;
+  color: #a68955;
   letter-spacing: .12em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
@@ -514,7 +514,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__contactRow svg {
-  color: #c9a040;
+  color: #a68955;
   flex-shrink: 0;
   width: 15px;
   height: 15px;
@@ -534,7 +534,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__contactRow a:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Footer-module-scss-module__wcgw9G__contactRow span {
@@ -544,8 +544,8 @@
 
 .Footer-module-scss-module__wcgw9G__getInTouch {
   color: #0c1b2e;
-  background: #c9a040;
-  border: 1px solid #c9a040;
+  background: #a68955;
+  border: 1px solid #a68955;
   border-radius: 8px;
   margin-top: 1.5rem;
   padding: .6rem 1.4rem;
@@ -557,7 +557,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__getInTouch:hover {
-  color: #c9a040;
+  color: #a68955;
   background: none;
 }
 
@@ -624,7 +624,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__newsletterForm input:focus {
-  border-color: #c9a04080;
+  border-color: #a6895580;
 }
 
 @media (max-width: 768px) {
@@ -639,7 +639,7 @@
   cursor: pointer;
   letter-spacing: .04em;
   white-space: nowrap;
-  background: #c9a040;
+  background: #a68955;
   border: none;
   border-radius: 0 8px 8px 0;
   padding: .75rem 1.4rem;
@@ -650,7 +650,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__newsletterForm button:hover {
-  background: #e2c068;
+  background: #a68955;
 }
 
 .Footer-module-scss-module__wcgw9G__bottom {
@@ -691,9 +691,9 @@
 }
 
 .Footer-module-scss-module__wcgw9G__scrollTop:hover {
-  color: #c9a040;
-  background: #c9a04014;
-  border-color: #c9a040;
+  color: #a68955;
+  background: #a6895514;
+  border-color: #a68955;
 }
 
 .Footer-module-scss-module__wcgw9G__tagline {
@@ -716,7 +716,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__legalLinks a:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .Footer-module-scss-module__wcgw9G__legalLinks span {
@@ -730,15 +730,15 @@
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__teal {
-  background: linear-gradient(135deg, #0c1b2e 0%, #1a2f47 60%, #00b4cc40 100%);
+  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #c6cccd40 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__green {
-  background: linear-gradient(135deg, #0c1b2e 0%, #1a2f47 60%, #6caf3533 100%);
+  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #6caf3533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__gold {
-  background: linear-gradient(135deg, #0c1b2e 0%, #1a2f47 60%, #c9a04033 100%);
+  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #a6895533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__navy {
@@ -773,13 +773,13 @@
 }
 
 .page-module-scss-module__-526qa__back:hover {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .page-module-scss-module__-526qa__eyebrow {
   letter-spacing: .18em;
   text-transform: uppercase;
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: .5rem;
   font-size: .75rem;
   font-weight: 600;
@@ -852,7 +852,7 @@
 }
 
 .page-module-scss-module__-526qa__overviewText p {
-  color: #6b7280;
+  color: #2b2e34;
   margin-bottom: 2.5rem;
   font-size: 1rem;
   line-height: 1.8;
@@ -860,7 +860,7 @@
 
 .page-module-scss-module__-526qa__fee {
   background: #f8f9fa;
-  border-left: 4px solid #c9a040;
+  border-left: 4px solid #a68955;
   border-radius: 8px;
   align-items: flex-start;
   gap: 1rem;
@@ -869,7 +869,7 @@
 }
 
 .page-module-scss-module__-526qa__fee svg {
-  color: #c9a040;
+  color: #a68955;
   flex-shrink: 0;
   width: 24px;
   height: 24px;
@@ -888,7 +888,7 @@
 }
 
 .page-module-scss-module__-526qa__fee p {
-  color: #6b7280;
+  color: #2b2e34;
   margin: 0;
   font-size: .88rem;
   line-height: 1.5;
@@ -903,7 +903,7 @@
 }
 
 .page-module-scss-module__-526qa__whyCard h3 {
-  color: #c9a040;
+  color: #a68955;
   margin-bottom: 1rem;
   font-family: Montserrat, sans-serif;
   font-size: 1.1rem;
@@ -921,8 +921,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -936,8 +936,8 @@
 }
 
 .page-module-scss-module__-526qa__ctaBtn:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -990,7 +990,7 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__teal {
-  border-top-color: #00b4cc;
+  border-top-color: #c6cccd;
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__green {
@@ -998,11 +998,11 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__gold {
-  border-top-color: #c9a040;
+  border-top-color: #a68955;
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #1a2f47;
+  border-top-color: #2b2e34;
 }
 
 .page-module-scss-module__-526qa__breakdownCard h3 {
@@ -1020,7 +1020,7 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard li {
-  color: #6b7280;
+  color: #2b2e34;
   padding-left: 1.2rem;
   font-size: .88rem;
   line-height: 1.5;
@@ -1029,7 +1029,7 @@
 
 .page-module-scss-module__-526qa__breakdownCard li:before {
   content: "✓";
-  color: #00b4cc;
+  color: #c6cccd;
   font-size: .8rem;
   font-weight: 700;
   position: absolute;
@@ -1037,7 +1037,7 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__gold li:before {
-  color: #c9a040;
+  color: #a68955;
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__green li:before {
@@ -1045,11 +1045,11 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy li:before {
-  color: #1a2f47;
+  color: #2b2e34;
 }
 
 .page-module-scss-module__-526qa__ctaBand {
-  background: #1a2f47;
+  background: #2b2e34;
   padding: 6rem 0;
 }
 
@@ -1097,8 +1097,8 @@
   cursor: pointer;
   white-space: nowrap;
   color: #0c1b2e;
-  background: #c9a040;
-  border: 2px solid #c9a040;
+  background: #a68955;
+  border: 2px solid #a68955;
   border-radius: 8px;
   align-items: center;
   gap: .5rem;
@@ -1112,8 +1112,8 @@
 }
 
 .page-module-scss-module__-526qa__btnPrimary:hover {
-  background: #e2c068;
-  border-color: #e2c068;
+  background: #a68955;
+  border-color: #a68955;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -1203,7 +1203,7 @@
 }
 
 .page-module-scss-module__-526qa__otherCard.page-module-scss-module__-526qa__teal {
-  border-top-color: #00b4cc;
+  border-top-color: #c6cccd;
 }
 
 .page-module-scss-module__-526qa__otherCard.page-module-scss-module__-526qa__green {
@@ -1211,11 +1211,11 @@
 }
 
 .page-module-scss-module__-526qa__otherCard.page-module-scss-module__-526qa__gold {
-  border-top-color: #c9a040;
+  border-top-color: #a68955;
 }
 
 .page-module-scss-module__-526qa__otherCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #1a2f47;
+  border-top-color: #2b2e34;
 }
 
 .page-module-scss-module__-526qa__otherCard h3 {
@@ -1226,14 +1226,14 @@
 }
 
 .page-module-scss-module__-526qa__otherCard p {
-  color: #6b7280;
+  color: #2b2e34;
   flex: 1;
   font-size: .85rem;
   line-height: 1.6;
 }
 
 .page-module-scss-module__-526qa__otherCard span {
-  color: #c9a040;
+  color: #a68955;
   align-items: center;
   gap: .35rem;
   margin-top: auto;
