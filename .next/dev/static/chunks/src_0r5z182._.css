@@ -746,15 +746,15 @@
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__teal {
-  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #c6cccd40 100%);
+  background: linear-gradient(135deg, #2b2e34 0% 60%, #c6cccd40 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__green {
-  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #6caf3533 100%);
+  background: linear-gradient(135deg, #2b2e34 0% 60%, #6caf3533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__gold {
-  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #a6895533 100%);
+  background: linear-gradient(135deg, #2b2e34 0% 60%, #a6895533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__navy {
@@ -1018,7 +1018,7 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #222325;
+  border-top-color: #2b2e34;
 }
 
 .page-module-scss-module__-526qa__breakdownCard h3 {
@@ -1061,11 +1061,11 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy li:before {
-  color: #222325;
+  color: #2b2e34;
 }
 
 .page-module-scss-module__-526qa__ctaBand {
-  background: #222325;
+  background: #2b2e34;
   padding: 6rem 0;
 }
 
@@ -1231,7 +1231,7 @@
 }
 
 .page-module-scss-module__-526qa__otherCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #222325;
+  border-top-color: #2b2e34;
 }
 
 .page-module-scss-module__-526qa__otherCard h3 {

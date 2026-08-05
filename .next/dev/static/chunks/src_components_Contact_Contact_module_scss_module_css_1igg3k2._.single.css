@@ -379,7 +379,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__formHeader {
-  background: #222325;
+  background: #2b2e34;
   border-bottom: 3px solid #a68955;
   padding: 2.5rem 4rem;
 }
@@ -442,7 +442,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__field input, .Contact-module-scss-module__EijsOG__field textarea {
-  color: #2b2e34;
+  color: #000;
   box-sizing: border-box;
   background: #f8f9fa;
   border: 1.5px solid #e5e7eb;
@@ -475,7 +475,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__selectWrap select {
-  color: #2b2e34;
+  color: #000;
   box-sizing: border-box;
   appearance: none;
   cursor: pointer;
