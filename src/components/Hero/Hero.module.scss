@@ -13,16 +13,18 @@
 .bg {
   position: absolute;
   inset: 0;
+  filter: blur(3px);
+  transform: scale(1.06); // compensate for blur edge artifacts
 }
 
 .overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    160deg,
-    rgba($navy, 0.94) 0%,
-    rgba($navy-mid, 0.78) 55%,
-    rgba($navy, 0.90) 100%
+    170deg,
+    rgba(#08121e, 0.58) 0%,
+    rgba(#08121e, 0.42) 42%,
+    rgba(#08121e, 0.72) 100%
   );
 }
 
@@ -56,7 +58,7 @@
   text-transform: uppercase;
   color: $gold;
   border: 1px solid rgba($gold, 0.4);
-  border-radius: 40px;
+  // border-radius: 40px;
   padding: 0.45rem 1.5rem;
   margin-bottom: $space-lg;
   backdrop-filter: blur(8px);
@@ -65,10 +67,10 @@
 
 .title {
   font-family: $font-serif;
-  font-size: clamp(3rem, 7.5vw, 6.5rem);
+  font-size: clamp(2rem, 4.5vw, 4rem);
   font-weight: 800;
   color: $white;
-  line-height: 1.0;
+  line-height: 1.05;
   margin-bottom: $space-lg;
   letter-spacing: -0.02em;
 }
@@ -131,25 +133,32 @@
     animation: scrollBounce 2.4s ease-in-out infinite;
   }
 
-  &:hover { color: $gold; }
+  &:hover {
+    color: $gold;
+  }
 }
 
 @keyframes scrollBounce {
-  0%, 100% { transform: translateY(0); opacity: 0.4; }
-  50%       { transform: translateY(5px); opacity: 1; }
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(5px);
+    opacity: 1;
+  }
 }
 
 // ─── Stats Bar ────────────────────────────────────────────────────
 .statsBar {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba($navy, 0.72);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-top: 1px solid rgba($gold, 0.2);
+  background: rgba($navy, 0.85);
+  border-top: 1px solid rgba($gold, 0.25);
   padding: $space-lg 0;
 
   @include mobile {
@@ -171,15 +180,17 @@
     font-weight: 800;
     color: $gold;
     line-height: 1;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.5rem;
   }
 
   span {
+    display: block;
     font-family: $font-body;
-    font-size: 0.68rem;
-    color: rgba($white, 0.55);
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: rgba($white, 0.85);
     text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
     line-height: 1.4;
   }
 
@@ -195,5 +206,7 @@
   background: rgba($white, 0.12);
   flex-shrink: 0;
 
-  @include mobile { display: none; }
+  @include mobile {
+    display: none;
+  }
 }

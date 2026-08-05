@@ -50,7 +50,7 @@
 .Navbar-module-scss-module__N8yoJa__topLeft {
   color: #ffffff80;
   letter-spacing: .04em;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .71rem;
 }
 
@@ -64,7 +64,7 @@
   color: #fff9;
   align-items: center;
   gap: .35rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .71rem;
   text-decoration: none;
   transition: color .3s;
@@ -110,15 +110,15 @@
 
 .Navbar-module-scss-module__N8yoJa__navbar {
   -webkit-backdrop-filter: blur(4px);
-  background: #0c1b2e26;
+  background: #2b2e3426;
   height: 80px;
   transition: background .3s, box-shadow .3s, -webkit-backdrop-filter .3s, backdrop-filter .3s;
 }
 
 .Navbar-module-scss-module__N8yoJa__scrolled .Navbar-module-scss-module__N8yoJa__navbar {
   -webkit-backdrop-filter: blur(24px);
-  background: #0c1b2ef5;
-  box-shadow: 0 2px 28px #00000059;
+  background: #fffffff5;
+  box-shadow: 0 2px 20px #00000012;
 }
 
 .Navbar-module-scss-module__N8yoJa__inner {
@@ -158,7 +158,7 @@
 .Navbar-module-scss-module__N8yoJa__logoText strong {
   color: #a68955;
   letter-spacing: .06em;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.1rem;
   font-weight: 800;
 }
@@ -166,8 +166,12 @@
 .Navbar-module-scss-module__N8yoJa__logoText small {
   color: #fff9;
   letter-spacing: .03em;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .6rem;
+}
+
+.Navbar-module-scss-module__N8yoJa__scrolled .Navbar-module-scss-module__N8yoJa__logoText small {
+  color: #2b2e3480;
 }
 
 .Navbar-module-scss-module__N8yoJa__nav {
@@ -186,12 +190,16 @@
   color: #ffffffd1;
   letter-spacing: .1em;
   text-transform: uppercase;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .78rem;
   font-weight: 600;
   text-decoration: none;
   transition: color .3s;
   position: relative;
+}
+
+.Navbar-module-scss-module__N8yoJa__scrolled .Navbar-module-scss-module__N8yoJa__navLink {
+  color: #2b2e34c7;
 }
 
 .Navbar-module-scss-module__N8yoJa__navLink:after {
@@ -213,17 +221,21 @@
   width: 100%;
 }
 
+.Navbar-module-scss-module__N8yoJa__scrolled .Navbar-module-scss-module__N8yoJa__navLink:hover {
+  color: #a68955;
+}
+
 .Navbar-module-scss-module__N8yoJa__cta {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -269,6 +281,10 @@
   display: block;
 }
 
+.Navbar-module-scss-module__N8yoJa__scrolled .Navbar-module-scss-module__N8yoJa__burger span {
+  background: #2b2e34;
+}
+
 .Navbar-module-scss-module__N8yoJa__burger.Navbar-module-scss-module__N8yoJa__active span:first-child {
   transform: translateY(7px)rotate(45deg);
 }
@@ -288,7 +304,7 @@
 @media (max-width: 768px) {
   .Navbar-module-scss-module__N8yoJa__mobileDrawer {
     z-index: 998;
-    background: #0c1b2e;
+    background: #2b2e34;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -310,7 +326,7 @@
   color: #ffffffd1;
   letter-spacing: .12em;
   text-transform: uppercase;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.2rem;
   font-weight: 600;
   text-decoration: none;
@@ -340,14 +356,14 @@
 .Navbar-module-scss-module__N8yoJa__drawerCta {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -371,7 +387,7 @@
 
 /* [project]/src/components/Footer/Footer.module.scss.module.css [app-client] (css) */
 .Footer-module-scss-module__wcgw9G__footer {
-  background: #0c1b2e;
+  background: #2b2e34;
 }
 
 .Footer-module-scss-module__wcgw9G__top {
@@ -422,7 +438,7 @@
 .Footer-module-scss-module__wcgw9G__brand .Footer-module-scss-module__wcgw9G__logo strong {
   color: #a68955;
   letter-spacing: .05em;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.25rem;
   font-weight: 800;
   display: block;
@@ -475,7 +491,7 @@
   letter-spacing: .12em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .75rem;
   font-weight: 700;
 }
@@ -501,7 +517,7 @@
   letter-spacing: .12em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .75rem;
   font-weight: 700;
 }
@@ -543,13 +559,13 @@
 }
 
 .Footer-module-scss-module__wcgw9G__getInTouch {
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 1px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   margin-top: 1.5rem;
   padding: .6rem 1.4rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .82rem;
   font-weight: 600;
   transition: background .3s, color .3s;
@@ -611,7 +627,7 @@
   background: #ffffff0f;
   border: 1px solid #ffffff24;
   border-right: none;
-  border-radius: 8px 0 0 8px;
+  border-radius: 2px 0 0 2px;
   outline: none;
   width: 240px;
   padding: .75rem 1.2rem;
@@ -635,15 +651,15 @@
 }
 
 .Footer-module-scss-module__wcgw9G__newsletterForm button {
-  color: #0c1b2e;
+  color: #2b2e34;
   cursor: pointer;
   letter-spacing: .04em;
   white-space: nowrap;
   background: #a68955;
   border: none;
-  border-radius: 0 8px 8px 0;
+  border-radius: 0 2px 2px 0;
   padding: .75rem 1.4rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .85rem;
   font-weight: 700;
   transition: background .3s;
@@ -730,19 +746,19 @@
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__teal {
-  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #c6cccd40 100%);
+  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #c6cccd40 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__green {
-  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #6caf3533 100%);
+  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #6caf3533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__gold {
-  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #a6895533 100%);
+  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #a6895533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__navy {
-  background: linear-gradient(135deg, #0c1b2e 0%, #243d58 100%);
+  background: linear-gradient(135deg, #2b2e34 0% 100%);
 }
 
 .page-module-scss-module__-526qa__heroInner {
@@ -790,7 +806,7 @@
   color: #fff;
   max-width: 700px;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(2rem, 5vw, 3.8rem);
   font-weight: 800;
   line-height: 1.1;
@@ -844,9 +860,9 @@
 }
 
 .page-module-scss-module__-526qa__overviewText h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 1.5rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 800;
 }
@@ -861,7 +877,7 @@
 .page-module-scss-module__-526qa__fee {
   background: #f8f9fa;
   border-left: 4px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: flex-start;
   gap: 1rem;
   padding: 1.5rem;
@@ -877,11 +893,11 @@
 }
 
 .page-module-scss-module__-526qa__fee strong {
-  color: #0c1b2e;
+  color: #2b2e34;
   text-transform: uppercase;
   letter-spacing: .06em;
   margin-bottom: .25rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .8rem;
   font-weight: 700;
   display: block;
@@ -895,7 +911,7 @@
 }
 
 .page-module-scss-module__-526qa__whyCard {
-  background: #0c1b2e;
+  background: #2b2e34;
   border-radius: 16px;
   padding: 4rem;
   position: sticky;
@@ -905,7 +921,7 @@
 .page-module-scss-module__-526qa__whyCard h3 {
   color: #a68955;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.1rem;
   font-weight: 700;
 }
@@ -920,14 +936,14 @@
 .page-module-scss-module__-526qa__ctaBtn {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -962,9 +978,9 @@
 }
 
 .page-module-scss-module__-526qa__breakdown h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 4rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 800;
 }
@@ -1002,13 +1018,13 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #2b2e34;
+  border-top-color: #222325;
 }
 
 .page-module-scss-module__-526qa__breakdownCard h3 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1rem;
   font-weight: 700;
 }
@@ -1045,11 +1061,11 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy li:before {
-  color: #2b2e34;
+  color: #222325;
 }
 
 .page-module-scss-module__-526qa__ctaBand {
-  background: #2b2e34;
+  background: #222325;
   padding: 6rem 0;
 }
 
@@ -1073,7 +1089,7 @@
 .page-module-scss-module__-526qa__ctaContent h2 {
   color: #fff;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.6rem, 3vw, 2.4rem);
   font-weight: 800;
 }
@@ -1096,14 +1112,14 @@
 .page-module-scss-module__-526qa__btnPrimary {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -1128,11 +1144,11 @@
   color: #fff;
   background: none;
   border: 2px solid #fff;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -1141,7 +1157,7 @@
 }
 
 .page-module-scss-module__-526qa__btnOutline:hover {
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #fff;
   transform: translateY(-2px);
 }
@@ -1165,9 +1181,9 @@
 }
 
 .page-module-scss-module__-526qa__others h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 4rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.4rem, 2.5vw, 1.8rem);
   font-weight: 800;
 }
@@ -1215,12 +1231,12 @@
 }
 
 .page-module-scss-module__-526qa__otherCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #2b2e34;
+  border-top-color: #222325;
 }
 
 .page-module-scss-module__-526qa__otherCard h3 {
-  color: #0c1b2e;
-  font-family: Montserrat, sans-serif;
+  color: #2b2e34;
+  font-family: Roboto, sans-serif;
   font-size: 1rem;
   font-weight: 700;
 }

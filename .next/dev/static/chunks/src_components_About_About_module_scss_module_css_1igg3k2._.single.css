@@ -58,7 +58,7 @@
 .About-module-scss-module__lpLw2a__badge {
   z-index: 1;
   background: #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   padding: .65rem 1.5rem;
   position: absolute;
   bottom: 1.5rem;
@@ -67,9 +67,9 @@
 
 .About-module-scss-module__lpLw2a__badge span {
   letter-spacing: .15em;
-  color: #0c1b2e;
+  color: #2b2e34;
   text-transform: uppercase;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .75rem;
   font-weight: 800;
 }
@@ -85,9 +85,9 @@
 }
 
 .About-module-scss-module__lpLw2a__content h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.7rem, 3vw, 2.5rem);
   font-weight: 800;
   line-height: 1.15;
@@ -134,14 +134,14 @@
 .About-module-scss-module__lpLw2a__cta {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;

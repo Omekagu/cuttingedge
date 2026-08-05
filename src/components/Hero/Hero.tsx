@@ -18,10 +18,6 @@ export default function Hero () {
 
       <div className={styles.content}>
         <div className={styles.main}>
-          <span className={styles.badge}>
-            Nigeria&apos;s Hospitality Catalyst &nbsp;·&nbsp;
-          </span>
-
           <h1 className={styles.title}>
             Redefining Hospitality
             <span className={styles.titleGold}>Across Nigeria</span>
@@ -72,7 +68,7 @@ export default function Hero () {
         </a>
       </div>
 
-      <div className={styles.statsBar}>
+      {/* <div className={styles.statsBar}>
         <div className={styles.statItem}>
           <strong>100+</strong>
           <span>Years Combined Experience</span>
@@ -92,7 +88,7 @@ export default function Hero () {
           <strong>Abuja &amp; Lagos</strong>
           <span>Active Offices in Nigeria</span>
         </div>
-      </div>
+      </div> */}
     </section>
   )
 }

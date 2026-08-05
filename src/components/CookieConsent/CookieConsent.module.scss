@@ -1,0 +1,151 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+@use 'sass:color';
+
+// ─── Full-screen blur backdrop ────────────────────────────────────
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: rgba($navy, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: fadeIn 0.35s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+// ─── Banner ───────────────────────────────────────────────────────
+.banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background: $white;
+  border-top: 1px solid rgba($navy, 0.1);
+  box-shadow: 0 -8px 40px rgba($navy, 0.12);
+  animation: slideUp 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.inner {
+  @include container;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-lg;
+  padding-top: $space-md;
+  padding-bottom: $space-md;
+
+  @include tablet {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $space-sm;
+  }
+}
+
+.text {
+  flex: 1;
+
+  strong {
+    display: block;
+    font-family: $font-heading;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: $navy;
+    margin-bottom: 0.3rem;
+  }
+
+  p {
+    font-size: 0.8rem;
+    color: rgba($navy, 0.6);
+    line-height: 1.6;
+    margin: 0;
+    max-width: 680px;
+  }
+}
+
+.policyLink {
+  color: $gold;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color $transition;
+
+  &:hover {
+    color: color.adjust($gold, $lightness: -12%);
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+
+  @include mobile {
+    width: 100%;
+  }
+}
+
+.btnDecline {
+  font-family: $font-body;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: rgba($navy, 0.55);
+  background: transparent;
+  border: 1.5px solid rgba($navy, 0.18);
+  // border-radius: $border-radius;
+  padding: 0.6rem 1.4rem;
+  cursor: pointer;
+  transition: border-color $transition, color $transition;
+
+  &:hover {
+    border-color: rgba($navy, 0.35);
+    color: $navy;
+  }
+
+  @include mobile {
+    flex: 1;
+  }
+}
+
+.btnAccept {
+  font-family: $font-body;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: $navy;
+  background: $gold;
+  border: 2px solid $gold;
+  // border-radius: $border-radius;
+  padding: 0.6rem 1.6rem;
+  cursor: pointer;
+  transition: background $transition, box-shadow $transition;
+  letter-spacing: 0.02em;
+
+  &:hover {
+    background: $gold-light;
+    box-shadow: 0 4px 16px rgba($gold, 0.3);
+  }
+
+  @include mobile {
+    flex: 1;
+  }
+}

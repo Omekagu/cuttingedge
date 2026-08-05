@@ -36,14 +36,14 @@
   text-transform: uppercase;
   color: #a68955;
   margin-bottom: .5rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .8rem;
   font-weight: 600;
   display: inline-block;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__heading h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   letter-spacing: -.02em;
   margin: 0 0 1rem;
   font-family: Playfair Display, Georgia, serif;
@@ -56,7 +56,7 @@
   color: #2b2e34;
   max-width: 600px;
   margin: 0 auto;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.05rem;
   line-height: 1.7;
 }
@@ -123,9 +123,9 @@
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__card h3 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin: 1rem 0 .5rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.1rem;
   font-weight: 700;
 }
@@ -164,7 +164,15 @@
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__commitment {
-  background: #0c1b2e;
+  background: #f5f0e8;
+}
+
+.CompetitiveAdvantage-module-scss-module__kSE9Hq__commitment .CompetitiveAdvantage-module-scss-module__kSE9Hq__heading h2, .CompetitiveAdvantage-module-scss-module__kSE9Hq__commitment .CompetitiveAdvantage-module-scss-module__kSE9Hq__heading p {
+  color: #2b2e34;
+}
+
+.CompetitiveAdvantage-module-scss-module__kSE9Hq__commitment .CompetitiveAdvantage-module-scss-module__kSE9Hq__divider.CompetitiveAdvantage-module-scss-module__kSE9Hq__light {
+  background: #a68955;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillars {
@@ -181,38 +189,39 @@
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar {
   text-align: center;
+  background: #fff;
   border: 1px solid #0000;
   border-radius: 16px;
   padding: 4rem 1.5rem;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar h3 {
-  color: #fff;
+  color: #2b2e34;
   margin-bottom: .6rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.15rem;
   font-weight: 700;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar p {
-  color: #ffffffb8;
+  color: #2b2e34;
   font-size: .9rem;
   line-height: 1.7;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar.CompetitiveAdvantage-module-scss-module__kSE9Hq__gold {
-  background: #a689551a;
-  border-color: #a689554d;
+  border-color: #a6895547;
+  box-shadow: 0 4px 20px #a689550f;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar.CompetitiveAdvantage-module-scss-module__kSE9Hq__teal {
-  background: #c6cccd1a;
-  border-color: #c6cccd4d;
+  border-color: #c6cccd47;
+  box-shadow: 0 4px 20px #c6cccd0f;
 }
 
 .CompetitiveAdvantage-module-scss-module__kSE9Hq__pillar.CompetitiveAdvantage-module-scss-module__kSE9Hq__green {
-  background: #6caf351a;
-  border-color: #6caf354d;
+  border-color: #6caf3547;
+  box-shadow: 0 4px 20px #6caf350f;
 }
 
 /*# sourceMappingURL=1x2-_CompetitiveAdvantage_CompetitiveAdvantage_module_scss_module_css_1igg3k2._.single.css.map*/

@@ -1,5 +1,6 @@
 @use '../../styles/variables' as *;
 @use '../../styles/mixins' as *;
+@use 'sass:color';
 
 // ── Hero ────────────────────────────────────────────────────────────
 .hero {
@@ -248,7 +249,7 @@
 .pkgDiscount {
   display: inline-block;
   background: rgba($green, 0.12);
-  color: darken($green, 8%);
+  color: color.adjust($green, $lightness: -8%);
   font-size: 0.72rem;
   font-weight: $fw-medium;
   padding: 0.2rem 0.5rem;

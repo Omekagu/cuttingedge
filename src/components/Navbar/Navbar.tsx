@@ -10,6 +10,7 @@ const navLinks = [
   { label: 'Services', href: '#services' },
   { label: 'Framework', href: '#framework' },
   { label: 'Leadership', href: '#leadership' },
+  { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '#contact' }
 ]
 
@@ -123,17 +124,23 @@ export default function Navbar () {
             />
             <div className={styles.logoText}>
               <strong>CEPSL</strong>
-              <small>Cutting-Edge Presentation &amp; Solutions LTD</small>
+              <small>Cutting-Edge Presentation &amp; Solutions Ltd</small>
             </div>
           </Link>
 
           {/* Desktop nav — hidden on mobile */}
           <div className={styles.nav}>
-            {navLinks.map(link => (
-              <a key={link.href} href={link.href} className={styles.navLink}>
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map(link =>
+              link.href.startsWith('/') ? (
+                <Link key={link.href} href={link.href} className={styles.navLink}>
+                  {link.label}
+                </Link>
+              ) : (
+                <a key={link.href} href={link.href} className={styles.navLink}>
+                  {link.label}
+                </a>
+              )
+            )}
             <Link href='/quote' className={styles.cta}>
               Get a Quote
             </Link>
@@ -157,16 +164,27 @@ export default function Navbar () {
           menuOpen ? styles.drawerOpen : ''
         }`}
       >
-        {navLinks.map(link => (
-          <a
-            key={link.href}
-            href={link.href}
-            className={styles.drawerLink}
-            onClick={() => setMenuOpen(false)}
-          >
-            {link.label}
-          </a>
-        ))}
+        {navLinks.map(link =>
+          link.href.startsWith('/') ? (
+            <Link
+              key={link.href}
+              href={link.href}
+              className={styles.drawerLink}
+              onClick={() => setMenuOpen(false)}
+            >
+              {link.label}
+            </Link>
+          ) : (
+            <a
+              key={link.href}
+              href={link.href}
+              className={styles.drawerLink}
+              onClick={() => setMenuOpen(false)}
+            >
+              {link.label}
+            </a>
+          )
+        )}
         <Link
           href='/quote'
           className={styles.drawerCta}

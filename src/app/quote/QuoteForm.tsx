@@ -245,15 +245,6 @@ export default function QuoteForm () {
           <div className={styles.packages}>
             {/* Engagement fee callout */}
             <div className={styles.engagementFee}>
-              <svg
-                viewBox='0 0 24 24'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth='1.5'
-              >
-                <line x1='12' y1='1' x2='12' y2='23' />
-                <path d='M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6' />
-              </svg>
               <div>
                 <strong>Engagement Fee — Always Included</strong>
                 <span>₦5,000,000</span>

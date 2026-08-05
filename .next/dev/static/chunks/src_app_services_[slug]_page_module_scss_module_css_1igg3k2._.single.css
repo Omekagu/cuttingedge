@@ -5,19 +5,19 @@
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__teal {
-  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #c6cccd40 100%);
+  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #c6cccd40 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__green {
-  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #6caf3533 100%);
+  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #6caf3533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__gold {
-  background: linear-gradient(135deg, #0c1b2e 0%, #2b2e34 60%, #a6895533 100%);
+  background: linear-gradient(135deg, #2b2e34 0%, #222325 60%, #a6895533 100%);
 }
 
 .page-module-scss-module__-526qa__hero.page-module-scss-module__-526qa__navy {
-  background: linear-gradient(135deg, #0c1b2e 0%, #243d58 100%);
+  background: linear-gradient(135deg, #2b2e34 0% 100%);
 }
 
 .page-module-scss-module__-526qa__heroInner {
@@ -65,7 +65,7 @@
   color: #fff;
   max-width: 700px;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(2rem, 5vw, 3.8rem);
   font-weight: 800;
   line-height: 1.1;
@@ -119,9 +119,9 @@
 }
 
 .page-module-scss-module__-526qa__overviewText h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 1.5rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 800;
 }
@@ -136,7 +136,7 @@
 .page-module-scss-module__-526qa__fee {
   background: #f8f9fa;
   border-left: 4px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: flex-start;
   gap: 1rem;
   padding: 1.5rem;
@@ -152,11 +152,11 @@
 }
 
 .page-module-scss-module__-526qa__fee strong {
-  color: #0c1b2e;
+  color: #2b2e34;
   text-transform: uppercase;
   letter-spacing: .06em;
   margin-bottom: .25rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .8rem;
   font-weight: 700;
   display: block;
@@ -170,7 +170,7 @@
 }
 
 .page-module-scss-module__-526qa__whyCard {
-  background: #0c1b2e;
+  background: #2b2e34;
   border-radius: 16px;
   padding: 4rem;
   position: sticky;
@@ -180,7 +180,7 @@
 .page-module-scss-module__-526qa__whyCard h3 {
   color: #a68955;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.1rem;
   font-weight: 700;
 }
@@ -195,14 +195,14 @@
 .page-module-scss-module__-526qa__ctaBtn {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -237,9 +237,9 @@
 }
 
 .page-module-scss-module__-526qa__breakdown h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 4rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 800;
 }
@@ -277,13 +277,13 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #2b2e34;
+  border-top-color: #222325;
 }
 
 .page-module-scss-module__-526qa__breakdownCard h3 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1rem;
   font-weight: 700;
 }
@@ -320,11 +320,11 @@
 }
 
 .page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy li:before {
-  color: #2b2e34;
+  color: #222325;
 }
 
 .page-module-scss-module__-526qa__ctaBand {
-  background: #2b2e34;
+  background: #222325;
   padding: 6rem 0;
 }
 
@@ -348,7 +348,7 @@
 .page-module-scss-module__-526qa__ctaContent h2 {
   color: #fff;
   margin-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.6rem, 3vw, 2.4rem);
   font-weight: 800;
 }
@@ -371,14 +371,14 @@
 .page-module-scss-module__-526qa__btnPrimary {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -403,11 +403,11 @@
   color: #fff;
   background: none;
   border: 2px solid #fff;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
@@ -416,7 +416,7 @@
 }
 
 .page-module-scss-module__-526qa__btnOutline:hover {
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #fff;
   transform: translateY(-2px);
 }
@@ -440,9 +440,9 @@
 }
 
 .page-module-scss-module__-526qa__others h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   margin-bottom: 4rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: clamp(1.4rem, 2.5vw, 1.8rem);
   font-weight: 800;
 }
@@ -490,12 +490,12 @@
 }
 
 .page-module-scss-module__-526qa__otherCard.page-module-scss-module__-526qa__navy {
-  border-top-color: #2b2e34;
+  border-top-color: #222325;
 }
 
 .page-module-scss-module__-526qa__otherCard h3 {
-  color: #0c1b2e;
-  font-family: Montserrat, sans-serif;
+  color: #2b2e34;
+  font-family: Roboto, sans-serif;
   font-size: 1rem;
   font-weight: 700;
 }

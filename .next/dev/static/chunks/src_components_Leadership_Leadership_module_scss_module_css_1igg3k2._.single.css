@@ -36,14 +36,14 @@
   text-transform: uppercase;
   color: #a68955;
   margin-bottom: .5rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .8rem;
   font-weight: 600;
   display: inline-block;
 }
 
 .Leadership-module-scss-module__OOlg6a__heading h2 {
-  color: #0c1b2e;
+  color: #2b2e34;
   letter-spacing: -.02em;
   margin: 0 0 1rem;
   font-family: Playfair Display, Georgia, serif;
@@ -56,7 +56,7 @@
   color: #2b2e34;
   max-width: 600px;
   margin: 0 auto;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.05rem;
   line-height: 1.7;
 }
@@ -107,10 +107,10 @@
 
 .Leadership-module-scss-module__OOlg6a__card {
   background: #fff;
-  border: 1px solid #0c1b2e0f;
+  border: 1px solid #2b2e340f;
   border-radius: 16px;
-  padding: 4rem 2.5rem;
   transition: transform .3s, box-shadow .3s, border-color .3s;
+  overflow: hidden;
 }
 
 .Leadership-module-scss-module__OOlg6a__card:hover {
@@ -119,50 +119,62 @@
   box-shadow: 0 4px 20px #0000001f;
 }
 
-.Leadership-module-scss-module__OOlg6a__avatar {
-  background: linear-gradient(135deg, #2b2e34 0%, #0c1b2e 100%);
-  border: 2px solid #a6895559;
-  border-radius: 50%;
+.Leadership-module-scss-module__OOlg6a__photo {
+  aspect-ratio: 3 / 3.5;
+  background: linear-gradient(135deg, #222325 0%, #2b2e34 100%);
   justify-content: center;
   align-items: center;
-  width: 72px;
-  height: 72px;
-  margin-bottom: 1.5rem;
+  width: 100%;
   display: flex;
+  position: relative;
+  overflow: hidden;
 }
 
-.Leadership-module-scss-module__OOlg6a__avatar span {
+.Leadership-module-scss-module__OOlg6a__photoImg {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.Leadership-module-scss-module__OOlg6a__initials {
   color: #a68955;
   letter-spacing: .05em;
   font-family: Playfair Display, Georgia, serif;
-  font-size: 1.5rem;
+  font-size: 3rem;
   font-weight: 700;
 }
 
+.Leadership-module-scss-module__OOlg6a__info {
+  padding: 1.5rem 2.5rem 2.5rem;
+}
+
 .Leadership-module-scss-module__OOlg6a__info h3 {
-  color: #0c1b2e;
-  margin-bottom: .3rem;
-  font-family: Montserrat, sans-serif;
-  font-size: 1.05rem;
+  color: #2b2e34;
+  margin-bottom: .25rem;
+  font-family: Roboto, sans-serif;
+  font-size: 1.1rem;
   font-weight: 700;
   line-height: 1.3;
 }
 
 .Leadership-module-scss-module__OOlg6a__role {
-  color: #a68955;
-  text-transform: uppercase;
-  letter-spacing: .1em;
-  margin-bottom: .8rem;
-  font-size: .78rem;
+  color: #2b2e34;
+  margin-bottom: .75rem;
+  font-size: .8rem;
   font-weight: 600;
-  display: inline-block;
+  display: block;
+}
+
+.Leadership-module-scss-module__OOlg6a__dividerLine {
+  background: #2b2e34;
+  width: 50px;
+  height: 2px;
+  margin-bottom: .85rem;
 }
 
 .Leadership-module-scss-module__OOlg6a__info p {
   color: #2b2e34;
-  margin-top: .6rem;
-  font-size: .865rem;
-  line-height: 1.8;
+  font-size: .855rem;
+  line-height: 1.75;
 }
 
 /*# sourceMappingURL=src_components_Leadership_Leadership_module_scss_module_css_1igg3k2._.single.css.map*/

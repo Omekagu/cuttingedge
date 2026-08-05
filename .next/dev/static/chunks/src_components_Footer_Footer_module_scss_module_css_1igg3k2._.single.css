@@ -1,6 +1,6 @@
 /* [project]/src/components/Footer/Footer.module.scss.module.css [app-client] (css) */
 .Footer-module-scss-module__wcgw9G__footer {
-  background: #0c1b2e;
+  background: #2b2e34;
 }
 
 .Footer-module-scss-module__wcgw9G__top {
@@ -51,7 +51,7 @@
 .Footer-module-scss-module__wcgw9G__brand .Footer-module-scss-module__wcgw9G__logo strong {
   color: #a68955;
   letter-spacing: .05em;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.25rem;
   font-weight: 800;
   display: block;
@@ -104,7 +104,7 @@
   letter-spacing: .12em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .75rem;
   font-weight: 700;
 }
@@ -130,7 +130,7 @@
   letter-spacing: .12em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .75rem;
   font-weight: 700;
 }
@@ -172,13 +172,13 @@
 }
 
 .Footer-module-scss-module__wcgw9G__getInTouch {
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 1px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   margin-top: 1.5rem;
   padding: .6rem 1.4rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .82rem;
   font-weight: 600;
   transition: background .3s, color .3s;
@@ -240,7 +240,7 @@
   background: #ffffff0f;
   border: 1px solid #ffffff24;
   border-right: none;
-  border-radius: 8px 0 0 8px;
+  border-radius: 2px 0 0 2px;
   outline: none;
   width: 240px;
   padding: .75rem 1.2rem;
@@ -264,15 +264,15 @@
 }
 
 .Footer-module-scss-module__wcgw9G__newsletterForm button {
-  color: #0c1b2e;
+  color: #2b2e34;
   cursor: pointer;
   letter-spacing: .04em;
   white-space: nowrap;
   background: #a68955;
   border: none;
-  border-radius: 0 8px 8px 0;
+  border-radius: 0 2px 2px 0;
   padding: .75rem 1.4rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .85rem;
   font-weight: 700;
   transition: background .3s;

@@ -1,11 +1,11 @@
 /* [project]/src/components/Contact/Contact.module.scss.module.css [app-client] (css) */
 .Contact-module-scss-module__EijsOG__section {
-  background: #0c1b2e;
+  background: #f8f9fa;
 }
 
 .Contact-module-scss-module__EijsOG__infoStrip {
-  background: #07111f;
-  border-bottom: 1px solid #a6895526;
+  background: #fff;
+  border-bottom: 1px solid #2b2e3414;
   padding: 1.5rem 0;
 }
 
@@ -56,15 +56,15 @@
   text-transform: uppercase;
   letter-spacing: .08em;
   margin-bottom: .15rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .72rem;
   font-weight: 700;
   display: block;
 }
 
 .Contact-module-scss-module__EijsOG__stripItem span, .Contact-module-scss-module__EijsOG__stripItem a {
-  color: #ffffffb3;
-  font-family: Open Sans, sans-serif;
+  color: #2b2e3499;
+  font-family: Roboto, sans-serif;
   font-size: .82rem;
   line-height: 1.4;
   text-decoration: none;
@@ -94,7 +94,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__stripDivider {
-  background: #ffffff14;
+  background: #2b2e341a;
   flex-shrink: 0;
   width: 1px;
   height: 36px;
@@ -135,7 +135,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__heading h2 {
-  color: #fff;
+  color: #2b2e34;
   letter-spacing: -.02em;
   margin: 0 0 1rem;
   font-family: Playfair Display, Georgia, serif;
@@ -145,10 +145,10 @@
 }
 
 .Contact-module-scss-module__EijsOG__heading p {
-  color: #ffffffa6;
+  color: #2b2e34;
   max-width: 560px;
   margin: 0 auto;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.05rem;
   line-height: 1.7;
 }
@@ -191,22 +191,23 @@
 }
 
 .Contact-module-scss-module__EijsOG__execCard {
-  background: #ffffff0a;
-  border: 1px solid #ffffff1a;
+  background: #fff;
+  border: 1px solid #2b2e3417;
   border-radius: 16px;
   padding: 2.5rem;
+  box-shadow: 0 2px 8px #00000014;
 }
 
 .Contact-module-scss-module__EijsOG__execCard h3 {
   color: #a68955;
   text-transform: uppercase;
   letter-spacing: .1em;
-  border-bottom: 1px solid #ffffff14;
+  border-bottom: 1px solid #2b2e3412;
   align-items: center;
   gap: .6rem;
   margin-bottom: 1.5rem;
   padding-bottom: 1rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .88rem;
   font-weight: 700;
   display: flex;
@@ -226,11 +227,11 @@
 }
 
 .Contact-module-scss-module__EijsOG__exec + .Contact-module-scss-module__EijsOG__exec {
-  border-top: 1px solid #ffffff0f;
+  border-top: 1px solid #2b2e340f;
 }
 
 .Contact-module-scss-module__EijsOG__avatar {
-  color: #0c1b2e;
+  color: #2b2e34;
   letter-spacing: .02em;
   background: linear-gradient(135deg, #a68955, #a68955);
   border-radius: 50%;
@@ -239,7 +240,7 @@
   align-items: center;
   width: 48px;
   height: 48px;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .95rem;
   font-weight: 800;
   display: flex;
@@ -252,14 +253,14 @@
 }
 
 .Contact-module-scss-module__EijsOG__execInfo strong {
-  color: #fff;
-  font-family: Montserrat, sans-serif;
+  color: #2b2e34;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 700;
 }
 
 .Contact-module-scss-module__EijsOG__execInfo span {
-  color: #ffffff80;
+  color: #2b2e3473;
   text-transform: uppercase;
   letter-spacing: .05em;
   font-size: .75rem;
@@ -270,7 +271,7 @@
   align-items: center;
   gap: .35rem;
   margin-top: .25rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .85rem;
   text-decoration: none;
   transition: color .3s;
@@ -290,7 +291,7 @@
 .Contact-module-scss-module__EijsOG__regCard {
   background: #a689550f;
   border: 1px solid #a6895533;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: 1rem;
   padding: 1.5rem;
@@ -302,21 +303,21 @@
   text-transform: uppercase;
   letter-spacing: .08em;
   margin-bottom: .3rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .78rem;
   font-weight: 700;
   display: block;
 }
 
 .Contact-module-scss-module__EijsOG__regCard p {
-  color: #ffffffa6;
+  color: #2b2e3499;
   margin: 0;
   font-size: .82rem;
   line-height: 1.5;
 }
 
 .Contact-module-scss-module__EijsOG__regBadge {
-  color: #0c1b2e;
+  color: #2b2e34;
   letter-spacing: .04em;
   background: #a68955;
   border-radius: 8px;
@@ -325,22 +326,22 @@
   align-items: center;
   width: 44px;
   height: 44px;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .78rem;
   font-weight: 800;
   display: flex;
 }
 
 .Contact-module-scss-module__EijsOG__quoteBtn {
-  color: #0c1b2e;
+  color: #2b2e34;
   letter-spacing: .04em;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .6rem;
   padding: .9rem 1.5rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .88rem;
   font-weight: 700;
   text-decoration: none;
@@ -378,7 +379,7 @@
 }
 
 .Contact-module-scss-module__EijsOG__formHeader {
-  background: #2b2e34;
+  background: #222325;
   border-bottom: 3px solid #a68955;
   padding: 2.5rem 4rem;
 }
@@ -386,7 +387,7 @@
 .Contact-module-scss-module__EijsOG__formHeader h3 {
   color: #fff;
   margin-bottom: .3rem;
-  font-family: Montserrat, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: 1.2rem;
   font-weight: 800;
 }
@@ -429,9 +430,9 @@
 }
 
 .Contact-module-scss-module__EijsOG__field label {
-  color: #0c1b2e;
+  color: #2b2e34;
   letter-spacing: .02em;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .8rem;
   font-weight: 600;
 }
@@ -445,11 +446,11 @@
   box-sizing: border-box;
   background: #f8f9fa;
   border: 1.5px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 2px;
   outline: none;
   width: 100%;
   padding: .7rem 1rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   transition: border-color .3s, box-shadow .3s;
 }
@@ -480,11 +481,11 @@
   cursor: pointer;
   background: #f8f9fa;
   border: 1.5px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 2px;
   outline: none;
   width: 100%;
   padding: .7rem 2.5rem .7rem 1rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   transition: border-color .3s, box-shadow .3s;
 }
@@ -509,14 +510,14 @@
 .Contact-module-scss-module__EijsOG__submitBtn {
   cursor: pointer;
   white-space: nowrap;
-  color: #0c1b2e;
+  color: #2b2e34;
   background: #a68955;
   border: 2px solid #a68955;
-  border-radius: 8px;
+  border-radius: 2px;
   align-items: center;
   gap: .5rem;
   padding: .85rem 2rem;
-  font-family: Open Sans, sans-serif;
+  font-family: Roboto, sans-serif;
   font-size: .9rem;
   font-weight: 600;
   text-decoration: none;

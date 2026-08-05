@@ -3,6 +3,7 @@
 
 .section {
   @include section-padding;
+  background: $off-white;
   position: relative;
   overflow: hidden;
 }
@@ -15,7 +16,7 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba($navy, 0.96) 0%, rgba($navy-mid, 0.92) 100%);
+  background: rgba($off-white, 0.95);
 }
 
 .container {
@@ -42,13 +43,13 @@
     font-family: $font-heading;
     font-size: clamp(1.8rem, 3.5vw, 2.8rem);
     font-weight: $fw-black;
-    color: $white;
+    color: $navy;
     margin-bottom: $space-sm;
   }
 
   p {
     font-size: 1rem;
-    color: rgba($white, 0.72);
+    color: $muted;
     max-width: 600px;
     margin: 0 auto;
     line-height: 1.75;
@@ -75,15 +76,16 @@
 
 .statCard {
   text-align: center;
-  background: rgba($white, 0.05);
-  border: 1px solid rgba($gold, 0.25);
+  background: $white;
+  border: 1px solid rgba($navy, 0.08);
   border-radius: $border-radius-lg;
   padding: $space-lg $space-sm;
-  transition: border-color $transition, background $transition;
+  transition: border-color $transition, background $transition, box-shadow $transition;
 
   &:hover {
-    background: rgba($gold, 0.08);
-    border-color: rgba($gold, 0.5);
+    background: $white;
+    border-color: rgba($gold, 0.4);
+    box-shadow: 0 4px 20px rgba($navy, 0.07);
   }
 
   strong {
@@ -98,7 +100,7 @@
 
   p {
     font-size: 0.78rem;
-    color: rgba($white, 0.55);
+    color: $muted;
     margin-top: 0.35rem;
     line-height: 1.4;
   }
@@ -109,7 +111,7 @@
   font-family: $font-body;
   font-size: 0.8rem;
   font-weight: $fw-medium;
-  color: rgba($white, 0.8);
+  color: rgba($navy, 0.65);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -118,19 +120,20 @@
   display: flex;
   gap: $space-md;
   align-items: flex-start;
-  background: rgba($teal, 0.12);
-  border: 1px solid rgba($teal, 0.3);
+  background: $white;
+  border: 1px solid rgba($navy, 0.1);
   border-radius: $border-radius-lg;
   padding: $space-lg;
+  box-shadow: 0 2px 12px rgba($navy, 0.05);
 
   @include mobile { flex-direction: column; }
 
   p {
     font-size: 0.93rem;
-    color: rgba($white, 0.82);
+    color: $muted;
     line-height: 1.75;
 
-    strong { color: $teal; }
+    strong { color: $gold; }
   }
 }
 

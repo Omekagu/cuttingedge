@@ -57,8 +57,12 @@
   }
 
   &.light {
-    h2 { color: $white; }
-    p  { color: $dark-muted; }
+    h2 {
+      color: $white;
+    }
+    p {
+      color: $dark-muted;
+    }
   }
 }
 
@@ -146,9 +150,13 @@
 
 // ─── Responsive ───────────────────────────────────────────────────
 @mixin mobile {
-  @media (max-width: 768px) { @content; }
+  @media (max-width: 768px) {
+    @content;
+  }
 }
 
 @mixin tablet {
-  @media (max-width: 1024px) { @content; }
+  @media (max-width: 1024px) {
+    @content;
+  }
 }

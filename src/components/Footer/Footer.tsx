@@ -23,6 +23,7 @@ const navLinks = [
   { label: 'Vision & Mission', href: '#vision' },
   { label: 'Core Values', href: '#values' },
   { label: 'Market Opportunity', href: '#market' },
+  { label: 'Blog & Insights', href: '/blog' },
   { label: 'Contact', href: '#contact' }
 ]
 
@@ -106,7 +107,11 @@ export default function Footer () {
             <ul>
               {navLinks.map(l => (
                 <li key={l.label}>
-                  <a href={l.href}>{l.label}</a>
+                  {l.href.startsWith('/') ? (
+                    <Link href={l.href}>{l.label}</Link>
+                  ) : (
+                    <a href={l.href}>{l.label}</a>
+                  )}
                 </li>
               ))}
             </ul>

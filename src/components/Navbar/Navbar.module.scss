@@ -96,10 +96,10 @@
               backdrop-filter $transition;
 
   .scrolled & {
-    background: rgba($navy, 0.96);
+    background: rgba($white, 0.96);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
-    box-shadow: 0 2px 28px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.07);
   }
 }
 
@@ -136,6 +136,8 @@
     font-size: 0.6rem;
     color: rgba($white, 0.6);
     letter-spacing: 0.03em;
+
+    .scrolled & { color: rgba($navy, 0.5); }
   }
 }
 
@@ -159,6 +161,8 @@
   position: relative;
   transition: color $transition;
 
+  .scrolled & { color: rgba($navy, 0.78); }
+
   &::after {
     content: '';
     position: absolute;
@@ -174,6 +178,8 @@
     color: $gold;
     &::after { width: 100%; }
   }
+
+  .scrolled &:hover { color: $gold; }
 }
 
 .cta {
@@ -202,6 +208,8 @@
     background: $white;
     border-radius: 2px;
     transition: all $transition;
+
+    .scrolled & { background: $navy; }
   }
 
   &.active {

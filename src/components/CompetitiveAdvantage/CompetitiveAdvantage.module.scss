@@ -76,7 +76,12 @@
 // ─── Stakeholder Commitment ───────────────────────────────────────
 .commitment {
   @include section-padding;
-  background: $navy;
+  background: $off-white;
+
+  // Override the .light mixin colour — background is now light, not dark
+  .heading h2 { color: $navy; }
+  .heading p  { color: $muted; }
+  .divider.light { background: $gold; }
 }
 
 .pillars {
@@ -92,33 +97,34 @@
   padding: $space-xl $space-md;
   text-align: center;
   border: 1px solid transparent;
+  background: $white;
 
   h3 {
     font-family: $font-heading;
     font-size: 1.15rem;
     font-weight: $fw-bold;
-    color: $white;
+    color: $navy;
     margin-bottom: 0.6rem;
   }
 
   p {
     font-size: 0.9rem;
-    color: rgba($white, 0.72);
+    color: $muted;
     line-height: 1.7;
   }
 
   &.gold {
-    background: rgba($gold, 0.1);
-    border-color: rgba($gold, 0.3);
+    border-color: rgba($gold, 0.28);
+    box-shadow: 0 4px 20px rgba($gold, 0.06);
   }
 
   &.teal {
-    background: rgba($teal, 0.1);
-    border-color: rgba($teal, 0.3);
+    border-color: rgba($teal, 0.28);
+    box-shadow: 0 4px 20px rgba($teal, 0.06);
   }
 
   &.green {
-    background: rgba($green, 0.1);
-    border-color: rgba($green, 0.3);
+    border-color: rgba($green, 0.28);
+    box-shadow: 0 4px 20px rgba($green, 0.06);
   }
 }

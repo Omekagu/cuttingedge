@@ -101,50 +101,33 @@
   }
 
   &:hover {
-    background: $navy;
+    background: $white;
     transform: translateY(-6px);
-    box-shadow: 0 24px 64px rgba($navy, 0.28);
-    border-color: transparent;
+    box-shadow: 0 16px 48px rgba($navy, 0.10);
+    border-color: rgba($gold, 0.2);
 
     &::before { transform: scaleX(1); }
 
     .cardIcon {
-      background: rgba($gold, 0.18);
+      background: rgba($gold, 0.15);
       svg { color: $gold; }
     }
 
-    .cardTitle  { color: $white; }
-    .cardDesc   { color: rgba($white, 0.68); }
-    .items li   { color: rgba($white, 0.6); }
-    .items li::before { color: $gold; }
-    .footerLine { background: rgba($gold, 0.3); }
-    .more       { color: $gold; gap: 0.7rem; }
+    .more { gap: 0.7rem; }
   }
 }
 
-// ─── Featured card (permanently dark) ────────────────────────────
+// ─── Featured card (gold-accented, always elevated) ───────────────
 .featured {
-  background: $navy;
-  border-color: transparent;
-  box-shadow: 0 12px 40px rgba($navy, 0.22);
+  background: $white;
+  border-color: rgba($gold, 0.32);
+  box-shadow: 0 8px 32px rgba($navy, 0.09);
 
   &::before { transform: scaleX(1); }
 
-  .cardIcon {
-    background: rgba($gold, 0.18);
-    svg { color: $gold; }
-  }
-
-  .cardTitle  { color: $white; }
-  .cardDesc   { color: rgba($white, 0.68); }
-  .items li   { color: rgba($white, 0.6); }
-  .items li::before { color: $gold; }
-  .footerLine { background: rgba($gold, 0.3); }
-  .more       { color: $gold; }
-
   &:hover {
     transform: translateY(-6px);
-    box-shadow: 0 24px 64px rgba($navy, 0.4);
+    box-shadow: 0 20px 56px rgba($navy, 0.12);
   }
 }
 

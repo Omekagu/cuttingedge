@@ -1,0 +1,140 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.main {
+  padding-top: calc($nav-height + $top-bar-height);
+}
+
+// ─── Hero banner ──────────────────────────────────────────────────
+.hero {
+  background: $off-white;
+  border-bottom: 1px solid rgba($navy, 0.07);
+  padding: $space-3xl 0 $space-2xl;
+  text-align: center;
+}
+
+.heroInner {
+  @include container;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: $font-body;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $gold;
+  margin-bottom: $space-sm;
+}
+
+.hero h1 {
+  font-family: $font-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  color: $navy;
+  margin: 0 0 $space-sm;
+  line-height: 1.1;
+}
+
+.hero p {
+  font-size: 1rem;
+  color: $muted;
+  max-width: 580px;
+  margin: 0 auto;
+  line-height: 1.75;
+}
+
+// ─── Grid ─────────────────────────────────────────────────────────
+.grid {
+  padding: $space-3xl 0;
+  background: $white;
+}
+
+.container {
+  @include container;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-lg;
+
+  @include tablet { grid-template-columns: repeat(2, 1fr); }
+  @include mobile { grid-template-columns: 1fr; }
+}
+
+// ─── Card ─────────────────────────────────────────────────────────
+.card {
+  background: $white;
+  border: 1px solid rgba($navy, 0.08);
+  border-radius: $border-radius-lg;
+  padding: $space-xl $space-lg;
+  display: flex;
+  flex-direction: column;
+  gap: $space-sm;
+  transition: box-shadow $transition, transform $transition, border-color $transition;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba($navy, 0.09);
+    border-color: rgba($gold, 0.25);
+  }
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-sm;
+}
+
+.category {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $gold;
+  background: rgba($gold, 0.08);
+  border: 1px solid rgba($gold, 0.2);
+  border-radius: 40px;
+  padding: 0.25rem 0.75rem;
+}
+
+.date {
+  font-size: 0.75rem;
+  color: rgba($navy, 0.4);
+}
+
+.cardTitle {
+  font-family: $font-heading;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: $navy;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.cardExcerpt {
+  font-size: 0.875rem;
+  color: $muted;
+  line-height: 1.75;
+  flex: 1;
+}
+
+.cardFooter {
+  padding-top: $space-sm;
+  border-top: 1px solid rgba($navy, 0.07);
+  margin-top: auto;
+}
+
+.readMore {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: $gold;
+  text-decoration: none;
+  transition: gap $transition;
+
+  &:hover { gap: 0.8rem; }
+}

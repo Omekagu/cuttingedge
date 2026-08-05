@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import './globals.scss'
+import CookieConsent from '@/components/CookieConsent/CookieConsent'
 
 export const metadata: Metadata = {
   title: 'CEPSL – Cutting-Edge Presentation and Solutions Ltd',
@@ -15,7 +16,10 @@ export default function RootLayout ({
 }) {
   return (
     <html lang='en'>
-      <body>{children}</body>
+      <body>
+        {children}
+        <CookieConsent />
+      </body>
     </html>
   )
 }
