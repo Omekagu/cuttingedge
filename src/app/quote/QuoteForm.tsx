@@ -319,7 +319,7 @@ export default function QuoteForm () {
               <div className={styles.summaryTitle}>Order Summary</div>
 
               <div className={styles.summaryRow}>
-                <span>Engagement Fee</span>
+                <strong>Engagement Fee</strong>
                 <strong>{fmt(ENGAGEMENT_FEE)}</strong>
               </div>
 
@@ -353,7 +353,7 @@ export default function QuoteForm () {
               )}
 
               <div className={styles.summaryTotal}>
-                <span>Indicative Total</span>
+                <strong>Indicative Total:</strong>
                 <strong>{fmt(total)}</strong>
               </div>
 

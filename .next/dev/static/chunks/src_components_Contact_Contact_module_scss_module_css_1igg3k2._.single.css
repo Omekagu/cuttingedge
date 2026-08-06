@@ -233,7 +233,7 @@
 .Contact-module-scss-module__EijsOG__avatar {
   color: #2b2e34;
   letter-spacing: .02em;
-  background: linear-gradient(135deg, #a68955, #a68955);
+  background: linear-gradient(135deg, #a68955, #745e36);
   border-radius: 50%;
   flex-shrink: 0;
   justify-content: center;
@@ -360,8 +360,8 @@
 }
 
 .Contact-module-scss-module__EijsOG__quoteBtn:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 6px 24px #a689554d;
 }
@@ -526,8 +526,8 @@
 }
 
 .Contact-module-scss-module__EijsOG__submitBtn:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }

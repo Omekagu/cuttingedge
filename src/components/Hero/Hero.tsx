@@ -6,7 +6,7 @@ export default function Hero () {
     <section className={styles.hero}>
       <div className={styles.bg}>
         <Image
-          src='/images/ht.jpg'
+          src='/images/httt.jpg'
           alt='Modern hospitality building'
           fill
           priority

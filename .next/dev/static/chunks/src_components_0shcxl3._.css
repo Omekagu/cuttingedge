@@ -244,8 +244,8 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__cta:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -372,8 +372,8 @@
 }
 
 .Navbar-module-scss-module__N8yoJa__drawerCta:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -508,8 +508,8 @@
 }
 
 .Hero-module-scss-module__twV7AW__btnPrimary:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -805,8 +805,8 @@
 }
 
 .About-module-scss-module__lpLw2a__cta:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -2274,8 +2274,9 @@
 }
 
 .Leadership-module-scss-module__OOlg6a__slide {
-  flex-shrink: 0;
-  min-width: 100%;
+  flex: 0 0 100%;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .Leadership-module-scss-module__OOlg6a__card {
@@ -2691,7 +2692,7 @@
 .Contact-module-scss-module__EijsOG__avatar {
   color: #2b2e34;
   letter-spacing: .02em;
-  background: linear-gradient(135deg, #a68955, #a68955);
+  background: linear-gradient(135deg, #a68955, #745e36);
   border-radius: 50%;
   flex-shrink: 0;
   justify-content: center;
@@ -2818,8 +2819,8 @@
 }
 
 .Contact-module-scss-module__EijsOG__quoteBtn:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 6px 24px #a689554d;
 }
@@ -2984,8 +2985,8 @@
 }
 
 .Contact-module-scss-module__EijsOG__submitBtn:hover {
-  background: #a68955;
-  border-color: #a68955;
+  background: #745e36;
+  border-color: #745e36;
   transform: translateY(-2px);
   box-shadow: 0 4px 20px #0000001f;
 }
@@ -3236,6 +3237,7 @@
 
 @media (max-width: 768px) {
   .Footer-module-scss-module__wcgw9G__newsletterForm {
+    flex-shrink: 1;
     width: 100%;
   }
 }
@@ -3264,7 +3266,8 @@
 @media (max-width: 768px) {
   .Footer-module-scss-module__wcgw9G__newsletterForm input {
     flex: 1;
-    width: auto;
+    width: 0;
+    min-width: 0;
   }
 }
 
@@ -3284,7 +3287,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__newsletterForm button:hover {
-  background: #a68955;
+  background: #745e36;
 }
 
 .Footer-module-scss-module__wcgw9G__bottom {

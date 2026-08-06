@@ -4,13 +4,15 @@
 
 // ── Hero ────────────────────────────────────────────────────────────
 .hero {
-  background: $navy;
+  background: $gold;
   padding: 7rem 0 3.5rem;
   text-align: center;
   border-bottom: 3px solid $gold;
 }
 
-.heroInner { @include container; }
+.heroInner {
+  @include container;
+}
 
 .eyebrow {
   display: inline-block;
@@ -49,7 +51,10 @@
   gap: $space-sm;
   text-align: left;
 
-  svg { color: $navy; flex-shrink: 0; }
+  svg {
+    color: $navy;
+    flex-shrink: 0;
+  }
 
   strong {
     color: $navy;
@@ -74,7 +79,7 @@
 
 // ── Main layout ─────────────────────────────────────────────────────
 .main {
-  background: $light-bg;
+  background: $gold;
   @include section-padding;
 }
 
@@ -91,10 +96,11 @@
 }
 
 // ── Left: package list ───────────────────────────────────────────────
-.packages {}
+.packages {
+}
 
 .engagementFee {
-  background: $navy;
+  background: $gold-light;
   border-radius: $border-radius-lg;
   padding: $space-md $space-lg;
   display: flex;
@@ -129,14 +135,18 @@
   }
 
   small {
-    color: $dark-muted;
+    color: $teal;
     font-size: 0.78rem;
     display: block;
     margin-top: 0.3rem;
     line-height: 1.4;
   }
 
-  @include mobile { flex-direction: column; align-items: flex-start; gap: $space-sm; }
+  @include mobile {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $space-sm;
+  }
 }
 
 .sectionLabel {
@@ -155,7 +165,9 @@
   grid-template-columns: 1fr 1fr;
   gap: $space-sm;
 
-  @include mobile { grid-template-columns: 1fr; }
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
 }
 
 .packageCard {
@@ -164,7 +176,8 @@
   padding: $space-md;
   border: 2px solid $border;
   cursor: pointer;
-  transition: border-color $transition, box-shadow $transition, transform $transition;
+  transition: border-color $transition, box-shadow $transition,
+    transform $transition;
   position: relative;
   user-select: none;
 
@@ -202,7 +215,10 @@
   transition: all $transition;
   flex-shrink: 0;
 
-  svg { width: 11px; height: 11px; }
+  svg {
+    width: 11px;
+    height: 11px;
+  }
 
   .selected & {
     border-color: $teal;
@@ -284,7 +300,7 @@
 .panel {
   position: sticky;
   top: calc(#{$top-bar-height} + #{$nav-height} + 1.5rem);
-  background: $navy;
+  background: $gold-light;
   border-radius: $border-radius-lg;
   overflow: hidden;
   box-shadow: $shadow-lg;
@@ -317,8 +333,8 @@
   padding: 0.35rem 0;
 
   span {
-    font-size: 0.82rem;
-    color: $dark-muted;
+    font-size: 0.7rem;
+    color: $teal;
     flex: 1;
     padding-right: 0.5rem;
   }
@@ -349,7 +365,8 @@
   align-items: baseline;
   padding: 0.3rem 0;
 
-  span, strong {
+  span,
+  strong {
     font-size: 0.82rem;
     color: $green-light;
   }
@@ -363,14 +380,14 @@
   margin-top: 0.25rem;
 
   span {
-    font-size: 0.82rem;
+    font-size: 0.7rem;
     color: $gold;
     font-weight: $fw-medium;
   }
 
   strong {
     font-family: $font-heading;
-    font-size: 1.3rem;
+    font-size: 1rem;
     font-weight: $fw-bold;
     color: $white;
   }
@@ -386,6 +403,7 @@
 // ── Contact form ─────────────────────────────────────────────────────
 .contactForm {
   padding: $space-md $space-lg;
+  background-color: $gold-light;
 }
 
 .formTitle {
@@ -405,15 +423,19 @@
   label {
     display: block;
     font-size: 0.72rem;
-    color: $dark-muted;
+    color: $teal;
     margin-bottom: 0.35rem;
     font-weight: $fw-medium;
     letter-spacing: 0.06em;
 
-    span { color: $gold; margin-left: 2px; }
+    span {
+      color: $gold;
+      margin-left: 2px;
+    }
   }
 
-  input, textarea {
+  input,
+  textarea {
     width: 100%;
     background: rgba($white, 0.06);
     border: 1px solid rgba($white, 0.14);
@@ -425,8 +447,14 @@
     transition: border-color $transition, background $transition;
     box-sizing: border-box;
 
-    &::placeholder { color: rgba($white, 0.28); }
-    &:focus { outline: none; border-color: $gold; background: rgba($white, 0.09); }
+    &::placeholder {
+      color: rgba($white, 0.28);
+    }
+    &:focus {
+      outline: none;
+      border-color: $gold;
+      background: rgba($white, 0.09);
+    }
   }
 
   textarea {
@@ -443,8 +471,8 @@
 
 .errorMsg {
   font-size: 0.8rem;
-  color: #F87171;
-  background: rgba(#F87171, 0.1);
+  color: #f87171;
+  background: rgba(#f87171, 0.1);
   border-radius: $border-radius;
   padding: 0.6rem 0.8rem;
   margin-bottom: 0.75rem;

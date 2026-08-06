@@ -1,45 +1,64 @@
-{"timestamp":"00:00:08.181","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:01:33.544","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:01:34.084","source":"Browser","level":"WARN","message":"Image with src \"/images/heroo2.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:01:34.982","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/heroo2.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:01:34.983","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/heroo2.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
-{"timestamp":"00:01:41.594","source":"Server","level":"WARN","message":"Image with src \"/images/heroo2.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:01:42.487","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:01:42.661","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/heroo2.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:01:42.663","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/heroo2.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
-{"timestamp":"00:01:42.667","source":"Browser","level":"WARN","message":"Image with src \"/images/heroo2.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:03:21.109","source":"Server","level":"LOG","message":"✓ Compiled in 1832ms"}
-{"timestamp":"00:05:40.015","source":"Server","level":"LOG","message":"✓ Compiled in 4.4s"}
-{"timestamp":"00:06:38.285","source":"Server","level":"LOG","message":"✓ Compiled in 2.2s"}
-{"timestamp":"00:06:41.803","source":"Server","level":"LOG","message":"✓ Compiled in 1603ms"}
-{"timestamp":"00:09:02.026","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:09:02.461","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/heroo2.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:09:02.463","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/heroo2.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
-{"timestamp":"00:09:02.464","source":"Browser","level":"WARN","message":"Image with src \"/images/heroo2.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:12:38.484","source":"Server","level":"WARN","message":"Image with src \"/images/htt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:12:42.574","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:12:42.802","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/htt.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:12:42.804","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/htt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
-{"timestamp":"00:12:42.805","source":"Browser","level":"WARN","message":"Image with src \"/images/htt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:13:40.547","source":"Server","level":"LOG","message":"✓ Compiled in 989ms"}
-{"timestamp":"00:13:41.881","source":"Server","level":"LOG","message":"✓ Compiled in 390ms"}
-{"timestamp":"00:13:50.684","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:13:51.075","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/htt.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:13:51.077","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/htt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
-{"timestamp":"00:13:51.078","source":"Browser","level":"WARN","message":"Image with src \"/images/htt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:14:18.493","source":"Server","level":"LOG","message":"✓ Compiled in 722ms"}
-{"timestamp":"00:14:37.321","source":"Browser","level":"WARN","message":"Image with src \"/images/heroo1.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:14:37.869","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/heroo1.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:14:37.874","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/heroo1.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
-{"timestamp":"00:15:57.217","source":"Server","level":"LOG","message":"✓ Compiled in 3.8s"}
-{"timestamp":"00:18:50.862","source":"Server","level":"LOG","message":"✓ Compiled in 8.1s"}
-{"timestamp":"00:19:18.488","source":"Server","level":"LOG","message":"✓ Compiled in 3.1s"}
-{"timestamp":"00:22:37.875","source":"Server","level":"LOG","message":"✓ Compiled in 3.5s"}
-{"timestamp":"00:22:41.032","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/ht.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:22:41.036","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
-{"timestamp":"00:22:41.037","source":"Browser","level":"WARN","message":"Image with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:23:21.908","source":"Server","level":"WARN","message":"Image with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:23:23.007","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:23:24.238","source":"Browser","level":"WARN","message":"Image with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
-{"timestamp":"00:23:24.948","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/ht.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
-{"timestamp":"00:23:24.953","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
+{"timestamp":"00:00:02.587","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:10.494","source":"Server","level":"WARN","message":"Image with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
+{"timestamp":"00:00:12.904","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:13.180","source":"Browser","level":"WARN","message":"Image with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
+{"timestamp":"00:00:13.210","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/ht.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
+{"timestamp":"00:00:13.211","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/ht.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
+{"timestamp":"00:00:37.536","source":"Browser","level":"WARN","message":"Image with src \"/images/httt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
+{"timestamp":"00:00:37.590","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/httt.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
+{"timestamp":"00:00:37.591","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/httt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
+{"timestamp":"00:01:31.266","source":"Server","level":"LOG","message":"✓ Compiled in 829ms"}
+{"timestamp":"00:02:05.822","source":"Server","level":"WARN","message":"Image with src \"/images/httt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
+{"timestamp":"00:02:06.245","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:02:06.321","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/images/httt.jpg\\\" is using quality \\\"90\\\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\\u001b[39m\""}
+{"timestamp":"00:02:06.322","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/images/httt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities\u001b[39m"}
+{"timestamp":"00:02:06.323","source":"Browser","level":"WARN","message":"Image with src \"/images/httt.jpg\" is using quality \"90\" which is not configured in images.qualities [75]. Please update your config to [75, 90].\nRead more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities"}
+{"timestamp":"00:02:53.326","source":"Server","level":"LOG","message":"○ Compiling /blog ..."}
+{"timestamp":"00:02:55.492","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:02:55.530","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
+{"timestamp":"00:02:55.534","source":"Browser","level":"WARN","message":"\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\u001b[39m"}
+{"timestamp":"00:08:57.228","source":"Server","level":"LOG","message":"✓ Compiled in 1929ms"}
+{"timestamp":"00:10:05.593","source":"Server","level":"LOG","message":"✓ Compiled in 1428ms"}
+{"timestamp":"00:11:17.656","source":"Server","level":"LOG","message":"✓ Compiled in 1600ms"}
+{"timestamp":"00:11:49.562","source":"Server","level":"LOG","message":"✓ Compiled in 2.2s"}
+{"timestamp":"00:16:28.694","source":"Server","level":"LOG","message":"✓ Compiled in 2.1s"}
+{"timestamp":"00:18:25.675","source":"Server","level":"LOG","message":"✓ Compiled in 1581ms"}
+{"timestamp":"00:20:10.229","source":"Server","level":"LOG","message":"✓ Compiled in 1631ms"}
+{"timestamp":"00:20:58.569","source":"Server","level":"LOG","message":"✓ Compiled in 707ms"}
+{"timestamp":"00:21:15.343","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:21:52.573","source":"Server","level":"LOG","message":"✓ Compiled in 1509ms"}
+{"timestamp":"00:23:43.354","source":"Server","level":"LOG","message":"✓ Compiled in 2.5s"}
+{"timestamp":"00:24:44.077","source":"Server","level":"LOG","message":"✓ Compiled in 1743ms"}
+{"timestamp":"00:24:55.383","source":"Server","level":"LOG","message":"✓ Compiled in 236ms"}
+{"timestamp":"00:25:47.909","source":"Server","level":"LOG","message":"✓ Compiled in 223ms"}
+{"timestamp":"00:25:58.921","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:26:16.024","source":"Server","level":"LOG","message":"✓ Compiled in 2.3s"}
+{"timestamp":"00:26:31.374","source":"Server","level":"LOG","message":"✓ Compiled in 711ms"}
+{"timestamp":"00:26:44.550","source":"Server","level":"LOG","message":"✓ Compiled in 458ms"}
+{"timestamp":"00:27:25.028","source":"Server","level":"LOG","message":"✓ Compiled in 2.3s"}
+{"timestamp":"00:27:31.054","source":"Server","level":"LOG","message":"✓ Compiled in 260ms"}
+{"timestamp":"00:28:53.180","source":"Server","level":"LOG","message":"✓ Compiled in 977ms"}
+{"timestamp":"00:29:20.394","source":"Server","level":"LOG","message":"✓ Compiled in 1058ms"}
+{"timestamp":"00:30:03.780","source":"Server","level":"LOG","message":"✓ Compiled in 179ms"}
+{"timestamp":"00:30:45.230","source":"Server","level":"LOG","message":"✓ Compiled in 541ms"}
+{"timestamp":"00:31:35.365","source":"Server","level":"LOG","message":"✓ Compiled in 176ms"}
+{"timestamp":"00:32:05.824","source":"Server","level":"LOG","message":"✓ Compiled in 1236ms"}
+{"timestamp":"00:33:24.881","source":"Server","level":"LOG","message":"✓ Compiled in 2.1s"}
+{"timestamp":"00:33:45.532","source":"Server","level":"LOG","message":"✓ Compiled in 2.8s"}
+{"timestamp":"00:34:11.087","source":"Server","level":"LOG","message":"✓ Compiled in 544ms"}
+{"timestamp":"00:35:27.731","source":"Server","level":"LOG","message":"✓ Compiled in 1088ms"}
+{"timestamp":"00:35:38.093","source":"Server","level":"LOG","message":"✓ Compiled in 489ms"}
+{"timestamp":"00:36:01.287","source":"Server","level":"LOG","message":"✓ Compiled in 296ms"}
+{"timestamp":"00:36:12.493","source":"Server","level":"LOG","message":"✓ Compiled in 163ms"}
+{"timestamp":"00:36:20.759","source":"Server","level":"LOG","message":"✓ Compiled in 191ms"}
+{"timestamp":"00:37:28.035","source":"Server","level":"LOG","message":"✓ Compiled in 556ms"}
+{"timestamp":"00:38:18.817","source":"Server","level":"LOG","message":"✓ Compiled in 769ms"}
+{"timestamp":"00:39:08.617","source":"Server","level":"LOG","message":"✓ Compiled in 621ms"}
+{"timestamp":"00:39:26.831","source":"Server","level":"LOG","message":"✓ Compiled in 6.1s"}
+{"timestamp":"00:40:29.165","source":"Server","level":"LOG","message":"✓ Compiled in 247ms"}
+{"timestamp":"00:41:11.548","source":"Server","level":"LOG","message":"✓ Compiled in 222ms"}
+{"timestamp":"00:45:31.372","source":"Server","level":"LOG","message":"✓ Compiled in 841ms"}
+{"timestamp":"00:45:44.025","source":"Server","level":"LOG","message":"✓ Compiled in 217ms"}
+{"timestamp":"00:46:23.383","source":"Server","level":"LOG","message":"✓ Compiled in 402ms"}
+{"timestamp":"00:47:10.076","source":"Server","level":"LOG","message":"✓ Compiled in 189ms"}
+{"timestamp":"00:47:21.773","source":"Server","level":"LOG","message":"✓ Compiled in 332ms"}

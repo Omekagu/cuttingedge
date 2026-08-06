@@ -7,7 +7,7 @@ export default function About () {
       <div className={styles.container}>
         <div className={styles.imageWrap}>
           <Image
-            src='/images/building.jpeg'
+            src='/images/analytics.jpeg'
             alt='Modern hospitality building'
             fill
             style={{ objectFit: 'cover', objectPosition: 'center' }}

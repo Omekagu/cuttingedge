@@ -231,6 +231,7 @@
 
 @media (max-width: 768px) {
   .Footer-module-scss-module__wcgw9G__newsletterForm {
+    flex-shrink: 1;
     width: 100%;
   }
 }
@@ -259,7 +260,8 @@
 @media (max-width: 768px) {
   .Footer-module-scss-module__wcgw9G__newsletterForm input {
     flex: 1;
-    width: auto;
+    width: 0;
+    min-width: 0;
   }
 }
 
@@ -279,7 +281,7 @@
 }
 
 .Footer-module-scss-module__wcgw9G__newsletterForm button:hover {
-  background: #a68955;
+  background: #745e36;
 }
 
 .Footer-module-scss-module__wcgw9G__bottom {
