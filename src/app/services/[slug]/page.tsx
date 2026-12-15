@@ -111,11 +111,15 @@ export default async function ServicePage ({
                   className={`${styles.breakdownCard} ${styles[service.color]}`}
                 >
                   <h3>{b.title}</h3>
-                  <ul>
-                    {b.items.map(item => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
+                  <p className={styles.breakdownDesc}>{b.description}</p>
+                  <div className={styles.activitiesBlock}>
+                    <strong>Key Activities</strong>
+                    <p>{b.activities}</p>
+                  </div>
+                  <div className={styles.benefitsBlock}>
+                    <strong>Benefits</strong>
+                    <p>{b.benefits}</p>
+                  </div>
                 </div>
               ))}
             </div>

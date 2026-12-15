@@ -288,39 +288,38 @@
   font-weight: 700;
 }
 
-.page-module-scss-module__-526qa__breakdownCard ul {
-  flex-direction: column;
-  gap: .5rem;
-  display: flex;
-}
-
-.page-module-scss-module__-526qa__breakdownCard li {
+.page-module-scss-module__-526qa__breakdownDesc {
   color: #2b2e34;
-  padding-left: 1.2rem;
-  font-size: .88rem;
-  line-height: 1.5;
-  position: relative;
+  margin-bottom: 1.5rem;
+  font-size: .9rem;
+  line-height: 1.7;
 }
 
-.page-module-scss-module__-526qa__breakdownCard li:before {
-  content: "✓";
-  color: #c6cccd;
-  font-size: .8rem;
+.page-module-scss-module__-526qa__activitiesBlock, .page-module-scss-module__-526qa__benefitsBlock {
+  margin-top: 1rem;
+}
+
+.page-module-scss-module__-526qa__activitiesBlock strong, .page-module-scss-module__-526qa__benefitsBlock strong {
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #2b2e34;
+  margin-bottom: .35rem;
+  font-size: .75rem;
   font-weight: 700;
-  position: absolute;
-  left: 0;
+  display: block;
 }
 
-.page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__gold li:before {
-  color: #a68955;
-}
-
-.page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__green li:before {
-  color: #6caf35;
-}
-
-.page-module-scss-module__-526qa__breakdownCard.page-module-scss-module__-526qa__navy li:before {
+.page-module-scss-module__-526qa__activitiesBlock p, .page-module-scss-module__-526qa__benefitsBlock p {
   color: #2b2e34;
+  margin: 0;
+  font-size: .87rem;
+  line-height: 1.65;
+}
+
+.page-module-scss-module__-526qa__benefitsBlock {
+  border-top: 1px solid #e5e7eb;
+  margin-top: 1rem;
+  padding-top: 1rem;
 }
 
 .page-module-scss-module__-526qa__ctaBand {

@@ -12,9 +12,9 @@ export default function About () {
             fill
             style={{ objectFit: 'cover', objectPosition: 'center' }}
           />
-          <div className={styles.badge}>
+          <a className={styles.badge}>
             <span>WHO WE ARE</span>
-          </div>
+          </a>
         </div>
 
         <div className={styles.content}>
@@ -46,16 +46,6 @@ export default function About () {
             performance. Through our integrated hospitality pillars, we support
             the full lifecycle of each project with precision, accountability,
             and a clear focus on long-term performance.
-          </p>
-          <h4>Integrated Hospitality Solutions</h4>
-          {/* <br /> */}
-          <p>
-            CEPSL delivers a comprehensive range of hospitality services through
-            seven integrated pillars that support every stage of the hospitality
-            lifecycle. This holistic approach enables us to provide clients with
-            tailored solutions that address both the technical and operational
-            requirements of hospitality development while ensuring projects are
-            commercially viable and built for sustainable success.
           </p>
           <a href='#services' className={styles.cta}>
             View Our Services

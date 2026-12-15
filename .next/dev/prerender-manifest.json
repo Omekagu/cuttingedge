@@ -1,11 +1,1 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "b00539451216ffcb629622c12bb45ab1",
-    "previewModeSigningKey": "8f58e84a0f00dd6c2ad3364221ea7e71fc4a1a6f69b5c3e5300c9d912d7e30fb",
-    "previewModeEncryptionKey": "d33cb6f2c3574d9578fba77d919567c0a71bed5c7db8ab84b2bb46ca42063cf1"
-  }
-}
+{"version":4,"routes":{"/services/operational-efficiency":{},"/services/hospitality-development":{},"/services/setup-equipping-management":{},"/services/corporate-funding-advisory":{},"/services/design-technical-support":{},"/services/hospitality-360":{},"/services/asset-management":{}},"dynamicRoutes":{"/services/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/services/[slug]","routeRegex":"^\\/services\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"f5effd66e26104322915e6e41e7d503c","previewModeSigningKey":"9c0a56b64fc58094ea741fa0f0b1679809a585e47a11c324848e3fda93cfa03b","previewModeEncryptionKey":"9f61d013d557cf6c0f39072fe9ab1e57c7ffb14c661555d83f8db75aff79ca55"}}

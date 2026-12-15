@@ -28,7 +28,7 @@ const executives = [
 const serviceOptions = [
   'Operational Efficiency',
   'Hospitality Development',
-  'Set Up, Equipping & Management',
+  'Set Up and Equipping',
   'Corporate Funding & Advisory',
   'Design & Technical Support',
   'Hospitality 360° Suite',
@@ -43,6 +43,16 @@ export default function Contact () {
     email: '',
     phone: '',
     service: '',
+    message: ''
+  })
+
+  const [eoiForm, setEoiForm] = useState({
+    name: '',
+    company: '',
+    email: '',
+    phone: '',
+    interest: '',
+    budget: '',
     message: ''
   })
 
@@ -73,6 +83,34 @@ export default function Contact () {
     )}&body=${encodeURIComponent(body)}`
   }
 
+  function handleEoiChange (
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >
+  ) {
+    setEoiForm(prev => ({ ...prev, [e.target.name]: e.target.value }))
+  }
+
+  function handleEoiSubmit (e: React.FormEvent) {
+    e.preventDefault()
+    const body = [
+      `Name: ${eoiForm.name}`,
+      eoiForm.company ? `Company: ${eoiForm.company}` : '',
+      `Email: ${eoiForm.email}`,
+      eoiForm.phone ? `Phone: ${eoiForm.phone}` : '',
+      eoiForm.interest ? `Interest Type: ${eoiForm.interest}` : '',
+      eoiForm.budget ? `Investment Range: ${eoiForm.budget}` : '',
+      '',
+      eoiForm.message ? `Notes:\n${eoiForm.message}` : ''
+    ]
+      .filter(Boolean)
+      .join('\n')
+
+    window.location.href = `mailto:info@cuttingedgeltd.com?subject=Expression of Interest – ${encodeURIComponent(
+      eoiForm.name
+    )}&body=${encodeURIComponent(body)}`
+  }
+
   return (
     <section id='contact' className={styles.section}>
       {/* ── Info strip ── */}
@@ -91,8 +129,28 @@ export default function Contact () {
               </svg>
             </div>
             <div>
-              <strong>Head Office</strong>
+              <strong>Head Office — Abuja</strong>
               <span>5 Adamu Fika Street, Life-Camp, Abuja</span>
+            </div>
+          </div>
+
+          <div className={styles.stripDivider} />
+
+          <div className={styles.stripItem}>
+            <div className={styles.stripIcon}>
+              <svg
+                viewBox='0 0 24 24'
+                fill='none'
+                stroke='currentColor'
+                strokeWidth='1.5'
+              >
+                <path d='M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z' />
+                <circle cx='12' cy='10' r='3' />
+              </svg>
+            </div>
+            <div>
+              <strong>Lagos Office</strong>
+              <span>[Lagos office address — to be confirmed]</span>
             </div>
           </div>
 
@@ -234,7 +292,7 @@ export default function Contact () {
                 <div>
                   <strong>Company Registration</strong>
                   <p>RC: 8358277</p>
-                  <p>Cutting-Edge Presentation and Solutions Ltd</p>
+                  <p>Cutting-Edge Presentation &amp; Solutions Ltd.</p>
                 </div>
               </div>
 
@@ -395,6 +453,174 @@ export default function Contact () {
                 </form>
               </div>
             </div>
+          </div>
+
+          {/* ── Expression of Interest ── */}
+          <div className={styles.eoiSection}>
+            <div className={styles.eoiHeader}>
+              <span className={styles.eyebrow}>Invest With Us</span>
+              <h2>Expression of Interest</h2>
+              <div className={styles.divider} />
+              <p>
+                Interested in hospitality investment opportunities in Nigeria?
+                Register your interest below and our team will reach out with
+                opportunities matching your profile.
+              </p>
+            </div>
+
+            <form onSubmit={handleEoiSubmit} className={styles.eoiForm}>
+              <div className={styles.eoiGrid}>
+                <div className={styles.field}>
+                  <label htmlFor='eoi-name'>
+                    Full Name <span>*</span>
+                  </label>
+                  <input
+                    id='eoi-name'
+                    type='text'
+                    name='name'
+                    value={eoiForm.name}
+                    onChange={handleEoiChange}
+                    required
+                    placeholder='Your full name'
+                  />
+                </div>
+
+                <div className={styles.field}>
+                  <label htmlFor='eoi-company'>Company / Organisation</label>
+                  <input
+                    id='eoi-company'
+                    type='text'
+                    name='company'
+                    value={eoiForm.company}
+                    onChange={handleEoiChange}
+                    placeholder='Your company or fund name'
+                  />
+                </div>
+
+                <div className={styles.field}>
+                  <label htmlFor='eoi-email'>
+                    Email Address <span>*</span>
+                  </label>
+                  <input
+                    id='eoi-email'
+                    type='email'
+                    name='email'
+                    value={eoiForm.email}
+                    onChange={handleEoiChange}
+                    required
+                    placeholder='your@email.com'
+                  />
+                </div>
+
+                <div className={styles.field}>
+                  <label htmlFor='eoi-phone'>Phone Number</label>
+                  <input
+                    id='eoi-phone'
+                    type='tel'
+                    name='phone'
+                    value={eoiForm.phone}
+                    onChange={handleEoiChange}
+                    placeholder='+234 ...'
+                  />
+                </div>
+
+                <div className={styles.field}>
+                  <label htmlFor='eoi-interest'>Nature of Interest</label>
+                  <div className={styles.selectWrap}>
+                    <select
+                      id='eoi-interest'
+                      name='interest'
+                      value={eoiForm.interest}
+                      onChange={handleEoiChange}
+                    >
+                      <option value=''>Select type…</option>
+                      <option value='Hotel Investment'>Hotel Investment</option>
+                      <option value='Hotel Development'>
+                        Hotel Development
+                      </option>
+                      <option value='Property Partnership'>
+                        Property Partnership
+                      </option>
+                      <option value='Brand / Franchise Expansion'>
+                        Brand / Franchise Expansion
+                      </option>
+                      <option value='Strategic Partnership'>
+                        Strategic Partnership
+                      </option>
+                      <option value='Other'>Other</option>
+                    </select>
+                    <svg
+                      viewBox='0 0 24 24'
+                      fill='none'
+                      stroke='currentColor'
+                      strokeWidth='2'
+                    >
+                      <polyline points='6 9 12 15 18 9' />
+                    </svg>
+                  </div>
+                </div>
+
+                <div className={styles.field}>
+                  <label htmlFor='eoi-budget'>Investment Range</label>
+                  <div className={styles.selectWrap}>
+                    <select
+                      id='eoi-budget'
+                      name='budget'
+                      value={eoiForm.budget}
+                      onChange={handleEoiChange}
+                    >
+                      <option value=''>Select range…</option>
+                      <option value='Below ₦50 million'>
+                        Below ₦50 million
+                      </option>
+                      <option value='₦50m – ₦200m'>₦50m – ₦200m</option>
+                      <option value='₦200m – ₦500m'>₦200m – ₦500m</option>
+                      <option value='₦500m – ₦1 billion'>
+                        ₦500m – ₦1 billion
+                      </option>
+                      <option value='Above ₦1 billion'>Above ₦1 billion</option>
+                      <option value='Prefer not to state'>
+                        Prefer not to state
+                      </option>
+                    </select>
+                    <svg
+                      viewBox='0 0 24 24'
+                      fill='none'
+                      stroke='currentColor'
+                      strokeWidth='2'
+                    >
+                      <polyline points='6 9 12 15 18 9' />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <div className={styles.field}>
+                <label htmlFor='eoi-message'>Additional Notes</label>
+                <textarea
+                  id='eoi-message'
+                  name='message'
+                  value={eoiForm.message}
+                  onChange={handleEoiChange}
+                  placeholder='Tell us about your investment goals, timeline, or any specific requirements…'
+                  rows={4}
+                />
+              </div>
+
+              <button type='submit' className={styles.submitBtn}>
+                Submit Expression of Interest
+                <svg
+                  viewBox='0 0 24 24'
+                  fill='none'
+                  stroke='currentColor'
+                  strokeWidth='2.5'
+                  strokeLinecap='round'
+                  strokeLinejoin='round'
+                >
+                  <path d='M5 12h14M12 5l7 7-7 7' />
+                </svg>
+              </button>
+            </form>
           </div>
         </div>
       </div>

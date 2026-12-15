@@ -5,7 +5,7 @@ const values = [
     number: '01',
     title: 'For investors',
     description:
-      'We provide the structure, insight, discipline, and a clear path to value.',
+      'Providing the structure, insight, discipline, and a clear path to value.',
     icon: (
       <svg
         viewBox='0 0 24 24'
@@ -21,7 +21,7 @@ const values = [
     number: '02',
     title: 'For developers',
     description:
-      'we deliver the technical and commercial expertise needed to move seamlessly from concept to completion.',
+      'We deliver the technical and commercial expertise needed to move seamlessly from concept to completion.',
     icon: (
       <svg
         viewBox='0 0 24 24'
@@ -36,7 +36,7 @@ const values = [
   {
     number: '03',
     title: 'For property owners',
-    description: 'we unlock the full hidden value of existing assets.',
+    description: 'We unlock the full hidden value of existing assets.',
     icon: (
       <svg
         viewBox='0 0 24 24'
@@ -52,7 +52,7 @@ const values = [
     number: '04',
     title: 'For operators',
     description:
-      'we drive efficiency, elevate guest experience, and strengthen long-term performance.',
+      'We drive efficiency, elevate guest experience, and strengthen long-term performance.',
     icon: (
       <svg
         viewBox='0 0 24 24'
@@ -63,6 +63,23 @@ const values = [
         <path d='M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2' />
         <circle cx='9' cy='7' r='4' />
         <path d='M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75' />
+      </svg>
+    )
+  },
+  {
+    number: '05',
+    title: 'For hotel brands',
+    description:
+      'We ensure seamless brand alignment, market positioning, and operational compliance to help your flag thrive across Nigeria.',
+    icon: (
+      <svg
+        viewBox='0 0 24 24'
+        fill='none'
+        stroke='currentColor'
+        strokeWidth='1.5'
+      >
+        <path d='M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z' />
+        <line x1='4' y1='22' x2='4' y2='15' />
       </svg>
     )
   }

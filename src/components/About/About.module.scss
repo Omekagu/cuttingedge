@@ -27,17 +27,26 @@
   overflow: hidden;
   box-shadow: $shadow-lg;
 
-  @include tablet { height: 360px; }
+  @include tablet {
+    height: 360px;
+  }
 }
 
 .badge {
   position: absolute;
   bottom: $space-md;
   left: $space-md;
-  background: $gold;
+  background: #fff;
   border-radius: $border-radius;
   padding: 0.65rem 1.5rem;
   z-index: 1;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background $transition;
+
+  // &:hover {
+  //   background: #8c6e3d;
+  // }
 
   span {
     font-family: $font-heading;

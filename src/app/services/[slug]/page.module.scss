@@ -199,32 +199,41 @@
     margin-bottom: $space-sm;
   }
 
-  ul {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+}
+
+.breakdownDesc {
+  font-size: 0.9rem;
+  color: $muted;
+  line-height: 1.7;
+  margin-bottom: $space-md;
+}
+
+.activitiesBlock,
+.benefitsBlock {
+  margin-top: $space-sm;
+
+  strong {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: $fw-bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $navy;
+    margin-bottom: 0.35rem;
   }
 
-  li {
-    font-size: 0.88rem;
+  p {
+    font-size: 0.87rem;
     color: $muted;
-    padding-left: 1.2rem;
-    position: relative;
-    line-height: 1.5;
-
-    &::before {
-      content: '✓';
-      position: absolute;
-      left: 0;
-      color: $teal;
-      font-weight: $fw-bold;
-      font-size: 0.8rem;
-    }
+    line-height: 1.65;
+    margin: 0;
   }
+}
 
-  &.gold li::before { color: $gold; }
-  &.green li::before { color: $green; }
-  &.navy li::before { color: $navy-mid; }
+.benefitsBlock {
+  margin-top: $space-sm;
+  padding-top: $space-sm;
+  border-top: 1px solid $border;
 }
 
 // ─── CTA Band ─────────────────────────────────────────────────────

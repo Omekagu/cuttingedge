@@ -57,9 +57,12 @@
 
 .About-module-scss-module__lpLw2a__badge {
   z-index: 1;
-  background: #a68955;
+  cursor: pointer;
+  background: #fff;
   border-radius: 2px;
   padding: .65rem 1.5rem;
+  text-decoration: none;
+  transition: background .3s;
   position: absolute;
   bottom: 1.5rem;
   left: 1.5rem;

@@ -42,11 +42,11 @@ export default function TermsPage () {
           <p>
             CEPSL provides hospitality consulting and advisory services across
             seven service pillars: Operational Efficiency, Hospitality
-            Development, Set Up Equipping &amp; Management, Corporate Funding
-            &amp; Financial Advisory, Design &amp; Technical Support,
-            Hospitality 360° Suite, and Asset Management. The specific scope of
-            services for each engagement shall be set out in a separate Service
-            Agreement or Letter of Engagement signed by both parties.
+            Development, Set Up and Equipping, Corporate Funding &amp; Financial
+            Advisory, Design &amp; Technical Support, Hospitality 360° Suite,
+            and Asset Management. The specific scope of services for each
+            engagement shall be set out in a separate Service Agreement or
+            Letter of Engagement signed by both parties.
           </p>
 
           <h2>3. Fees and Payment</h2>

@@ -43,7 +43,7 @@ const PACKAGES: Pkg[] = [
   {
     slug: 'setup-equipping-management',
     number: '03',
-    label: 'Set Up, Equipping & Management',
+    label: 'Set Up and Equipping',
     price: 20_000_000,
     items: [
       'Branding & Workforce Capacity Building',

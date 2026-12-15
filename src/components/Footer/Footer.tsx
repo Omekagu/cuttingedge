@@ -9,7 +9,7 @@ const serviceLinks = [
     href: '/services/hospitality-development'
   },
   {
-    label: 'Set Up & Management',
+    label: 'Set Up and Equipping',
     href: '/services/setup-equipping-management'
   },
   { label: 'Funding & Advisory', href: '/services/corporate-funding-advisory' },
@@ -47,7 +47,7 @@ export default function Footer () {
                 <small>
                   Cutting-Edge Presentation
                   <br />
-                  &amp; Solutions Ltd
+                  &amp; Solutions Ltd.
                 </small>
               </div>
             </div>
@@ -196,8 +196,24 @@ export default function Footer () {
                 <circle cx='12' cy='10' r='3' />
               </svg>
               <div>
-                <span>5 Adamu Fika Street, Life-Camp</span>
+                <span>Head Office: 5 Adamu Fika Street, Life-Camp</span>
                 <span>Abuja, Nigeria</span>
+              </div>
+            </div>
+
+            <div className={styles.contactRow}>
+              <svg
+                viewBox='0 0 24 24'
+                fill='none'
+                stroke='currentColor'
+                strokeWidth='1.5'
+              >
+                <path d='M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z' />
+                <circle cx='12' cy='10' r='3' />
+              </svg>
+              <div>
+                <span>Lagos Office: [Address to be confirmed]</span>
+                <span>Lagos, Nigeria</span>
               </div>
             </div>
 
@@ -233,8 +249,8 @@ export default function Footer () {
       <div className={styles.bottom}>
         <div className={styles.container}>
           <p>
-            &copy; {new Date().getFullYear()} Cutting-Edge Presentation and
-            Solutions Ltd (CEPSL). All rights reserved.
+            &copy; {new Date().getFullYear()} Cutting-Edge Presentation &amp;
+            Solutions Ltd. (CEPSL). All rights reserved.
           </p>
           <a href='#' className={styles.scrollTop} aria-label='Back to top'>
             <svg

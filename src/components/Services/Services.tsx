@@ -47,7 +47,7 @@ const services = [
   },
   {
     slug: 'setup-equipping-management',
-    label: 'Set Up, Equipping & Management',
+    label: 'Set Up and Equipping',
     featured: true,
     icon: (
       <svg

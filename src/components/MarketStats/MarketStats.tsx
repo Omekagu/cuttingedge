@@ -66,7 +66,7 @@ export default function MarketStats () {
           </div>
           <p>
             <strong>The Opportunity Gap:</strong> Across Nigeria, a critical
-            mass of "Locked Value" exists in over 1,338 uncompleted hotel
+            mass of "Locked Value" exists in over 1,338 completed hotel
             structures currently yielding zero ROI. CEPSL's Asset Recovery &amp;
             Project Completion model transforms stagnant concrete into
             dividend-yielding entities through professional intervention and
