@@ -2,10 +2,49 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 
 import type { Metadata } from 'next'
+import { absoluteUrl, createPageMetadata, serializeJsonLd } from '@/lib/seo'
 import Navbar from '@/components/Navbar/Navbar'
 import Footer from '@/components/Footer/Footer'
 import { getService, services } from '../data'
 import styles from './page.module.scss'
+
+const serviceSeo: Record<string, { title: string; description: string }> = {
+  'operational-efficiency': {
+    title: 'Hotel Operational Efficiency Consulting',
+    description:
+      'Improve hotel operations, manage costs and strengthen guest satisfaction with CEPSL operational efficiency consulting for hospitality businesses in Nigeria.'
+  },
+  'hospitality-development': {
+    title: 'Hotel Development & Renovation',
+    description:
+      'Plan hotel development, renovation and facility upgrades in Nigeria with CEPSL hospitality project management and FF&E procurement support.'
+  },
+  'setup-equipping-management': {
+    title: 'Hotel Setup & Equipping Services',
+    description:
+      'Prepare hotels for opening with setup, equipping, workforce training, guest experience and revenue management services from CEPSL in Nigeria.'
+  },
+  'corporate-funding-advisory': {
+    title: 'Hotel Project Funding & Financial Advisory',
+    description:
+      'Explore funding structures and financial advisory for hotel projects in Nigeria with CEPSL corporate funding and investment brokerage support.'
+  },
+  'design-technical-support': {
+    title: 'Hotel Design & Technical Support',
+    description:
+      'Plan hotel architecture, MEP, fire safety, interiors and smart networks with CEPSL hospitality design and technical support in Nigeria.'
+  },
+  'hospitality-360': {
+    title: 'End-to-End Hospitality Project Solutions',
+    description:
+      'Get end-to-end hospitality project advisory, turnaround and recovery for hotel investors and developers across Nigeria with CEPSL.'
+  },
+  'asset-management': {
+    title: 'Hotel Asset Management',
+    description:
+      'Protect and grow hotel investment value with CEPSL hospitality asset management, capital expenditure oversight and maintenance planning.'
+  }
+}
 
 export async function generateStaticParams () {
   return services.map(s => ({ slug: s.slug }))
@@ -19,9 +58,13 @@ export async function generateMetadata ({
   const { slug } = await params
   const service = getService(slug)
   if (!service) return {}
+  const seo = serviceSeo[slug]
   return {
-    title: `${service.label} – CEPSL`,
-    description: service.description
+    ...createPageMetadata({
+      title: seo?.title ?? service.label,
+      description: seo?.description ?? service.description,
+      path: `/services/${slug}/`
+    })
   }
 }
 
@@ -35,9 +78,26 @@ export default async function ServicePage ({
   if (!service) notFound()
 
   const otherServices = services.filter(s => s.slug !== slug)
+  const serviceSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: service.label,
+    serviceType: service.label,
+    description: service.description,
+    url: absoluteUrl(`/services/${slug}/`),
+    provider: { '@id': absoluteUrl('/#organization') },
+    areaServed: [
+      { '@type': 'Country', name: 'Nigeria' },
+      { '@type': 'Place', name: 'West Africa' }
+    ]
+  }
 
   return (
     <>
+      <script
+        type='application/ld+json'
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(serviceSchema) }}
+      />
       <Navbar />
 
       <main>

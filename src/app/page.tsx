@@ -1,3 +1,5 @@
+import type { Metadata } from 'next'
+import { createPageMetadata } from '@/lib/seo'
 import Navbar from '@/components/Navbar/Navbar'
 import Hero from '@/components/Hero/Hero'
 import About from '@/components/About/About'
@@ -10,6 +12,18 @@ import CompetitiveAdvantage from '@/components/CompetitiveAdvantage/CompetitiveA
 import Leadership from '@/components/Leadership/Leadership'
 import Contact from '@/components/Contact/Contact'
 import Footer from '@/components/Footer/Footer'
+
+export const metadata: Metadata = {
+  ...createPageMetadata({
+    title: 'Hotel Consulting & Asset Management in Nigeria',
+    description:
+      'CEPSL helps hotel owners, investors and developers in Nigeria improve hotel performance through asset management, development, operations and project advisory.',
+    path: '/'
+  }),
+  title: {
+    absolute: 'Hotel Consulting & Asset Management in Nigeria | CEPSL'
+  }
+}
 
 export default function Home() {
   return (

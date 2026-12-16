@@ -146,6 +146,35 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/robots.txt": {
+      "initialHeaders": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "text/plain",
+        "x-next-cache-tags": "_N_T_/layout,_N_T_/robots.txt/layout,_N_T_/robots.txt/route,_N_T_/robots.txt/"
+      },
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/robots.txt",
+      "dataRoute": null,
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/services/asset-management": {
       "experimentalBypassFor": [
         {
@@ -314,6 +343,35 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/sitemap.xml": {
+      "initialHeaders": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "application/xml",
+        "x-next-cache-tags": "_N_T_/layout,_N_T_/sitemap.xml/layout,_N_T_/sitemap.xml/route,_N_T_/sitemap.xml/"
+      },
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/sitemap.xml",
+      "dataRoute": null,
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/terms": {
       "experimentalBypassFor": [
         {
@@ -371,8 +429,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "3abd83acfb31af184c00cdccb77b23dc",
-    "previewModeSigningKey": "a45580b303085b8245977d039a489dd7d9baeeefe1c010466c5fadf5261a1c1f",
-    "previewModeEncryptionKey": "20463376ce08303b12b1d3ba5200c80152430edf0de8e0b59123ec438a282830"
+    "previewModeId": "fb44651283a17b9b4c502b424f39d849",
+    "previewModeSigningKey": "fd7cdadfeb9141b727f5983625edbfc06a07478250a7a8454b742c1e20a53bec",
+    "previewModeEncryptionKey": "bb11a3575515e6cf6456538e7372efca189e00daebc90bf0ba4aaa0620a7db06"
   }
 }

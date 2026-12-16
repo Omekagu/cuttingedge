@@ -5,6 +5,8 @@
   "/cookie-policy/page": "/cookie-policy",
   "/page": "/",
   "/quote/page": "/quote",
+  "/robots.txt/route": "/robots.txt",
   "/services/[slug]/page": "/services/[slug]",
+  "/sitemap.xml/route": "/sitemap.xml",
   "/terms/page": "/terms"
 }

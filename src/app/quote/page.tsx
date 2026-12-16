@@ -1,12 +1,15 @@
 import type { Metadata } from 'next'
+import { createPageMetadata } from '@/lib/seo'
 import Navbar from '@/components/Navbar/Navbar'
 import Footer from '@/components/Footer/Footer'
 import QuoteForm from './QuoteForm'
 
-export const metadata: Metadata = {
-  title: 'Request a Proposal – CEPSL',
-  description: 'Select your CEPSL service packages, review indicative fees, and send your enquiry directly to our team.',
-}
+export const metadata: Metadata = createPageMetadata({
+  title: 'Request a Hotel Consulting Proposal',
+  description:
+    'Discuss your hotel project with CEPSL. Request a proposal for hospitality consulting, hotel development, funding advisory or asset management.',
+  path: '/quote/'
+})
 
 export default function QuotePage() {
   return (

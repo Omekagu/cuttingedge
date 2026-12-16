@@ -104,7 +104,7 @@ export default function Navbar () {
                 </svg>
               </a>
               <a
-                href='c:\Users\Bon Hotels\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\D22DD3A30005B3B8599100053CAD56FA3D0E6333\transfers\2026-50\WhatsApp Image 2026-12-15 at 2.21.19 PM.jpeg'
+                href='https://www.instagram.com/cuttingedgepresentationltd?utm_source=qr&mdxt=MWhhenluZHY5MGUwMQ=='
                 target='_blank'
                 rel='noopener noreferrer'
                 aria-label='Instagram'

@@ -212,7 +212,10 @@ export default function Footer () {
                 <circle cx='12' cy='10' r='3' />
               </svg>
               <div>
-                <span>Lagos Office: [Address to be confirmed]</span>
+                <span>
+                  Lagos Office: PLOT 2, PRINCE BODE ADEBOWALE CRESCENT, LEKKI
+                  PHASE 1, ETI-OSA, LAGOS STATE
+                </span>
                 <span>Lagos, Nigeria</span>
               </div>
             </div>

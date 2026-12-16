@@ -1,12 +1,14 @@
 import type { Metadata } from 'next'
+import { createPageMetadata } from '@/lib/seo'
 import Navbar from '@/components/Navbar/Navbar'
 import Footer from '@/components/Footer/Footer'
 import styles from './page.module.scss'
 
-export const metadata: Metadata = {
-  title: 'Cookie Policy – CEPSL',
-  description: 'How CEPSL uses cookies on its website.'
-}
+export const metadata: Metadata = createPageMetadata({
+  title: 'Cookie Policy',
+  description: 'Learn how CEPSL uses cookies and similar technologies on this website.',
+  path: '/cookie-policy/'
+})
 
 export default function CookiePolicyPage () {
   return (

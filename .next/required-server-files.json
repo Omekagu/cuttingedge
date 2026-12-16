@@ -65,7 +65,8 @@
       ],
       "remotePatterns": [],
       "qualities": [
-        75
+        75,
+        90
       ],
       "unoptimized": true,
       "customCacheHandler": false

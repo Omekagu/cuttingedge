@@ -1,12 +1,14 @@
 import type { Metadata } from 'next'
+import { createPageMetadata } from '@/lib/seo'
 import Navbar from '@/components/Navbar/Navbar'
 import Footer from '@/components/Footer/Footer'
 import styles from './page.module.scss'
 
-export const metadata: Metadata = {
-  title: 'Terms & Conditions – CEPSL',
-  description: 'Terms and conditions governing the use of CEPSL services.'
-}
+export const metadata: Metadata = createPageMetadata({
+  title: 'Terms & Conditions',
+  description: 'Terms and conditions for using the CEPSL website and services.',
+  path: '/terms/'
+})
 
 export default function TermsPage () {
   return (
